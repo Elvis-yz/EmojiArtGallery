@@ -1,0 +1,11438 @@
+[
+  {
+    "char": "😀",
+    "category": "😃表情与情感",
+    "name": "嘿嘿",
+    "tags": []
+  },
+  {
+    "char": "😃",
+    "category": "😃表情与情感",
+    "name": "哈哈",
+    "tags": []
+  },
+  {
+    "char": "😄",
+    "category": "😃表情与情感",
+    "name": "大笑",
+    "tags": []
+  },
+  {
+    "char": "😁",
+    "category": "😃表情与情感",
+    "name": "嘻嘻",
+    "tags": []
+  },
+  {
+    "char": "😆",
+    "category": "😃表情与情感",
+    "name": "斜眼笑",
+    "tags": []
+  },
+  {
+    "char": "😅",
+    "category": "😃表情与情感",
+    "name": "苦笑",
+    "tags": []
+  },
+  {
+    "char": "🤣",
+    "category": "😃表情与情感",
+    "name": "笑得满地打滚",
+    "tags": []
+  },
+  {
+    "char": "😂",
+    "category": "😃表情与情感",
+    "name": "笑哭了",
+    "tags": []
+  },
+  {
+    "char": "🙂",
+    "category": "😃表情与情感",
+    "name": "呵呵",
+    "tags": []
+  },
+  {
+    "char": "🙃",
+    "category": "😃表情与情感",
+    "name": "倒脸",
+    "tags": []
+  },
+  {
+    "char": "🫠",
+    "category": "😃表情与情感",
+    "name": "融化",
+    "tags": []
+  },
+  {
+    "char": "😉",
+    "category": "😃表情与情感",
+    "name": "眨眼",
+    "tags": []
+  },
+  {
+    "char": "😊",
+    "category": "😃表情与情感",
+    "name": "羞涩微笑",
+    "tags": []
+  },
+  {
+    "char": "😇",
+    "category": "😃表情与情感",
+    "name": "微笑天使",
+    "tags": []
+  },
+  {
+    "char": "🥰",
+    "category": "😃表情与情感",
+    "name": "喜笑颜开",
+    "tags": []
+  },
+  {
+    "char": "😍",
+    "category": "😃表情与情感",
+    "name": "花痴",
+    "tags": []
+  },
+  {
+    "char": "🤩",
+    "category": "😃表情与情感",
+    "name": "好崇拜哦",
+    "tags": []
+  },
+  {
+    "char": "😘",
+    "category": "😃表情与情感",
+    "name": "飞吻",
+    "tags": []
+  },
+  {
+    "char": "😗",
+    "category": "😃表情与情感",
+    "name": "亲亲",
+    "tags": []
+  },
+  {
+    "char": "☺️",
+    "category": "😃表情与情感",
+    "name": "微笑",
+    "tags": []
+  },
+  {
+    "char": "😚",
+    "category": "😃表情与情感",
+    "name": "羞涩亲亲",
+    "tags": []
+  },
+  {
+    "char": "😙",
+    "category": "😃表情与情感",
+    "name": "微笑亲亲",
+    "tags": []
+  },
+  {
+    "char": "🥲",
+    "category": "😃表情与情感",
+    "name": "含泪的笑脸",
+    "tags": []
+  },
+  {
+    "char": "😋",
+    "category": "😃表情与情感",
+    "name": "好吃",
+    "tags": []
+  },
+  {
+    "char": "😛",
+    "category": "😃表情与情感",
+    "name": "吐舌",
+    "tags": []
+  },
+  {
+    "char": "😜",
+    "category": "😃表情与情感",
+    "name": "单眼吐舌",
+    "tags": []
+  },
+  {
+    "char": "🤪",
+    "category": "😃表情与情感",
+    "name": "滑稽",
+    "tags": []
+  },
+  {
+    "char": "😝",
+    "category": "😃表情与情感",
+    "name": "眯眼吐舌",
+    "tags": []
+  },
+  {
+    "char": "🤑",
+    "category": "😃表情与情感",
+    "name": "发财",
+    "tags": []
+  },
+  {
+    "char": "🤗",
+    "category": "😃表情与情感",
+    "name": "抱抱",
+    "tags": []
+  },
+  {
+    "char": "🤭",
+    "category": "😃表情与情感",
+    "name": "不说",
+    "tags": []
+  },
+  {
+    "char": "🫢",
+    "category": "😃表情与情感",
+    "name": "睁眼捂嘴",
+    "tags": []
+  },
+  {
+    "char": "🫣",
+    "category": "😃表情与情感",
+    "name": "偷看",
+    "tags": []
+  },
+  {
+    "char": "🤫",
+    "category": "😃表情与情感",
+    "name": "安静的脸",
+    "tags": []
+  },
+  {
+    "char": "🤔",
+    "category": "😃表情与情感",
+    "name": "想一想",
+    "tags": []
+  },
+  {
+    "char": "🫡",
+    "category": "😃表情与情感",
+    "name": "致敬",
+    "tags": []
+  },
+  {
+    "char": "🤐",
+    "category": "😃表情与情感",
+    "name": "闭嘴",
+    "tags": []
+  },
+  {
+    "char": "🤨",
+    "category": "😃表情与情感",
+    "name": "挑眉",
+    "tags": []
+  },
+  {
+    "char": "😐️",
+    "category": "😃表情与情感",
+    "name": "冷漠",
+    "tags": []
+  },
+  {
+    "char": "😑",
+    "category": "😃表情与情感",
+    "name": "无语",
+    "tags": []
+  },
+  {
+    "char": "😶",
+    "category": "😃表情与情感",
+    "name": "沉默",
+    "tags": []
+  },
+  {
+    "char": "🫥",
+    "category": "😃表情与情感",
+    "name": "虚线脸",
+    "tags": []
+  },
+  {
+    "char": "😶‍🌫️",
+    "category": "😃表情与情感",
+    "name": "迷茫",
+    "tags": []
+  },
+  {
+    "char": "😏",
+    "category": "😃表情与情感",
+    "name": "得意",
+    "tags": []
+  },
+  {
+    "char": "😒",
+    "category": "😃表情与情感",
+    "name": "不高兴",
+    "tags": []
+  },
+  {
+    "char": "🙄",
+    "category": "😃表情与情感",
+    "name": "翻白眼",
+    "tags": []
+  },
+  {
+    "char": "😬",
+    "category": "😃表情与情感",
+    "name": "龇牙咧嘴",
+    "tags": []
+  },
+  {
+    "char": "😮‍💨",
+    "category": "😃表情与情感",
+    "name": "呼气",
+    "tags": []
+  },
+  {
+    "char": "🤥",
+    "category": "😃表情与情感",
+    "name": "说谎",
+    "tags": []
+  },
+  {
+    "char": "🫨",
+    "category": "😃表情与情感",
+    "name": "颤抖",
+    "tags": []
+  },
+  {
+    "char": "🙂‍↔️",
+    "category": "😃表情与情感",
+    "name": "左右摇头",
+    "tags": []
+  },
+  {
+    "char": "🙂‍↕️",
+    "category": "😃表情与情感",
+    "name": "上下点头",
+    "tags": []
+  },
+  {
+    "char": "😌",
+    "category": "😃表情与情感",
+    "name": "松了口气",
+    "tags": []
+  },
+  {
+    "char": "😔",
+    "category": "😃表情与情感",
+    "name": "沉思",
+    "tags": []
+  },
+  {
+    "char": "😪",
+    "category": "😃表情与情感",
+    "name": "困",
+    "tags": []
+  },
+  {
+    "char": "🤤",
+    "category": "😃表情与情感",
+    "name": "流口水",
+    "tags": []
+  },
+  {
+    "char": "😴",
+    "category": "😃表情与情感",
+    "name": "睡着了",
+    "tags": []
+  },
+  {
+    "char": "🫩",
+    "category": "😃表情与情感",
+    "name": "有眼袋",
+    "tags": []
+  },
+  {
+    "char": "😷",
+    "category": "😃表情与情感",
+    "name": "感冒",
+    "tags": []
+  },
+  {
+    "char": "🤒",
+    "category": "😃表情与情感",
+    "name": "发烧",
+    "tags": []
+  },
+  {
+    "char": "🤕",
+    "category": "😃表情与情感",
+    "name": "受伤",
+    "tags": []
+  },
+  {
+    "char": "🤢",
+    "category": "😃表情与情感",
+    "name": "恶心",
+    "tags": []
+  },
+  {
+    "char": "🤮",
+    "category": "😃表情与情感",
+    "name": "呕吐",
+    "tags": []
+  },
+  {
+    "char": "🤧",
+    "category": "😃表情与情感",
+    "name": "打喷嚏",
+    "tags": []
+  },
+  {
+    "char": "🥵",
+    "category": "😃表情与情感",
+    "name": "脸发烧",
+    "tags": []
+  },
+  {
+    "char": "🥶",
+    "category": "😃表情与情感",
+    "name": "冷脸",
+    "tags": []
+  },
+  {
+    "char": "🥴",
+    "category": "😃表情与情感",
+    "name": "头昏眼花",
+    "tags": []
+  },
+  {
+    "char": "😵",
+    "category": "😃表情与情感",
+    "name": "晕头转向",
+    "tags": []
+  },
+  {
+    "char": "😵‍💫",
+    "category": "😃表情与情感",
+    "name": "晕",
+    "tags": []
+  },
+  {
+    "char": "🤯",
+    "category": "😃表情与情感",
+    "name": "爆炸头",
+    "tags": []
+  },
+  {
+    "char": "🤠",
+    "category": "😃表情与情感",
+    "name": "牛仔帽脸",
+    "tags": []
+  },
+  {
+    "char": "🥳",
+    "category": "😃表情与情感",
+    "name": "聚会笑脸",
+    "tags": []
+  },
+  {
+    "char": "🥸",
+    "category": "😃表情与情感",
+    "name": "伪装的脸",
+    "tags": []
+  },
+  {
+    "char": "😎",
+    "category": "😃表情与情感",
+    "name": "墨镜笑脸",
+    "tags": []
+  },
+  {
+    "char": "🤓",
+    "category": "😃表情与情感",
+    "name": "书呆子脸",
+    "tags": []
+  },
+  {
+    "char": "🧐",
+    "category": "😃表情与情感",
+    "name": "带单片眼镜的脸",
+    "tags": []
+  },
+  {
+    "char": "😕",
+    "category": "😃表情与情感",
+    "name": "困扰",
+    "tags": []
+  },
+  {
+    "char": "🫤",
+    "category": "😃表情与情感",
+    "name": "郁闷",
+    "tags": []
+  },
+  {
+    "char": "😟",
+    "category": "😃表情与情感",
+    "name": "担心",
+    "tags": []
+  },
+  {
+    "char": "🙁",
+    "category": "😃表情与情感",
+    "name": "微微不满",
+    "tags": []
+  },
+  {
+    "char": "☹️",
+    "category": "😃表情与情感",
+    "name": "不满",
+    "tags": []
+  },
+  {
+    "char": "😮",
+    "category": "😃表情与情感",
+    "name": "吃惊",
+    "tags": []
+  },
+  {
+    "char": "😯",
+    "category": "😃表情与情感",
+    "name": "缄默",
+    "tags": []
+  },
+  {
+    "char": "😲",
+    "category": "😃表情与情感",
+    "name": "震惊",
+    "tags": []
+  },
+  {
+    "char": "😳",
+    "category": "😃表情与情感",
+    "name": "脸红",
+    "tags": []
+  },
+  {
+    "char": "🥺",
+    "category": "😃表情与情感",
+    "name": "恳求的脸",
+    "tags": []
+  },
+  {
+    "char": "🥹",
+    "category": "😃表情与情感",
+    "name": "忍住泪水",
+    "tags": []
+  },
+  {
+    "char": "😦",
+    "category": "😃表情与情感",
+    "name": "啊",
+    "tags": []
+  },
+  {
+    "char": "😧",
+    "category": "😃表情与情感",
+    "name": "极度痛苦",
+    "tags": []
+  },
+  {
+    "char": "😨",
+    "category": "😃表情与情感",
+    "name": "害怕",
+    "tags": []
+  },
+  {
+    "char": "😰",
+    "category": "😃表情与情感",
+    "name": "冷汗",
+    "tags": []
+  },
+  {
+    "char": "😥",
+    "category": "😃表情与情感",
+    "name": "失望但如释重负",
+    "tags": []
+  },
+  {
+    "char": "😢",
+    "category": "😃表情与情感",
+    "name": "哭",
+    "tags": []
+  },
+  {
+    "char": "😭",
+    "category": "😃表情与情感",
+    "name": "放声大哭",
+    "tags": []
+  },
+  {
+    "char": "😱",
+    "category": "😃表情与情感",
+    "name": "吓死了",
+    "tags": []
+  },
+  {
+    "char": "😖",
+    "category": "😃表情与情感",
+    "name": "困惑",
+    "tags": []
+  },
+  {
+    "char": "😣",
+    "category": "😃表情与情感",
+    "name": "痛苦",
+    "tags": []
+  },
+  {
+    "char": "😞",
+    "category": "😃表情与情感",
+    "name": "失望",
+    "tags": []
+  },
+  {
+    "char": "😓",
+    "category": "😃表情与情感",
+    "name": "汗",
+    "tags": []
+  },
+  {
+    "char": "😩",
+    "category": "😃表情与情感",
+    "name": "累死了",
+    "tags": []
+  },
+  {
+    "char": "😫",
+    "category": "😃表情与情感",
+    "name": "累",
+    "tags": []
+  },
+  {
+    "char": "🥱",
+    "category": "😃表情与情感",
+    "name": "打呵欠",
+    "tags": []
+  },
+  {
+    "char": "😤",
+    "category": "😃表情与情感",
+    "name": "傲慢",
+    "tags": []
+  },
+  {
+    "char": "😡",
+    "category": "😃表情与情感",
+    "name": "怒火中烧",
+    "tags": []
+  },
+  {
+    "char": "😠",
+    "category": "😃表情与情感",
+    "name": "生气",
+    "tags": []
+  },
+  {
+    "char": "🤬",
+    "category": "😃表情与情感",
+    "name": "嘴上有符号的脸",
+    "tags": []
+  },
+  {
+    "char": "😈",
+    "category": "😃表情与情感",
+    "name": "恶魔微笑",
+    "tags": []
+  },
+  {
+    "char": "👿",
+    "category": "😃表情与情感",
+    "name": "生气的恶魔",
+    "tags": []
+  },
+  {
+    "char": "💀",
+    "category": "😃表情与情感",
+    "name": "头骨",
+    "tags": []
+  },
+  {
+    "char": "☠️",
+    "category": "😃表情与情感",
+    "name": "骷髅",
+    "tags": []
+  },
+  {
+    "char": "💩",
+    "category": "😃表情与情感",
+    "name": "大便",
+    "tags": []
+  },
+  {
+    "char": "🤡",
+    "category": "😃表情与情感",
+    "name": "小丑脸",
+    "tags": []
+  },
+  {
+    "char": "👹",
+    "category": "😃表情与情感",
+    "name": "食人魔",
+    "tags": []
+  },
+  {
+    "char": "👺",
+    "category": "😃表情与情感",
+    "name": "小妖精",
+    "tags": []
+  },
+  {
+    "char": "👻",
+    "category": "😃表情与情感",
+    "name": "鬼",
+    "tags": []
+  },
+  {
+    "char": "👽️",
+    "category": "😃表情与情感",
+    "name": "外星人",
+    "tags": []
+  },
+  {
+    "char": "👾",
+    "category": "😃表情与情感",
+    "name": "外星怪物",
+    "tags": []
+  },
+  {
+    "char": "🤖",
+    "category": "😃表情与情感",
+    "name": "机器人",
+    "tags": []
+  },
+  {
+    "char": "😺",
+    "category": "😃表情与情感",
+    "name": "大笑的猫",
+    "tags": []
+  },
+  {
+    "char": "😸",
+    "category": "😃表情与情感",
+    "name": "微笑的猫",
+    "tags": []
+  },
+  {
+    "char": "😹",
+    "category": "😃表情与情感",
+    "name": "笑出眼泪的猫",
+    "tags": []
+  },
+  {
+    "char": "😻",
+    "category": "😃表情与情感",
+    "name": "花痴的猫",
+    "tags": []
+  },
+  {
+    "char": "😼",
+    "category": "😃表情与情感",
+    "name": "奸笑的猫",
+    "tags": []
+  },
+  {
+    "char": "😽",
+    "category": "😃表情与情感",
+    "name": "亲亲猫",
+    "tags": []
+  },
+  {
+    "char": "🙀",
+    "category": "😃表情与情感",
+    "name": "疲倦的猫",
+    "tags": []
+  },
+  {
+    "char": "😿",
+    "category": "😃表情与情感",
+    "name": "哭泣的猫",
+    "tags": []
+  },
+  {
+    "char": "😾",
+    "category": "😃表情与情感",
+    "name": "生气的猫",
+    "tags": []
+  },
+  {
+    "char": "🙈",
+    "category": "😃表情与情感",
+    "name": "非礼勿视",
+    "tags": []
+  },
+  {
+    "char": "🙉",
+    "category": "😃表情与情感",
+    "name": "非礼勿听",
+    "tags": []
+  },
+  {
+    "char": "🙊",
+    "category": "😃表情与情感",
+    "name": "非礼勿言",
+    "tags": []
+  },
+  {
+    "char": "💌",
+    "category": "😃表情与情感",
+    "name": "情书",
+    "tags": []
+  },
+  {
+    "char": "💘",
+    "category": "😃表情与情感",
+    "name": "心中箭了",
+    "tags": []
+  },
+  {
+    "char": "💝",
+    "category": "😃表情与情感",
+    "name": "系有缎带的心",
+    "tags": []
+  },
+  {
+    "char": "💖",
+    "category": "😃表情与情感",
+    "name": "闪亮的心",
+    "tags": []
+  },
+  {
+    "char": "💗",
+    "category": "😃表情与情感",
+    "name": "搏动的心",
+    "tags": []
+  },
+  {
+    "char": "💓",
+    "category": "😃表情与情感",
+    "name": "心跳",
+    "tags": []
+  },
+  {
+    "char": "💞",
+    "category": "😃表情与情感",
+    "name": "舞动的心",
+    "tags": []
+  },
+  {
+    "char": "💕",
+    "category": "😃表情与情感",
+    "name": "两颗心",
+    "tags": []
+  },
+  {
+    "char": "💟",
+    "category": "😃表情与情感",
+    "name": "心型装饰",
+    "tags": []
+  },
+  {
+    "char": "❣️",
+    "category": "😃表情与情感",
+    "name": "心叹号",
+    "tags": []
+  },
+  {
+    "char": "💔",
+    "category": "😃表情与情感",
+    "name": "心碎",
+    "tags": []
+  },
+  {
+    "char": "❤️‍🔥",
+    "category": "😃表情与情感",
+    "name": "火上之心",
+    "tags": []
+  },
+  {
+    "char": "❤️‍🩹",
+    "category": "😃表情与情感",
+    "name": "修复受伤的心灵",
+    "tags": []
+  },
+  {
+    "char": "❤️",
+    "category": "😃表情与情感",
+    "name": "红心",
+    "tags": []
+  },
+  {
+    "char": "🩷",
+    "category": "😃表情与情感",
+    "name": "粉红色的心",
+    "tags": []
+  },
+  {
+    "char": "🧡",
+    "category": "😃表情与情感",
+    "name": "橙心",
+    "tags": []
+  },
+  {
+    "char": "💛",
+    "category": "😃表情与情感",
+    "name": "黄心",
+    "tags": []
+  },
+  {
+    "char": "💚",
+    "category": "😃表情与情感",
+    "name": "绿心",
+    "tags": []
+  },
+  {
+    "char": "💙",
+    "category": "😃表情与情感",
+    "name": "蓝心",
+    "tags": []
+  },
+  {
+    "char": "🩵",
+    "category": "😃表情与情感",
+    "name": "浅蓝色的心",
+    "tags": []
+  },
+  {
+    "char": "💜",
+    "category": "😃表情与情感",
+    "name": "紫心",
+    "tags": []
+  },
+  {
+    "char": "🤎",
+    "category": "😃表情与情感",
+    "name": "棕心",
+    "tags": []
+  },
+  {
+    "char": "🖤",
+    "category": "😃表情与情感",
+    "name": "黑心",
+    "tags": []
+  },
+  {
+    "char": "🩶",
+    "category": "😃表情与情感",
+    "name": "灰心",
+    "tags": []
+  },
+  {
+    "char": "🤍",
+    "category": "😃表情与情感",
+    "name": "白心",
+    "tags": []
+  },
+  {
+    "char": "💋",
+    "category": "😃表情与情感",
+    "name": "唇印",
+    "tags": []
+  },
+  {
+    "char": "💯",
+    "category": "😃表情与情感",
+    "name": "一百分",
+    "tags": []
+  },
+  {
+    "char": "💢",
+    "category": "😃表情与情感",
+    "name": "怒",
+    "tags": []
+  },
+  {
+    "char": "💥",
+    "category": "😃表情与情感",
+    "name": "爆炸",
+    "tags": []
+  },
+  {
+    "char": "💫",
+    "category": "😃表情与情感",
+    "name": "头晕",
+    "tags": []
+  },
+  {
+    "char": "💦",
+    "category": "😃表情与情感",
+    "name": "汗滴",
+    "tags": []
+  },
+  {
+    "char": "💨",
+    "category": "😃表情与情感",
+    "name": "尾气",
+    "tags": []
+  },
+  {
+    "char": "🕳️",
+    "category": "😃表情与情感",
+    "name": "洞",
+    "tags": []
+  },
+  {
+    "char": "💬",
+    "category": "😃表情与情感",
+    "name": "话语气泡",
+    "tags": []
+  },
+  {
+    "char": "👁️‍🗨️",
+    "category": "😃表情与情感",
+    "name": "眼睛对话框",
+    "tags": []
+  },
+  {
+    "char": "🗨️",
+    "category": "😃表情与情感",
+    "name": "朝左的话语气泡",
+    "tags": []
+  },
+  {
+    "char": "🗯️",
+    "category": "😃表情与情感",
+    "name": "愤怒话语气泡",
+    "tags": []
+  },
+  {
+    "char": "💭",
+    "category": "😃表情与情感",
+    "name": "内心活动气泡",
+    "tags": []
+  },
+  {
+    "char": "💤",
+    "category": "😃表情与情感",
+    "name": "睡着",
+    "tags": []
+  },
+  {
+    "char": "👋",
+    "category": "💁人物与身体",
+    "name": "挥手",
+    "tags": []
+  },
+  {
+    "char": "🤚",
+    "category": "💁人物与身体",
+    "name": "立起的手背",
+    "tags": []
+  },
+  {
+    "char": "🖐️",
+    "category": "💁人物与身体",
+    "name": "手掌",
+    "tags": []
+  },
+  {
+    "char": "✋️",
+    "category": "💁人物与身体",
+    "name": "举起手",
+    "tags": []
+  },
+  {
+    "char": "🖖",
+    "category": "💁人物与身体",
+    "name": "瓦肯举手礼",
+    "tags": []
+  },
+  {
+    "char": "🫱",
+    "category": "💁人物与身体",
+    "name": "向右的手",
+    "tags": []
+  },
+  {
+    "char": "🫲",
+    "category": "💁人物与身体",
+    "name": "向左的手",
+    "tags": []
+  },
+  {
+    "char": "🫳",
+    "category": "💁人物与身体",
+    "name": "掌心向下的手",
+    "tags": []
+  },
+  {
+    "char": "🫴",
+    "category": "💁人物与身体",
+    "name": "掌心向上的手",
+    "tags": []
+  },
+  {
+    "char": "🫷",
+    "category": "💁人物与身体",
+    "name": "向左推",
+    "tags": []
+  },
+  {
+    "char": "🫸",
+    "category": "💁人物与身体",
+    "name": "向右推",
+    "tags": []
+  },
+  {
+    "char": "👌",
+    "category": "💁人物与身体",
+    "name": "OK",
+    "tags": []
+  },
+  {
+    "char": "🤌",
+    "category": "💁人物与身体",
+    "name": "捏手指",
+    "tags": []
+  },
+  {
+    "char": "🤏",
+    "category": "💁人物与身体",
+    "name": "捏合的手势",
+    "tags": []
+  },
+  {
+    "char": "✌️",
+    "category": "💁人物与身体",
+    "name": "胜利手势",
+    "tags": []
+  },
+  {
+    "char": "🤞",
+    "category": "💁人物与身体",
+    "name": "交叉的手指",
+    "tags": []
+  },
+  {
+    "char": "🫰",
+    "category": "💁人物与身体",
+    "name": "食指与拇指交叉的手",
+    "tags": []
+  },
+  {
+    "char": "🤟",
+    "category": "💁人物与身体",
+    "name": "爱你的手势",
+    "tags": []
+  },
+  {
+    "char": "🤘",
+    "category": "💁人物与身体",
+    "name": "摇滚",
+    "tags": []
+  },
+  {
+    "char": "🤙",
+    "category": "💁人物与身体",
+    "name": "给我打电话",
+    "tags": []
+  },
+  {
+    "char": "👈️",
+    "category": "💁人物与身体",
+    "name": "反手食指向左指",
+    "tags": []
+  },
+  {
+    "char": "👉️",
+    "category": "💁人物与身体",
+    "name": "反手食指向右指",
+    "tags": []
+  },
+  {
+    "char": "👆️",
+    "category": "💁人物与身体",
+    "name": "反手食指向上指",
+    "tags": []
+  },
+  {
+    "char": "🖕",
+    "category": "💁人物与身体",
+    "name": "竖中指",
+    "tags": []
+  },
+  {
+    "char": "👇️",
+    "category": "💁人物与身体",
+    "name": "反手食指向下指",
+    "tags": []
+  },
+  {
+    "char": "☝️",
+    "category": "💁人物与身体",
+    "name": "食指向上指",
+    "tags": []
+  },
+  {
+    "char": "🫵",
+    "category": "💁人物与身体",
+    "name": "指向观察者的食指",
+    "tags": []
+  },
+  {
+    "char": "👍️",
+    "category": "💁人物与身体",
+    "name": "拇指向上",
+    "tags": []
+  },
+  {
+    "char": "👎️",
+    "category": "💁人物与身体",
+    "name": "拇指向下",
+    "tags": []
+  },
+  {
+    "char": "✊️",
+    "category": "💁人物与身体",
+    "name": "举起拳头",
+    "tags": []
+  },
+  {
+    "char": "👊",
+    "category": "💁人物与身体",
+    "name": "出拳",
+    "tags": []
+  },
+  {
+    "char": "🤛",
+    "category": "💁人物与身体",
+    "name": "朝左的拳头",
+    "tags": []
+  },
+  {
+    "char": "🤜",
+    "category": "💁人物与身体",
+    "name": "朝右的拳头",
+    "tags": []
+  },
+  {
+    "char": "👏",
+    "category": "💁人物与身体",
+    "name": "鼓掌",
+    "tags": []
+  },
+  {
+    "char": "🙌",
+    "category": "💁人物与身体",
+    "name": "举双手",
+    "tags": []
+  },
+  {
+    "char": "🫶",
+    "category": "💁人物与身体",
+    "name": "做成心形的双手",
+    "tags": []
+  },
+  {
+    "char": "👐",
+    "category": "💁人物与身体",
+    "name": "张开双手",
+    "tags": []
+  },
+  {
+    "char": "🤲",
+    "category": "💁人物与身体",
+    "name": "掌心向上托起",
+    "tags": []
+  },
+  {
+    "char": "🤝",
+    "category": "💁人物与身体",
+    "name": "握手",
+    "tags": []
+  },
+  {
+    "char": "🙏",
+    "category": "💁人物与身体",
+    "name": "双手合十",
+    "tags": []
+  },
+  {
+    "char": "✍️",
+    "category": "💁人物与身体",
+    "name": "写字",
+    "tags": []
+  },
+  {
+    "char": "💅",
+    "category": "💁人物与身体",
+    "name": "涂指甲油",
+    "tags": []
+  },
+  {
+    "char": "🤳",
+    "category": "💁人物与身体",
+    "name": "自拍",
+    "tags": []
+  },
+  {
+    "char": "💪",
+    "category": "💁人物与身体",
+    "name": "肌肉",
+    "tags": []
+  },
+  {
+    "char": "🦾",
+    "category": "💁人物与身体",
+    "name": "机械手臂",
+    "tags": []
+  },
+  {
+    "char": "🦿",
+    "category": "💁人物与身体",
+    "name": "机械腿",
+    "tags": []
+  },
+  {
+    "char": "🦵",
+    "category": "💁人物与身体",
+    "name": "腿",
+    "tags": []
+  },
+  {
+    "char": "🦶",
+    "category": "💁人物与身体",
+    "name": "脚",
+    "tags": []
+  },
+  {
+    "char": "👂️",
+    "category": "💁人物与身体",
+    "name": "耳朵",
+    "tags": []
+  },
+  {
+    "char": "🦻",
+    "category": "💁人物与身体",
+    "name": "戴助听器的耳朵",
+    "tags": []
+  },
+  {
+    "char": "👃",
+    "category": "💁人物与身体",
+    "name": "鼻子",
+    "tags": []
+  },
+  {
+    "char": "🧠",
+    "category": "💁人物与身体",
+    "name": "脑",
+    "tags": []
+  },
+  {
+    "char": "🫀",
+    "category": "💁人物与身体",
+    "name": "心脏器官",
+    "tags": []
+  },
+  {
+    "char": "🫁",
+    "category": "💁人物与身体",
+    "name": "肺",
+    "tags": []
+  },
+  {
+    "char": "🦷",
+    "category": "💁人物与身体",
+    "name": "牙齿",
+    "tags": []
+  },
+  {
+    "char": "🦴",
+    "category": "💁人物与身体",
+    "name": "骨头",
+    "tags": []
+  },
+  {
+    "char": "👀",
+    "category": "💁人物与身体",
+    "name": "双眼",
+    "tags": []
+  },
+  {
+    "char": "👁️",
+    "category": "💁人物与身体",
+    "name": "眼睛",
+    "tags": []
+  },
+  {
+    "char": "👅",
+    "category": "💁人物与身体",
+    "name": "舌头",
+    "tags": []
+  },
+  {
+    "char": "👄",
+    "category": "💁人物与身体",
+    "name": "嘴",
+    "tags": []
+  },
+  {
+    "char": "🫦",
+    "category": "💁人物与身体",
+    "name": "咬住嘴唇",
+    "tags": []
+  },
+  {
+    "char": "👶",
+    "category": "💁人物与身体",
+    "name": "小宝贝",
+    "tags": []
+  },
+  {
+    "char": "🧒",
+    "category": "💁人物与身体",
+    "name": "儿童",
+    "tags": []
+  },
+  {
+    "char": "👦",
+    "category": "💁人物与身体",
+    "name": "男孩",
+    "tags": []
+  },
+  {
+    "char": "👧",
+    "category": "💁人物与身体",
+    "name": "女孩",
+    "tags": []
+  },
+  {
+    "char": "🧑",
+    "category": "💁人物与身体",
+    "name": "成人",
+    "tags": []
+  },
+  {
+    "char": "👱",
+    "category": "💁人物与身体",
+    "name": "金色头发的人",
+    "tags": []
+  },
+  {
+    "char": "👨",
+    "category": "💁人物与身体",
+    "name": "男人",
+    "tags": []
+  },
+  {
+    "char": "🧔",
+    "category": "💁人物与身体",
+    "name": "有胡子的人",
+    "tags": []
+  },
+  {
+    "char": "🧔‍♂️",
+    "category": "💁人物与身体",
+    "name": "有络腮胡子的男人",
+    "tags": []
+  },
+  {
+    "char": "🧔‍♀️",
+    "category": "💁人物与身体",
+    "name": "有络腮胡子的女人",
+    "tags": []
+  },
+  {
+    "char": "👨‍🦰",
+    "category": "💁人物与身体",
+    "name": "男人: 红发",
+    "tags": []
+  },
+  {
+    "char": "👨‍🦱",
+    "category": "💁人物与身体",
+    "name": "男人: 卷发",
+    "tags": []
+  },
+  {
+    "char": "👨‍🦳",
+    "category": "💁人物与身体",
+    "name": "男人: 白发",
+    "tags": []
+  },
+  {
+    "char": "👨‍🦲",
+    "category": "💁人物与身体",
+    "name": "男人: 秃顶",
+    "tags": []
+  },
+  {
+    "char": "👩",
+    "category": "💁人物与身体",
+    "name": "女人",
+    "tags": []
+  },
+  {
+    "char": "👩‍🦰",
+    "category": "💁人物与身体",
+    "name": "女人: 红发",
+    "tags": []
+  },
+  {
+    "char": "🧑‍🦰",
+    "category": "💁人物与身体",
+    "name": "成人: 红发",
+    "tags": []
+  },
+  {
+    "char": "👩‍🦱",
+    "category": "💁人物与身体",
+    "name": "女人: 卷发",
+    "tags": []
+  },
+  {
+    "char": "🧑‍🦱",
+    "category": "💁人物与身体",
+    "name": "成人: 卷发",
+    "tags": []
+  },
+  {
+    "char": "👩‍🦳",
+    "category": "💁人物与身体",
+    "name": "女人: 白发",
+    "tags": []
+  },
+  {
+    "char": "🧑‍🦳",
+    "category": "💁人物与身体",
+    "name": "成人: 白发",
+    "tags": []
+  },
+  {
+    "char": "👩‍🦲",
+    "category": "💁人物与身体",
+    "name": "女人: 秃顶",
+    "tags": []
+  },
+  {
+    "char": "🧑‍🦲",
+    "category": "💁人物与身体",
+    "name": "成人: 秃顶",
+    "tags": []
+  },
+  {
+    "char": "👱‍♀️",
+    "category": "💁人物与身体",
+    "name": "金发女",
+    "tags": []
+  },
+  {
+    "char": "👱‍♂️",
+    "category": "💁人物与身体",
+    "name": "金发男",
+    "tags": []
+  },
+  {
+    "char": "🧓",
+    "category": "💁人物与身体",
+    "name": "老年人",
+    "tags": []
+  },
+  {
+    "char": "👴",
+    "category": "💁人物与身体",
+    "name": "老爷爷",
+    "tags": []
+  },
+  {
+    "char": "👵",
+    "category": "💁人物与身体",
+    "name": "老奶奶",
+    "tags": []
+  },
+  {
+    "char": "🙍",
+    "category": "💁人物与身体",
+    "name": "皱眉",
+    "tags": []
+  },
+  {
+    "char": "🙍‍♂️",
+    "category": "💁人物与身体",
+    "name": "皱眉男",
+    "tags": []
+  },
+  {
+    "char": "🙍‍♀️",
+    "category": "💁人物与身体",
+    "name": "皱眉女",
+    "tags": []
+  },
+  {
+    "char": "🙎",
+    "category": "💁人物与身体",
+    "name": "撅嘴",
+    "tags": []
+  },
+  {
+    "char": "🙎‍♂️",
+    "category": "💁人物与身体",
+    "name": "撅嘴男",
+    "tags": []
+  },
+  {
+    "char": "🙎‍♀️",
+    "category": "💁人物与身体",
+    "name": "撅嘴女",
+    "tags": []
+  },
+  {
+    "char": "🙅",
+    "category": "💁人物与身体",
+    "name": "禁止手势",
+    "tags": []
+  },
+  {
+    "char": "🙅‍♂️",
+    "category": "💁人物与身体",
+    "name": "禁止手势男",
+    "tags": []
+  },
+  {
+    "char": "🙅‍♀️",
+    "category": "💁人物与身体",
+    "name": "禁止手势女",
+    "tags": []
+  },
+  {
+    "char": "🙆",
+    "category": "💁人物与身体",
+    "name": "OK手势",
+    "tags": []
+  },
+  {
+    "char": "🙆‍♂️",
+    "category": "💁人物与身体",
+    "name": "OK手势男",
+    "tags": []
+  },
+  {
+    "char": "🙆‍♀️",
+    "category": "💁人物与身体",
+    "name": "OK手势女",
+    "tags": []
+  },
+  {
+    "char": "💁",
+    "category": "💁人物与身体",
+    "name": "前台",
+    "tags": []
+  },
+  {
+    "char": "💁‍♂️",
+    "category": "💁人物与身体",
+    "name": "前台男",
+    "tags": []
+  },
+  {
+    "char": "💁‍♀️",
+    "category": "💁人物与身体",
+    "name": "前台女",
+    "tags": []
+  },
+  {
+    "char": "🙋",
+    "category": "💁人物与身体",
+    "name": "举手",
+    "tags": []
+  },
+  {
+    "char": "🙋‍♂️",
+    "category": "💁人物与身体",
+    "name": "男生举手",
+    "tags": []
+  },
+  {
+    "char": "🙋‍♀️",
+    "category": "💁人物与身体",
+    "name": "女生举手",
+    "tags": []
+  },
+  {
+    "char": "🧏",
+    "category": "💁人物与身体",
+    "name": "失聪者",
+    "tags": []
+  },
+  {
+    "char": "🧏‍♂️",
+    "category": "💁人物与身体",
+    "name": "失聪的男人",
+    "tags": []
+  },
+  {
+    "char": "🧏‍♀️",
+    "category": "💁人物与身体",
+    "name": "失聪的女人",
+    "tags": []
+  },
+  {
+    "char": "🙇",
+    "category": "💁人物与身体",
+    "name": "鞠躬",
+    "tags": []
+  },
+  {
+    "char": "🙇‍♂️",
+    "category": "💁人物与身体",
+    "name": "男生鞠躬",
+    "tags": []
+  },
+  {
+    "char": "🙇‍♀️",
+    "category": "💁人物与身体",
+    "name": "女生鞠躬",
+    "tags": []
+  },
+  {
+    "char": "🤦",
+    "category": "💁人物与身体",
+    "name": "捂脸",
+    "tags": []
+  },
+  {
+    "char": "🤦‍♂️",
+    "category": "💁人物与身体",
+    "name": "男生捂脸",
+    "tags": []
+  },
+  {
+    "char": "🤦‍♀️",
+    "category": "💁人物与身体",
+    "name": "女生捂脸",
+    "tags": []
+  },
+  {
+    "char": "🤷",
+    "category": "💁人物与身体",
+    "name": "耸肩",
+    "tags": []
+  },
+  {
+    "char": "🤷‍♂️",
+    "category": "💁人物与身体",
+    "name": "男生耸肩",
+    "tags": []
+  },
+  {
+    "char": "🤷‍♀️",
+    "category": "💁人物与身体",
+    "name": "女生耸肩",
+    "tags": []
+  },
+  {
+    "char": "🧑‍⚕️",
+    "category": "💁人物与身体",
+    "name": "卫生工作者",
+    "tags": []
+  },
+  {
+    "char": "👨‍⚕️",
+    "category": "💁人物与身体",
+    "name": "男医生",
+    "tags": []
+  },
+  {
+    "char": "👩‍⚕️",
+    "category": "💁人物与身体",
+    "name": "女医生",
+    "tags": []
+  },
+  {
+    "char": "🧑‍🎓",
+    "category": "💁人物与身体",
+    "name": "学生",
+    "tags": []
+  },
+  {
+    "char": "👨‍🎓",
+    "category": "💁人物与身体",
+    "name": "男学生",
+    "tags": []
+  },
+  {
+    "char": "👩‍🎓",
+    "category": "💁人物与身体",
+    "name": "女学生",
+    "tags": []
+  },
+  {
+    "char": "🧑‍🏫",
+    "category": "💁人物与身体",
+    "name": "老师",
+    "tags": []
+  },
+  {
+    "char": "👨‍🏫",
+    "category": "💁人物与身体",
+    "name": "男老师",
+    "tags": []
+  },
+  {
+    "char": "👩‍🏫",
+    "category": "💁人物与身体",
+    "name": "女老师",
+    "tags": []
+  },
+  {
+    "char": "🧑‍⚖️",
+    "category": "💁人物与身体",
+    "name": "法官",
+    "tags": []
+  },
+  {
+    "char": "👨‍⚖️",
+    "category": "💁人物与身体",
+    "name": "男法官",
+    "tags": []
+  },
+  {
+    "char": "👩‍⚖️",
+    "category": "💁人物与身体",
+    "name": "女法官",
+    "tags": []
+  },
+  {
+    "char": "🧑‍🌾",
+    "category": "💁人物与身体",
+    "name": "农民",
+    "tags": []
+  },
+  {
+    "char": "👨‍🌾",
+    "category": "💁人物与身体",
+    "name": "农夫",
+    "tags": []
+  },
+  {
+    "char": "👩‍🌾",
+    "category": "💁人物与身体",
+    "name": "农妇",
+    "tags": []
+  },
+  {
+    "char": "🧑‍🍳",
+    "category": "💁人物与身体",
+    "name": "厨师",
+    "tags": []
+  },
+  {
+    "char": "👨‍🍳",
+    "category": "💁人物与身体",
+    "name": "男厨师",
+    "tags": []
+  },
+  {
+    "char": "👩‍🍳",
+    "category": "💁人物与身体",
+    "name": "女厨师",
+    "tags": []
+  },
+  {
+    "char": "🧑‍🔧",
+    "category": "💁人物与身体",
+    "name": "技工",
+    "tags": []
+  },
+  {
+    "char": "👨‍🔧",
+    "category": "💁人物与身体",
+    "name": "男技工",
+    "tags": []
+  },
+  {
+    "char": "👩‍🔧",
+    "category": "💁人物与身体",
+    "name": "女技工",
+    "tags": []
+  },
+  {
+    "char": "🧑‍🏭",
+    "category": "💁人物与身体",
+    "name": "工人",
+    "tags": []
+  },
+  {
+    "char": "👨‍🏭",
+    "category": "💁人物与身体",
+    "name": "男工人",
+    "tags": []
+  },
+  {
+    "char": "👩‍🏭",
+    "category": "💁人物与身体",
+    "name": "女工人",
+    "tags": []
+  },
+  {
+    "char": "🧑‍💼",
+    "category": "💁人物与身体",
+    "name": "白领",
+    "tags": []
+  },
+  {
+    "char": "👨‍💼",
+    "category": "💁人物与身体",
+    "name": "男白领",
+    "tags": []
+  },
+  {
+    "char": "👩‍💼",
+    "category": "💁人物与身体",
+    "name": "女白领",
+    "tags": []
+  },
+  {
+    "char": "🧑‍🔬",
+    "category": "💁人物与身体",
+    "name": "科学家",
+    "tags": []
+  },
+  {
+    "char": "👨‍🔬",
+    "category": "💁人物与身体",
+    "name": "男科学家",
+    "tags": []
+  },
+  {
+    "char": "👩‍🔬",
+    "category": "💁人物与身体",
+    "name": "女科学家",
+    "tags": []
+  },
+  {
+    "char": "🧑‍💻",
+    "category": "💁人物与身体",
+    "name": "程序员",
+    "tags": []
+  },
+  {
+    "char": "👨‍💻",
+    "category": "💁人物与身体",
+    "name": "男程序员",
+    "tags": []
+  },
+  {
+    "char": "👩‍💻",
+    "category": "💁人物与身体",
+    "name": "女程序员",
+    "tags": []
+  },
+  {
+    "char": "🧑‍🎤",
+    "category": "💁人物与身体",
+    "name": "歌手",
+    "tags": []
+  },
+  {
+    "char": "👨‍🎤",
+    "category": "💁人物与身体",
+    "name": "男歌手",
+    "tags": []
+  },
+  {
+    "char": "👩‍🎤",
+    "category": "💁人物与身体",
+    "name": "女歌手",
+    "tags": []
+  },
+  {
+    "char": "🧑‍🎨",
+    "category": "💁人物与身体",
+    "name": "艺术家",
+    "tags": []
+  },
+  {
+    "char": "👨‍🎨",
+    "category": "💁人物与身体",
+    "name": "男艺术家",
+    "tags": []
+  },
+  {
+    "char": "👩‍🎨",
+    "category": "💁人物与身体",
+    "name": "女艺术家",
+    "tags": []
+  },
+  {
+    "char": "🧑‍✈️",
+    "category": "💁人物与身体",
+    "name": "飞行员",
+    "tags": []
+  },
+  {
+    "char": "👨‍✈️",
+    "category": "💁人物与身体",
+    "name": "男飞行员",
+    "tags": []
+  },
+  {
+    "char": "👩‍✈️",
+    "category": "💁人物与身体",
+    "name": "女飞行员",
+    "tags": []
+  },
+  {
+    "char": "🧑‍🚀",
+    "category": "💁人物与身体",
+    "name": "宇航员",
+    "tags": []
+  },
+  {
+    "char": "👨‍🚀",
+    "category": "💁人物与身体",
+    "name": "男宇航员",
+    "tags": []
+  },
+  {
+    "char": "👩‍🚀",
+    "category": "💁人物与身体",
+    "name": "女宇航员",
+    "tags": []
+  },
+  {
+    "char": "🧑‍🚒",
+    "category": "💁人物与身体",
+    "name": "消防员",
+    "tags": []
+  },
+  {
+    "char": "👨‍🚒",
+    "category": "💁人物与身体",
+    "name": "男消防员",
+    "tags": []
+  },
+  {
+    "char": "👩‍🚒",
+    "category": "💁人物与身体",
+    "name": "女消防员",
+    "tags": []
+  },
+  {
+    "char": "👮",
+    "category": "💁人物与身体",
+    "name": "警察",
+    "tags": []
+  },
+  {
+    "char": "👮‍♂️",
+    "category": "💁人物与身体",
+    "name": "男警察",
+    "tags": []
+  },
+  {
+    "char": "👮‍♀️",
+    "category": "💁人物与身体",
+    "name": "女警察",
+    "tags": []
+  },
+  {
+    "char": "🕵️",
+    "category": "💁人物与身体",
+    "name": "侦探",
+    "tags": []
+  },
+  {
+    "char": "🕵️‍♂️",
+    "category": "💁人物与身体",
+    "name": "男侦探",
+    "tags": []
+  },
+  {
+    "char": "🕵️‍♀️",
+    "category": "💁人物与身体",
+    "name": "女侦探",
+    "tags": []
+  },
+  {
+    "char": "💂",
+    "category": "💁人物与身体",
+    "name": "卫兵",
+    "tags": []
+  },
+  {
+    "char": "💂‍♂️",
+    "category": "💁人物与身体",
+    "name": "男卫兵",
+    "tags": []
+  },
+  {
+    "char": "💂‍♀️",
+    "category": "💁人物与身体",
+    "name": "女卫兵",
+    "tags": []
+  },
+  {
+    "char": "🥷",
+    "category": "💁人物与身体",
+    "name": "忍者",
+    "tags": []
+  },
+  {
+    "char": "👷",
+    "category": "💁人物与身体",
+    "name": "建筑工人",
+    "tags": []
+  },
+  {
+    "char": "👷‍♂️",
+    "category": "💁人物与身体",
+    "name": "男建筑工人",
+    "tags": []
+  },
+  {
+    "char": "👷‍♀️",
+    "category": "💁人物与身体",
+    "name": "女建筑工人",
+    "tags": []
+  },
+  {
+    "char": "🫅",
+    "category": "💁人物与身体",
+    "name": "戴王冠的人",
+    "tags": []
+  },
+  {
+    "char": "🤴",
+    "category": "💁人物与身体",
+    "name": "王子",
+    "tags": []
+  },
+  {
+    "char": "👸",
+    "category": "💁人物与身体",
+    "name": "公主",
+    "tags": []
+  },
+  {
+    "char": "👳",
+    "category": "💁人物与身体",
+    "name": "戴头巾的人",
+    "tags": []
+  },
+  {
+    "char": "👳‍♂️",
+    "category": "💁人物与身体",
+    "name": "戴头巾的男人",
+    "tags": []
+  },
+  {
+    "char": "👳‍♀️",
+    "category": "💁人物与身体",
+    "name": "戴头巾的女人",
+    "tags": []
+  },
+  {
+    "char": "👲",
+    "category": "💁人物与身体",
+    "name": "戴瓜皮帽的人",
+    "tags": []
+  },
+  {
+    "char": "🧕",
+    "category": "💁人物与身体",
+    "name": "带头饰的女人",
+    "tags": []
+  },
+  {
+    "char": "🤵",
+    "category": "💁人物与身体",
+    "name": "穿燕尾服的人",
+    "tags": []
+  },
+  {
+    "char": "🤵‍♂️",
+    "category": "💁人物与身体",
+    "name": "穿礼服的男人",
+    "tags": []
+  },
+  {
+    "char": "🤵‍♀️",
+    "category": "💁人物与身体",
+    "name": "穿礼服的女人",
+    "tags": []
+  },
+  {
+    "char": "👰",
+    "category": "💁人物与身体",
+    "name": "戴头纱的人",
+    "tags": []
+  },
+  {
+    "char": "👰‍♂️",
+    "category": "💁人物与身体",
+    "name": "戴头纱的男人",
+    "tags": []
+  },
+  {
+    "char": "👰‍♀️",
+    "category": "💁人物与身体",
+    "name": "戴头纱的女人",
+    "tags": []
+  },
+  {
+    "char": "🤰",
+    "category": "💁人物与身体",
+    "name": "孕妇",
+    "tags": []
+  },
+  {
+    "char": "🫃",
+    "category": "💁人物与身体",
+    "name": "怀孕的男人",
+    "tags": []
+  },
+  {
+    "char": "🫄",
+    "category": "💁人物与身体",
+    "name": "怀孕的人",
+    "tags": []
+  },
+  {
+    "char": "🤱",
+    "category": "💁人物与身体",
+    "name": "母乳喂养",
+    "tags": []
+  },
+  {
+    "char": "👩‍🍼",
+    "category": "💁人物与身体",
+    "name": "哺乳的女人",
+    "tags": []
+  },
+  {
+    "char": "👨‍🍼",
+    "category": "💁人物与身体",
+    "name": "哺乳的男人",
+    "tags": []
+  },
+  {
+    "char": "🧑‍🍼",
+    "category": "💁人物与身体",
+    "name": "哺乳的人",
+    "tags": []
+  },
+  {
+    "char": "👼",
+    "category": "💁人物与身体",
+    "name": "小天使",
+    "tags": []
+  },
+  {
+    "char": "🎅",
+    "category": "💁人物与身体",
+    "name": "圣诞老人",
+    "tags": []
+  },
+  {
+    "char": "🤶",
+    "category": "💁人物与身体",
+    "name": "圣诞奶奶",
+    "tags": []
+  },
+  {
+    "char": "🧑‍🎄",
+    "category": "💁人物与身体",
+    "name": "圣诞人",
+    "tags": []
+  },
+  {
+    "char": "🦸",
+    "category": "💁人物与身体",
+    "name": "超级英雄",
+    "tags": []
+  },
+  {
+    "char": "🦸‍♂️",
+    "category": "💁人物与身体",
+    "name": "男超级英雄",
+    "tags": []
+  },
+  {
+    "char": "🦸‍♀️",
+    "category": "💁人物与身体",
+    "name": "女超级英雄",
+    "tags": []
+  },
+  {
+    "char": "🦹",
+    "category": "💁人物与身体",
+    "name": "超级大坏蛋",
+    "tags": []
+  },
+  {
+    "char": "🦹‍♂️",
+    "category": "💁人物与身体",
+    "name": "男超级大坏蛋",
+    "tags": []
+  },
+  {
+    "char": "🦹‍♀️",
+    "category": "💁人物与身体",
+    "name": "女超级大坏蛋",
+    "tags": []
+  },
+  {
+    "char": "🧙",
+    "category": "💁人物与身体",
+    "name": "法师",
+    "tags": []
+  },
+  {
+    "char": "🧙‍♂️",
+    "category": "💁人物与身体",
+    "name": "男法师",
+    "tags": []
+  },
+  {
+    "char": "🧙‍♀️",
+    "category": "💁人物与身体",
+    "name": "女法师",
+    "tags": []
+  },
+  {
+    "char": "🧚",
+    "category": "💁人物与身体",
+    "name": "精灵",
+    "tags": []
+  },
+  {
+    "char": "🧚‍♂️",
+    "category": "💁人物与身体",
+    "name": "仙人",
+    "tags": []
+  },
+  {
+    "char": "🧚‍♀️",
+    "category": "💁人物与身体",
+    "name": "仙女",
+    "tags": []
+  },
+  {
+    "char": "🧛",
+    "category": "💁人物与身体",
+    "name": "吸血鬼",
+    "tags": []
+  },
+  {
+    "char": "🧛‍♂️",
+    "category": "💁人物与身体",
+    "name": "男吸血鬼",
+    "tags": []
+  },
+  {
+    "char": "🧛‍♀️",
+    "category": "💁人物与身体",
+    "name": "女吸血鬼",
+    "tags": []
+  },
+  {
+    "char": "🧜",
+    "category": "💁人物与身体",
+    "name": "人鱼",
+    "tags": []
+  },
+  {
+    "char": "🧜‍♂️",
+    "category": "💁人物与身体",
+    "name": "男人鱼",
+    "tags": []
+  },
+  {
+    "char": "🧜‍♀️",
+    "category": "💁人物与身体",
+    "name": "美人鱼",
+    "tags": []
+  },
+  {
+    "char": "🧝",
+    "category": "💁人物与身体",
+    "name": "小精灵",
+    "tags": []
+  },
+  {
+    "char": "🧝‍♂️",
+    "category": "💁人物与身体",
+    "name": "男小精灵",
+    "tags": []
+  },
+  {
+    "char": "🧝‍♀️",
+    "category": "💁人物与身体",
+    "name": "女小精灵",
+    "tags": []
+  },
+  {
+    "char": "🧞",
+    "category": "💁人物与身体",
+    "name": "妖怪",
+    "tags": []
+  },
+  {
+    "char": "🧞‍♂️",
+    "category": "💁人物与身体",
+    "name": "男妖怪",
+    "tags": []
+  },
+  {
+    "char": "🧞‍♀️",
+    "category": "💁人物与身体",
+    "name": "女妖怪",
+    "tags": []
+  },
+  {
+    "char": "🧟",
+    "category": "💁人物与身体",
+    "name": "僵尸",
+    "tags": []
+  },
+  {
+    "char": "🧟‍♂️",
+    "category": "💁人物与身体",
+    "name": "男僵尸",
+    "tags": []
+  },
+  {
+    "char": "🧟‍♀️",
+    "category": "💁人物与身体",
+    "name": "女僵尸",
+    "tags": []
+  },
+  {
+    "char": "🧌",
+    "category": "💁人物与身体",
+    "name": "穴居巨怪",
+    "tags": []
+  },
+  {
+    "char": "💆",
+    "category": "💁人物与身体",
+    "name": "按摩",
+    "tags": []
+  },
+  {
+    "char": "💆‍♂️",
+    "category": "💁人物与身体",
+    "name": "男生按摩",
+    "tags": []
+  },
+  {
+    "char": "💆‍♀️",
+    "category": "💁人物与身体",
+    "name": "女生按摩",
+    "tags": []
+  },
+  {
+    "char": "💇",
+    "category": "💁人物与身体",
+    "name": "理发",
+    "tags": []
+  },
+  {
+    "char": "💇‍♂️",
+    "category": "💁人物与身体",
+    "name": "男生理发",
+    "tags": []
+  },
+  {
+    "char": "💇‍♀️",
+    "category": "💁人物与身体",
+    "name": "女生理发",
+    "tags": []
+  },
+  {
+    "char": "🚶",
+    "category": "💁人物与身体",
+    "name": "行人",
+    "tags": []
+  },
+  {
+    "char": "🚶‍♂️",
+    "category": "💁人物与身体",
+    "name": "男行人",
+    "tags": []
+  },
+  {
+    "char": "🚶‍♀️",
+    "category": "💁人物与身体",
+    "name": "女行人",
+    "tags": []
+  },
+  {
+    "char": "🚶‍➡️",
+    "category": "💁人物与身体",
+    "name": "行人面向右边",
+    "tags": []
+  },
+  {
+    "char": "🚶‍♀️‍➡️",
+    "category": "💁人物与身体",
+    "name": "女行人面向右边",
+    "tags": []
+  },
+  {
+    "char": "🚶‍♂️‍➡️",
+    "category": "💁人物与身体",
+    "name": "男行人面向右边",
+    "tags": []
+  },
+  {
+    "char": "🧍",
+    "category": "💁人物与身体",
+    "name": "站立者",
+    "tags": []
+  },
+  {
+    "char": "🧍‍♂️",
+    "category": "💁人物与身体",
+    "name": "站立的男人",
+    "tags": []
+  },
+  {
+    "char": "🧍‍♀️",
+    "category": "💁人物与身体",
+    "name": "站立的女人",
+    "tags": []
+  },
+  {
+    "char": "🧎",
+    "category": "💁人物与身体",
+    "name": "下跪者",
+    "tags": []
+  },
+  {
+    "char": "🧎‍♂️",
+    "category": "💁人物与身体",
+    "name": "跪下的男人",
+    "tags": []
+  },
+  {
+    "char": "🧎‍♀️",
+    "category": "💁人物与身体",
+    "name": "跪下的女人",
+    "tags": []
+  },
+  {
+    "char": "🧎‍➡️",
+    "category": "💁人物与身体",
+    "name": "下跪者面向右边",
+    "tags": []
+  },
+  {
+    "char": "🧎‍♀️‍➡️",
+    "category": "💁人物与身体",
+    "name": "跪下的女人面向右边",
+    "tags": []
+  },
+  {
+    "char": "🧎‍♂️‍➡️",
+    "category": "💁人物与身体",
+    "name": "跪下的男人面向右边",
+    "tags": []
+  },
+  {
+    "char": "🧑‍🦯",
+    "category": "💁人物与身体",
+    "name": "拄盲杖的人",
+    "tags": []
+  },
+  {
+    "char": "🧑‍🦯‍➡️",
+    "category": "💁人物与身体",
+    "name": "拄盲杖的人面向右边",
+    "tags": []
+  },
+  {
+    "char": "👨‍🦯",
+    "category": "💁人物与身体",
+    "name": "拄盲杖的男人",
+    "tags": []
+  },
+  {
+    "char": "👨‍🦯‍➡️",
+    "category": "💁人物与身体",
+    "name": "拄盲杖的男人面向右边",
+    "tags": []
+  },
+  {
+    "char": "👩‍🦯",
+    "category": "💁人物与身体",
+    "name": "拄盲杖的女人",
+    "tags": []
+  },
+  {
+    "char": "👩‍🦯‍➡️",
+    "category": "💁人物与身体",
+    "name": "拄盲杖的女人面向右边",
+    "tags": []
+  },
+  {
+    "char": "🧑‍🦼",
+    "category": "💁人物与身体",
+    "name": "坐电动轮椅的人",
+    "tags": []
+  },
+  {
+    "char": "🧑‍🦼‍➡️",
+    "category": "💁人物与身体",
+    "name": "坐电动轮椅的人面向右边",
+    "tags": []
+  },
+  {
+    "char": "👨‍🦼",
+    "category": "💁人物与身体",
+    "name": "坐电动轮椅的男人",
+    "tags": []
+  },
+  {
+    "char": "👨‍🦼‍➡️",
+    "category": "💁人物与身体",
+    "name": "坐电动轮椅的男人面向右边",
+    "tags": []
+  },
+  {
+    "char": "👩‍🦼",
+    "category": "💁人物与身体",
+    "name": "坐电动轮椅的女人",
+    "tags": []
+  },
+  {
+    "char": "👩‍🦼‍➡️",
+    "category": "💁人物与身体",
+    "name": "坐电动轮椅的女人面向右边",
+    "tags": []
+  },
+  {
+    "char": "🧑‍🦽",
+    "category": "💁人物与身体",
+    "name": "坐手动轮椅的人",
+    "tags": []
+  },
+  {
+    "char": "🧑‍🦽‍➡️",
+    "category": "💁人物与身体",
+    "name": "坐手动轮椅的人面向右边",
+    "tags": []
+  },
+  {
+    "char": "👨‍🦽",
+    "category": "💁人物与身体",
+    "name": "坐手动轮椅的男人",
+    "tags": []
+  },
+  {
+    "char": "👨‍🦽‍➡️",
+    "category": "💁人物与身体",
+    "name": "坐手动轮椅的男人面向右边",
+    "tags": []
+  },
+  {
+    "char": "👩‍🦽",
+    "category": "💁人物与身体",
+    "name": "坐手动轮椅的女人",
+    "tags": []
+  },
+  {
+    "char": "👩‍🦽‍➡️",
+    "category": "💁人物与身体",
+    "name": "坐手动轮椅的女人面向右边",
+    "tags": []
+  },
+  {
+    "char": "🏃",
+    "category": "💁人物与身体",
+    "name": "跑步者",
+    "tags": []
+  },
+  {
+    "char": "🏃‍♂️",
+    "category": "💁人物与身体",
+    "name": "男生跑步",
+    "tags": []
+  },
+  {
+    "char": "🏃‍♀️",
+    "category": "💁人物与身体",
+    "name": "女生跑步",
+    "tags": []
+  },
+  {
+    "char": "🏃‍➡️",
+    "category": "💁人物与身体",
+    "name": "跑步者面向右边",
+    "tags": []
+  },
+  {
+    "char": "🏃‍♀️‍➡️",
+    "category": "💁人物与身体",
+    "name": "女生跑步面向右边",
+    "tags": []
+  },
+  {
+    "char": "🏃‍♂️‍➡️",
+    "category": "💁人物与身体",
+    "name": "男生跑步面向右边",
+    "tags": []
+  },
+  {
+    "char": "💃",
+    "category": "💁人物与身体",
+    "name": "跳舞的女人",
+    "tags": []
+  },
+  {
+    "char": "🕺",
+    "category": "💁人物与身体",
+    "name": "跳舞的男人",
+    "tags": []
+  },
+  {
+    "char": "🕴️",
+    "category": "💁人物与身体",
+    "name": "西装革履的人",
+    "tags": []
+  },
+  {
+    "char": "👯",
+    "category": "💁人物与身体",
+    "name": "戴兔耳朵的人",
+    "tags": []
+  },
+  {
+    "char": "👯‍♂️",
+    "category": "💁人物与身体",
+    "name": "兔先生",
+    "tags": []
+  },
+  {
+    "char": "👯‍♀️",
+    "category": "💁人物与身体",
+    "name": "兔女郎",
+    "tags": []
+  },
+  {
+    "char": "🧖",
+    "category": "💁人物与身体",
+    "name": "蒸房里的人",
+    "tags": []
+  },
+  {
+    "char": "🧖‍♂️",
+    "category": "💁人物与身体",
+    "name": "蒸房里的男人",
+    "tags": []
+  },
+  {
+    "char": "🧖‍♀️",
+    "category": "💁人物与身体",
+    "name": "蒸房里的女人",
+    "tags": []
+  },
+  {
+    "char": "🧗",
+    "category": "💁人物与身体",
+    "name": "攀爬的人",
+    "tags": []
+  },
+  {
+    "char": "🧗‍♂️",
+    "category": "💁人物与身体",
+    "name": "攀爬的男人",
+    "tags": []
+  },
+  {
+    "char": "🧗‍♀️",
+    "category": "💁人物与身体",
+    "name": "攀爬的女人",
+    "tags": []
+  },
+  {
+    "char": "🤺",
+    "category": "💁人物与身体",
+    "name": "击剑选手",
+    "tags": []
+  },
+  {
+    "char": "🏇",
+    "category": "💁人物与身体",
+    "name": "赛马",
+    "tags": []
+  },
+  {
+    "char": "⛷️",
+    "category": "💁人物与身体",
+    "name": "滑雪的人",
+    "tags": []
+  },
+  {
+    "char": "🏂️",
+    "category": "💁人物与身体",
+    "name": "滑雪板",
+    "tags": []
+  },
+  {
+    "char": "🏌️",
+    "category": "💁人物与身体",
+    "name": "打高尔夫的人",
+    "tags": []
+  },
+  {
+    "char": "🏌️‍♂️",
+    "category": "💁人物与身体",
+    "name": "男生打高尔夫",
+    "tags": []
+  },
+  {
+    "char": "🏌️‍♀️",
+    "category": "💁人物与身体",
+    "name": "女生打高尔夫",
+    "tags": []
+  },
+  {
+    "char": "🏄️",
+    "category": "💁人物与身体",
+    "name": "冲浪",
+    "tags": []
+  },
+  {
+    "char": "🏄‍♂️",
+    "category": "💁人物与身体",
+    "name": "男生冲浪",
+    "tags": []
+  },
+  {
+    "char": "🏄‍♀️",
+    "category": "💁人物与身体",
+    "name": "女生冲浪",
+    "tags": []
+  },
+  {
+    "char": "🚣",
+    "category": "💁人物与身体",
+    "name": "划艇",
+    "tags": []
+  },
+  {
+    "char": "🚣‍♂️",
+    "category": "💁人物与身体",
+    "name": "男生划船",
+    "tags": []
+  },
+  {
+    "char": "🚣‍♀️",
+    "category": "💁人物与身体",
+    "name": "女生划船",
+    "tags": []
+  },
+  {
+    "char": "🏊️",
+    "category": "💁人物与身体",
+    "name": "游泳",
+    "tags": []
+  },
+  {
+    "char": "🏊‍♂️",
+    "category": "💁人物与身体",
+    "name": "男生游泳",
+    "tags": []
+  },
+  {
+    "char": "🏊‍♀️",
+    "category": "💁人物与身体",
+    "name": "女生游泳",
+    "tags": []
+  },
+  {
+    "char": "⛹️",
+    "category": "💁人物与身体",
+    "name": "玩球",
+    "tags": []
+  },
+  {
+    "char": "⛹️‍♂️",
+    "category": "💁人物与身体",
+    "name": "男生玩球",
+    "tags": []
+  },
+  {
+    "char": "⛹️‍♀️",
+    "category": "💁人物与身体",
+    "name": "女生玩球",
+    "tags": []
+  },
+  {
+    "char": "🏋️",
+    "category": "💁人物与身体",
+    "name": "举重",
+    "tags": []
+  },
+  {
+    "char": "🏋️‍♂️",
+    "category": "💁人物与身体",
+    "name": "男生举重",
+    "tags": []
+  },
+  {
+    "char": "🏋️‍♀️",
+    "category": "💁人物与身体",
+    "name": "女生举重",
+    "tags": []
+  },
+  {
+    "char": "🚴",
+    "category": "💁人物与身体",
+    "name": "骑自行车",
+    "tags": []
+  },
+  {
+    "char": "🚴‍♂️",
+    "category": "💁人物与身体",
+    "name": "男生骑自行车",
+    "tags": []
+  },
+  {
+    "char": "🚴‍♀️",
+    "category": "💁人物与身体",
+    "name": "女生骑自行车",
+    "tags": []
+  },
+  {
+    "char": "🚵",
+    "category": "💁人物与身体",
+    "name": "骑山地车",
+    "tags": []
+  },
+  {
+    "char": "🚵‍♂️",
+    "category": "💁人物与身体",
+    "name": "男生骑山地车",
+    "tags": []
+  },
+  {
+    "char": "🚵‍♀️",
+    "category": "💁人物与身体",
+    "name": "女生骑山地车",
+    "tags": []
+  },
+  {
+    "char": "🤸",
+    "category": "💁人物与身体",
+    "name": "侧手翻",
+    "tags": []
+  },
+  {
+    "char": "🤸‍♂️",
+    "category": "💁人物与身体",
+    "name": "男生侧手翻",
+    "tags": []
+  },
+  {
+    "char": "🤸‍♀️",
+    "category": "💁人物与身体",
+    "name": "女生侧手翻",
+    "tags": []
+  },
+  {
+    "char": "🤼",
+    "category": "💁人物与身体",
+    "name": "摔跤选手",
+    "tags": []
+  },
+  {
+    "char": "🤼‍♂️",
+    "category": "💁人物与身体",
+    "name": "男生摔跤",
+    "tags": []
+  },
+  {
+    "char": "🤼‍♀️",
+    "category": "💁人物与身体",
+    "name": "女生摔跤",
+    "tags": []
+  },
+  {
+    "char": "🤽",
+    "category": "💁人物与身体",
+    "name": "水球",
+    "tags": []
+  },
+  {
+    "char": "🤽‍♂️",
+    "category": "💁人物与身体",
+    "name": "男生玩水球",
+    "tags": []
+  },
+  {
+    "char": "🤽‍♀️",
+    "category": "💁人物与身体",
+    "name": "女生玩水球",
+    "tags": []
+  },
+  {
+    "char": "🤾",
+    "category": "💁人物与身体",
+    "name": "手球",
+    "tags": []
+  },
+  {
+    "char": "🤾‍♂️",
+    "category": "💁人物与身体",
+    "name": "男生玩手球",
+    "tags": []
+  },
+  {
+    "char": "🤾‍♀️",
+    "category": "💁人物与身体",
+    "name": "女生玩手球",
+    "tags": []
+  },
+  {
+    "char": "🤹",
+    "category": "💁人物与身体",
+    "name": "抛接杂耍",
+    "tags": []
+  },
+  {
+    "char": "🤹‍♂️",
+    "category": "💁人物与身体",
+    "name": "男生抛接杂耍",
+    "tags": []
+  },
+  {
+    "char": "🤹‍♀️",
+    "category": "💁人物与身体",
+    "name": "女生抛接杂耍",
+    "tags": []
+  },
+  {
+    "char": "🧘",
+    "category": "💁人物与身体",
+    "name": "盘腿的人",
+    "tags": []
+  },
+  {
+    "char": "🧘‍♂️",
+    "category": "💁人物与身体",
+    "name": "盘腿的男人",
+    "tags": []
+  },
+  {
+    "char": "🧘‍♀️",
+    "category": "💁人物与身体",
+    "name": "盘腿的女人",
+    "tags": []
+  },
+  {
+    "char": "🛀",
+    "category": "💁人物与身体",
+    "name": "洗澡的人",
+    "tags": []
+  },
+  {
+    "char": "🛌",
+    "category": "💁人物与身体",
+    "name": "躺在床上的人",
+    "tags": []
+  },
+  {
+    "char": "🧑‍🤝‍🧑",
+    "category": "💁人物与身体",
+    "name": "手拉手的两个人",
+    "tags": []
+  },
+  {
+    "char": "👭",
+    "category": "💁人物与身体",
+    "name": "手拉手的两个女人",
+    "tags": []
+  },
+  {
+    "char": "👫",
+    "category": "💁人物与身体",
+    "name": "手拉手的一男一女",
+    "tags": []
+  },
+  {
+    "char": "👬",
+    "category": "💁人物与身体",
+    "name": "手拉手的两个男人",
+    "tags": []
+  },
+  {
+    "char": "💏",
+    "category": "💁人物与身体",
+    "name": "亲吻",
+    "tags": []
+  },
+  {
+    "char": "👩‍❤️‍💋‍👨",
+    "category": "💁人物与身体",
+    "name": "亲吻: 女人男人",
+    "tags": []
+  },
+  {
+    "char": "👨‍❤️‍💋‍👨",
+    "category": "💁人物与身体",
+    "name": "亲吻: 男人男人",
+    "tags": []
+  },
+  {
+    "char": "👩‍❤️‍💋‍👩",
+    "category": "💁人物与身体",
+    "name": "亲吻: 女人女人",
+    "tags": []
+  },
+  {
+    "char": "💑",
+    "category": "💁人物与身体",
+    "name": "情侣",
+    "tags": []
+  },
+  {
+    "char": "👩‍❤️‍👨",
+    "category": "💁人物与身体",
+    "name": "情侣: 女人男人",
+    "tags": []
+  },
+  {
+    "char": "👨‍❤️‍👨",
+    "category": "💁人物与身体",
+    "name": "情侣: 男人男人",
+    "tags": []
+  },
+  {
+    "char": "👩‍❤️‍👩",
+    "category": "💁人物与身体",
+    "name": "情侣: 女人女人",
+    "tags": []
+  },
+  {
+    "char": "👨‍👩‍👦",
+    "category": "💁人物与身体",
+    "name": "家庭: 男人女人男孩",
+    "tags": []
+  },
+  {
+    "char": "👨‍👩‍👧",
+    "category": "💁人物与身体",
+    "name": "家庭: 男人女人女孩",
+    "tags": []
+  },
+  {
+    "char": "👨‍👩‍👧‍👦",
+    "category": "💁人物与身体",
+    "name": "家庭: 男人女人女孩男孩",
+    "tags": []
+  },
+  {
+    "char": "👨‍👩‍👦‍👦",
+    "category": "💁人物与身体",
+    "name": "家庭: 男人女人男孩男孩",
+    "tags": []
+  },
+  {
+    "char": "👨‍👩‍👧‍👧",
+    "category": "💁人物与身体",
+    "name": "家庭: 男人女人女孩女孩",
+    "tags": []
+  },
+  {
+    "char": "👨‍👨‍👦",
+    "category": "💁人物与身体",
+    "name": "家庭: 男人男人男孩",
+    "tags": []
+  },
+  {
+    "char": "👨‍👨‍👧",
+    "category": "💁人物与身体",
+    "name": "家庭: 男人男人女孩",
+    "tags": []
+  },
+  {
+    "char": "👨‍👨‍👧‍👦",
+    "category": "💁人物与身体",
+    "name": "家庭: 男人男人女孩男孩",
+    "tags": []
+  },
+  {
+    "char": "👨‍👨‍👦‍👦",
+    "category": "💁人物与身体",
+    "name": "家庭: 男人男人男孩男孩",
+    "tags": []
+  },
+  {
+    "char": "👨‍👨‍👧‍👧",
+    "category": "💁人物与身体",
+    "name": "家庭: 男人男人女孩女孩",
+    "tags": []
+  },
+  {
+    "char": "👩‍👩‍👦",
+    "category": "💁人物与身体",
+    "name": "家庭: 女人女人男孩",
+    "tags": []
+  },
+  {
+    "char": "👩‍👩‍👧",
+    "category": "💁人物与身体",
+    "name": "家庭: 女人女人女孩",
+    "tags": []
+  },
+  {
+    "char": "👩‍👩‍👧‍👦",
+    "category": "💁人物与身体",
+    "name": "家庭: 女人女人女孩男孩",
+    "tags": []
+  },
+  {
+    "char": "👩‍👩‍👦‍👦",
+    "category": "💁人物与身体",
+    "name": "家庭: 女人女人男孩男孩",
+    "tags": []
+  },
+  {
+    "char": "👩‍👩‍👧‍👧",
+    "category": "💁人物与身体",
+    "name": "家庭: 女人女人女孩女孩",
+    "tags": []
+  },
+  {
+    "char": "👨‍👦",
+    "category": "💁人物与身体",
+    "name": "家庭: 男人男孩",
+    "tags": []
+  },
+  {
+    "char": "👨‍👦‍👦",
+    "category": "💁人物与身体",
+    "name": "家庭: 男人男孩男孩",
+    "tags": []
+  },
+  {
+    "char": "👨‍👧",
+    "category": "💁人物与身体",
+    "name": "家庭: 男人女孩",
+    "tags": []
+  },
+  {
+    "char": "👨‍👧‍👦",
+    "category": "💁人物与身体",
+    "name": "家庭: 男人女孩男孩",
+    "tags": []
+  },
+  {
+    "char": "👨‍👧‍👧",
+    "category": "💁人物与身体",
+    "name": "家庭: 男人女孩女孩",
+    "tags": []
+  },
+  {
+    "char": "👩‍👦",
+    "category": "💁人物与身体",
+    "name": "家庭: 女人男孩",
+    "tags": []
+  },
+  {
+    "char": "👩‍👦‍👦",
+    "category": "💁人物与身体",
+    "name": "家庭: 女人男孩男孩",
+    "tags": []
+  },
+  {
+    "char": "👩‍👧",
+    "category": "💁人物与身体",
+    "name": "家庭: 女人女孩",
+    "tags": []
+  },
+  {
+    "char": "👩‍👧‍👦",
+    "category": "💁人物与身体",
+    "name": "家庭: 女人女孩男孩",
+    "tags": []
+  },
+  {
+    "char": "👩‍👧‍👧",
+    "category": "💁人物与身体",
+    "name": "家庭: 女人女孩女孩",
+    "tags": []
+  },
+  {
+    "char": "🗣️",
+    "category": "💁人物与身体",
+    "name": "说话",
+    "tags": []
+  },
+  {
+    "char": "👤",
+    "category": "💁人物与身体",
+    "name": "人像",
+    "tags": []
+  },
+  {
+    "char": "👥",
+    "category": "💁人物与身体",
+    "name": "双人像",
+    "tags": []
+  },
+  {
+    "char": "🫂",
+    "category": "💁人物与身体",
+    "name": "人的拥抱",
+    "tags": []
+  },
+  {
+    "char": "👪️",
+    "category": "💁人物与身体",
+    "name": "家庭",
+    "tags": []
+  },
+  {
+    "char": "🧑‍🧑‍🧒",
+    "category": "💁人物与身体",
+    "name": "一孩家庭",
+    "tags": []
+  },
+  {
+    "char": "🧑‍🧑‍🧒‍🧒",
+    "category": "💁人物与身体",
+    "name": "二孩家庭",
+    "tags": []
+  },
+  {
+    "char": "🧑‍🧒",
+    "category": "💁人物与身体",
+    "name": "单亲一孩家庭",
+    "tags": []
+  },
+  {
+    "char": "🧑‍🧒‍🧒",
+    "category": "💁人物与身体",
+    "name": "单亲二孩家庭",
+    "tags": []
+  },
+  {
+    "char": "👣",
+    "category": "💁人物与身体",
+    "name": "脚印",
+    "tags": []
+  },
+  {
+    "char": "🫆",
+    "category": "💁人物与身体",
+    "name": "指纹",
+    "tags": []
+  },
+  {
+    "char": "🐵",
+    "category": "🌻动物与自然",
+    "name": "猴头",
+    "tags": []
+  },
+  {
+    "char": "🐒",
+    "category": "🌻动物与自然",
+    "name": "猴子",
+    "tags": []
+  },
+  {
+    "char": "🦍",
+    "category": "🌻动物与自然",
+    "name": "大猩猩",
+    "tags": []
+  },
+  {
+    "char": "🦧",
+    "category": "🌻动物与自然",
+    "name": "红毛猩猩",
+    "tags": []
+  },
+  {
+    "char": "🐶",
+    "category": "🌻动物与自然",
+    "name": "狗脸",
+    "tags": []
+  },
+  {
+    "char": "🐕️",
+    "category": "🌻动物与自然",
+    "name": "狗",
+    "tags": []
+  },
+  {
+    "char": "🦮",
+    "category": "🌻动物与自然",
+    "name": "导盲犬",
+    "tags": []
+  },
+  {
+    "char": "🐕‍🦺",
+    "category": "🌻动物与自然",
+    "name": "服务犬",
+    "tags": []
+  },
+  {
+    "char": "🐩",
+    "category": "🌻动物与自然",
+    "name": "贵宾犬",
+    "tags": []
+  },
+  {
+    "char": "🐺",
+    "category": "🌻动物与自然",
+    "name": "狼",
+    "tags": []
+  },
+  {
+    "char": "🦊",
+    "category": "🌻动物与自然",
+    "name": "狐狸",
+    "tags": []
+  },
+  {
+    "char": "🦝",
+    "category": "🌻动物与自然",
+    "name": "浣熊",
+    "tags": []
+  },
+  {
+    "char": "🐱",
+    "category": "🌻动物与自然",
+    "name": "猫脸",
+    "tags": []
+  },
+  {
+    "char": "🐈️",
+    "category": "🌻动物与自然",
+    "name": "猫",
+    "tags": []
+  },
+  {
+    "char": "🐈‍⬛",
+    "category": "🌻动物与自然",
+    "name": "黑猫",
+    "tags": []
+  },
+  {
+    "char": "🦁",
+    "category": "🌻动物与自然",
+    "name": "狮子",
+    "tags": []
+  },
+  {
+    "char": "🐯",
+    "category": "🌻动物与自然",
+    "name": "老虎头",
+    "tags": []
+  },
+  {
+    "char": "🐅",
+    "category": "🌻动物与自然",
+    "name": "老虎",
+    "tags": []
+  },
+  {
+    "char": "🐆",
+    "category": "🌻动物与自然",
+    "name": "豹子",
+    "tags": []
+  },
+  {
+    "char": "🐴",
+    "category": "🌻动物与自然",
+    "name": "马头",
+    "tags": []
+  },
+  {
+    "char": "🫎",
+    "category": "🌻动物与自然",
+    "name": "驼鹿",
+    "tags": []
+  },
+  {
+    "char": "🫏",
+    "category": "🌻动物与自然",
+    "name": "驴",
+    "tags": []
+  },
+  {
+    "char": "🐎",
+    "category": "🌻动物与自然",
+    "name": "马",
+    "tags": []
+  },
+  {
+    "char": "🦄",
+    "category": "🌻动物与自然",
+    "name": "独角兽",
+    "tags": []
+  },
+  {
+    "char": "🦓",
+    "category": "🌻动物与自然",
+    "name": "斑马",
+    "tags": []
+  },
+  {
+    "char": "🦌",
+    "category": "🌻动物与自然",
+    "name": "鹿",
+    "tags": []
+  },
+  {
+    "char": "🦬",
+    "category": "🌻动物与自然",
+    "name": "大野牛",
+    "tags": []
+  },
+  {
+    "char": "🐮",
+    "category": "🌻动物与自然",
+    "name": "奶牛头",
+    "tags": []
+  },
+  {
+    "char": "🐂",
+    "category": "🌻动物与自然",
+    "name": "公牛",
+    "tags": []
+  },
+  {
+    "char": "🐃",
+    "category": "🌻动物与自然",
+    "name": "水牛",
+    "tags": []
+  },
+  {
+    "char": "🐄",
+    "category": "🌻动物与自然",
+    "name": "奶牛",
+    "tags": []
+  },
+  {
+    "char": "🐷",
+    "category": "🌻动物与自然",
+    "name": "猪头",
+    "tags": []
+  },
+  {
+    "char": "🐖",
+    "category": "🌻动物与自然",
+    "name": "猪",
+    "tags": []
+  },
+  {
+    "char": "🐗",
+    "category": "🌻动物与自然",
+    "name": "野猪",
+    "tags": []
+  },
+  {
+    "char": "🐽",
+    "category": "🌻动物与自然",
+    "name": "猪鼻子",
+    "tags": []
+  },
+  {
+    "char": "🐏",
+    "category": "🌻动物与自然",
+    "name": "公羊",
+    "tags": []
+  },
+  {
+    "char": "🐑",
+    "category": "🌻动物与自然",
+    "name": "母羊",
+    "tags": []
+  },
+  {
+    "char": "🐐",
+    "category": "🌻动物与自然",
+    "name": "山羊",
+    "tags": []
+  },
+  {
+    "char": "🐪",
+    "category": "🌻动物与自然",
+    "name": "骆驼",
+    "tags": []
+  },
+  {
+    "char": "🐫",
+    "category": "🌻动物与自然",
+    "name": "双峰骆驼",
+    "tags": []
+  },
+  {
+    "char": "🦙",
+    "category": "🌻动物与自然",
+    "name": "美洲鸵",
+    "tags": []
+  },
+  {
+    "char": "🦒",
+    "category": "🌻动物与自然",
+    "name": "长颈鹿",
+    "tags": []
+  },
+  {
+    "char": "🐘",
+    "category": "🌻动物与自然",
+    "name": "大象",
+    "tags": []
+  },
+  {
+    "char": "🦣",
+    "category": "🌻动物与自然",
+    "name": "猛犸",
+    "tags": []
+  },
+  {
+    "char": "🦏",
+    "category": "🌻动物与自然",
+    "name": "犀牛",
+    "tags": []
+  },
+  {
+    "char": "🦛",
+    "category": "🌻动物与自然",
+    "name": "河马",
+    "tags": []
+  },
+  {
+    "char": "🐭",
+    "category": "🌻动物与自然",
+    "name": "老鼠头",
+    "tags": []
+  },
+  {
+    "char": "🐁",
+    "category": "🌻动物与自然",
+    "name": "老鼠",
+    "tags": []
+  },
+  {
+    "char": "🐀",
+    "category": "🌻动物与自然",
+    "name": "耗子",
+    "tags": []
+  },
+  {
+    "char": "🐹",
+    "category": "🌻动物与自然",
+    "name": "仓鼠",
+    "tags": []
+  },
+  {
+    "char": "🐰",
+    "category": "🌻动物与自然",
+    "name": "兔子头",
+    "tags": []
+  },
+  {
+    "char": "🐇",
+    "category": "🌻动物与自然",
+    "name": "兔子",
+    "tags": []
+  },
+  {
+    "char": "🐿️",
+    "category": "🌻动物与自然",
+    "name": "松鼠",
+    "tags": []
+  },
+  {
+    "char": "🦫",
+    "category": "🌻动物与自然",
+    "name": "海狸",
+    "tags": []
+  },
+  {
+    "char": "🦔",
+    "category": "🌻动物与自然",
+    "name": "刺猬",
+    "tags": []
+  },
+  {
+    "char": "🦇",
+    "category": "🌻动物与自然",
+    "name": "蝙蝠",
+    "tags": []
+  },
+  {
+    "char": "🐻",
+    "category": "🌻动物与自然",
+    "name": "熊",
+    "tags": []
+  },
+  {
+    "char": "🐻‍❄️",
+    "category": "🌻动物与自然",
+    "name": "北极熊",
+    "tags": []
+  },
+  {
+    "char": "🐨",
+    "category": "🌻动物与自然",
+    "name": "考拉",
+    "tags": []
+  },
+  {
+    "char": "🐼",
+    "category": "🌻动物与自然",
+    "name": "熊猫",
+    "tags": []
+  },
+  {
+    "char": "🦥",
+    "category": "🌻动物与自然",
+    "name": "树懒",
+    "tags": []
+  },
+  {
+    "char": "🦦",
+    "category": "🌻动物与自然",
+    "name": "水獭",
+    "tags": []
+  },
+  {
+    "char": "🦨",
+    "category": "🌻动物与自然",
+    "name": "臭鼬",
+    "tags": []
+  },
+  {
+    "char": "🦘",
+    "category": "🌻动物与自然",
+    "name": "袋鼠",
+    "tags": []
+  },
+  {
+    "char": "🦡",
+    "category": "🌻动物与自然",
+    "name": "獾",
+    "tags": []
+  },
+  {
+    "char": "🐾",
+    "category": "🌻动物与自然",
+    "name": "爪印",
+    "tags": []
+  },
+  {
+    "char": "🦃",
+    "category": "🌻动物与自然",
+    "name": "火鸡",
+    "tags": []
+  },
+  {
+    "char": "🐔",
+    "category": "🌻动物与自然",
+    "name": "鸡",
+    "tags": []
+  },
+  {
+    "char": "🐓",
+    "category": "🌻动物与自然",
+    "name": "公鸡",
+    "tags": []
+  },
+  {
+    "char": "🐣",
+    "category": "🌻动物与自然",
+    "name": "小鸡破壳",
+    "tags": []
+  },
+  {
+    "char": "🐤",
+    "category": "🌻动物与自然",
+    "name": "小鸡",
+    "tags": []
+  },
+  {
+    "char": "🐥",
+    "category": "🌻动物与自然",
+    "name": "正面朝向的小鸡",
+    "tags": []
+  },
+  {
+    "char": "🐦️",
+    "category": "🌻动物与自然",
+    "name": "鸟",
+    "tags": []
+  },
+  {
+    "char": "🐧",
+    "category": "🌻动物与自然",
+    "name": "企鹅",
+    "tags": []
+  },
+  {
+    "char": "🕊️",
+    "category": "🌻动物与自然",
+    "name": "鸽",
+    "tags": []
+  },
+  {
+    "char": "🦅",
+    "category": "🌻动物与自然",
+    "name": "鹰",
+    "tags": []
+  },
+  {
+    "char": "🦆",
+    "category": "🌻动物与自然",
+    "name": "鸭子",
+    "tags": []
+  },
+  {
+    "char": "🦢",
+    "category": "🌻动物与自然",
+    "name": "天鹅",
+    "tags": []
+  },
+  {
+    "char": "🦉",
+    "category": "🌻动物与自然",
+    "name": "猫头鹰",
+    "tags": []
+  },
+  {
+    "char": "🦤",
+    "category": "🌻动物与自然",
+    "name": "渡渡鸟",
+    "tags": []
+  },
+  {
+    "char": "🪶",
+    "category": "🌻动物与自然",
+    "name": "羽毛",
+    "tags": []
+  },
+  {
+    "char": "🦩",
+    "category": "🌻动物与自然",
+    "name": "火烈鸟",
+    "tags": []
+  },
+  {
+    "char": "🦚",
+    "category": "🌻动物与自然",
+    "name": "孔雀",
+    "tags": []
+  },
+  {
+    "char": "🦜",
+    "category": "🌻动物与自然",
+    "name": "鹦鹉",
+    "tags": []
+  },
+  {
+    "char": "🪽",
+    "category": "🌻动物与自然",
+    "name": "翅膀",
+    "tags": []
+  },
+  {
+    "char": "🐦‍⬛",
+    "category": "🌻动物与自然",
+    "name": "黑色的鸟",
+    "tags": []
+  },
+  {
+    "char": "🪿",
+    "category": "🌻动物与自然",
+    "name": "鹅",
+    "tags": []
+  },
+  {
+    "char": "🐦‍🔥",
+    "category": "🌻动物与自然",
+    "name": "凤凰",
+    "tags": []
+  },
+  {
+    "char": "🐸",
+    "category": "🌻动物与自然",
+    "name": "青蛙",
+    "tags": []
+  },
+  {
+    "char": "🐊",
+    "category": "🌻动物与自然",
+    "name": "鳄鱼",
+    "tags": []
+  },
+  {
+    "char": "🐢",
+    "category": "🌻动物与自然",
+    "name": "龟",
+    "tags": []
+  },
+  {
+    "char": "🦎",
+    "category": "🌻动物与自然",
+    "name": "蜥蜴",
+    "tags": []
+  },
+  {
+    "char": "🐍",
+    "category": "🌻动物与自然",
+    "name": "蛇",
+    "tags": []
+  },
+  {
+    "char": "🐲",
+    "category": "🌻动物与自然",
+    "name": "龙头",
+    "tags": []
+  },
+  {
+    "char": "🐉",
+    "category": "🌻动物与自然",
+    "name": "龙",
+    "tags": []
+  },
+  {
+    "char": "🦕",
+    "category": "🌻动物与自然",
+    "name": "蜥蜴类",
+    "tags": []
+  },
+  {
+    "char": "🦖",
+    "category": "🌻动物与自然",
+    "name": "霸王龙",
+    "tags": []
+  },
+  {
+    "char": "🐳",
+    "category": "🌻动物与自然",
+    "name": "喷水的鲸",
+    "tags": []
+  },
+  {
+    "char": "🐋",
+    "category": "🌻动物与自然",
+    "name": "鲸鱼",
+    "tags": []
+  },
+  {
+    "char": "🐬",
+    "category": "🌻动物与自然",
+    "name": "海豚",
+    "tags": []
+  },
+  {
+    "char": "🦭",
+    "category": "🌻动物与自然",
+    "name": "海豹",
+    "tags": []
+  },
+  {
+    "char": "🐟️",
+    "category": "🌻动物与自然",
+    "name": "鱼",
+    "tags": []
+  },
+  {
+    "char": "🐠",
+    "category": "🌻动物与自然",
+    "name": "热带鱼",
+    "tags": []
+  },
+  {
+    "char": "🐡",
+    "category": "🌻动物与自然",
+    "name": "河豚",
+    "tags": []
+  },
+  {
+    "char": "🦈",
+    "category": "🌻动物与自然",
+    "name": "鲨鱼",
+    "tags": []
+  },
+  {
+    "char": "🐙",
+    "category": "🌻动物与自然",
+    "name": "章鱼",
+    "tags": []
+  },
+  {
+    "char": "🐚",
+    "category": "🌻动物与自然",
+    "name": "海螺",
+    "tags": []
+  },
+  {
+    "char": "🪸",
+    "category": "🌻动物与自然",
+    "name": "珊瑚",
+    "tags": []
+  },
+  {
+    "char": "🪼",
+    "category": "🌻动物与自然",
+    "name": "水母",
+    "tags": []
+  },
+  {
+    "char": "🦀",
+    "category": "🌻动物与自然",
+    "name": "蟹",
+    "tags": []
+  },
+  {
+    "char": "🦞",
+    "category": "🌻动物与自然",
+    "name": "龙虾",
+    "tags": []
+  },
+  {
+    "char": "🦐",
+    "category": "🌻动物与自然",
+    "name": "虾",
+    "tags": []
+  },
+  {
+    "char": "🦑",
+    "category": "🌻动物与自然",
+    "name": "乌贼",
+    "tags": []
+  },
+  {
+    "char": "🦪",
+    "category": "🌻动物与自然",
+    "name": "牡蛎",
+    "tags": []
+  },
+  {
+    "char": "🐌",
+    "category": "🌻动物与自然",
+    "name": "蜗牛",
+    "tags": []
+  },
+  {
+    "char": "🦋",
+    "category": "🌻动物与自然",
+    "name": "蝴蝶",
+    "tags": []
+  },
+  {
+    "char": "🐛",
+    "category": "🌻动物与自然",
+    "name": "毛毛虫",
+    "tags": []
+  },
+  {
+    "char": "🐜",
+    "category": "🌻动物与自然",
+    "name": "蚂蚁",
+    "tags": []
+  },
+  {
+    "char": "🐝",
+    "category": "🌻动物与自然",
+    "name": "蜜蜂",
+    "tags": []
+  },
+  {
+    "char": "🪲",
+    "category": "🌻动物与自然",
+    "name": "甲虫",
+    "tags": []
+  },
+  {
+    "char": "🐞",
+    "category": "🌻动物与自然",
+    "name": "瓢虫",
+    "tags": []
+  },
+  {
+    "char": "🦗",
+    "category": "🌻动物与自然",
+    "name": "蟋蟀",
+    "tags": []
+  },
+  {
+    "char": "🪳",
+    "category": "🌻动物与自然",
+    "name": "蟑螂",
+    "tags": []
+  },
+  {
+    "char": "🕷️",
+    "category": "🌻动物与自然",
+    "name": "蜘蛛",
+    "tags": []
+  },
+  {
+    "char": "🕸️",
+    "category": "🌻动物与自然",
+    "name": "蜘蛛网",
+    "tags": []
+  },
+  {
+    "char": "🦂",
+    "category": "🌻动物与自然",
+    "name": "蝎子",
+    "tags": []
+  },
+  {
+    "char": "🦟",
+    "category": "🌻动物与自然",
+    "name": "蚊子",
+    "tags": []
+  },
+  {
+    "char": "🪰",
+    "category": "🌻动物与自然",
+    "name": "苍蝇",
+    "tags": []
+  },
+  {
+    "char": "🪱",
+    "category": "🌻动物与自然",
+    "name": "蠕虫",
+    "tags": []
+  },
+  {
+    "char": "🦠",
+    "category": "🌻动物与自然",
+    "name": "细菌",
+    "tags": []
+  },
+  {
+    "char": "💐",
+    "category": "🌻动物与自然",
+    "name": "花束",
+    "tags": []
+  },
+  {
+    "char": "🌸",
+    "category": "🌻动物与自然",
+    "name": "樱花",
+    "tags": []
+  },
+  {
+    "char": "💮",
+    "category": "🌻动物与自然",
+    "name": "白花",
+    "tags": []
+  },
+  {
+    "char": "🪷",
+    "category": "🌻动物与自然",
+    "name": "莲花",
+    "tags": []
+  },
+  {
+    "char": "🏵️",
+    "category": "🌻动物与自然",
+    "name": "圆形花饰",
+    "tags": []
+  },
+  {
+    "char": "🌹",
+    "category": "🌻动物与自然",
+    "name": "玫瑰",
+    "tags": []
+  },
+  {
+    "char": "🥀",
+    "category": "🌻动物与自然",
+    "name": "枯萎的花",
+    "tags": []
+  },
+  {
+    "char": "🌺",
+    "category": "🌻动物与自然",
+    "name": "芙蓉",
+    "tags": []
+  },
+  {
+    "char": "🌻",
+    "category": "🌻动物与自然",
+    "name": "向日葵",
+    "tags": []
+  },
+  {
+    "char": "🌼",
+    "category": "🌻动物与自然",
+    "name": "开花",
+    "tags": []
+  },
+  {
+    "char": "🌷",
+    "category": "🌻动物与自然",
+    "name": "郁金香",
+    "tags": []
+  },
+  {
+    "char": "🪻",
+    "category": "🌻动物与自然",
+    "name": "风信子",
+    "tags": []
+  },
+  {
+    "char": "🌱",
+    "category": "🌻动物与自然",
+    "name": "幼苗",
+    "tags": []
+  },
+  {
+    "char": "🪴",
+    "category": "🌻动物与自然",
+    "name": "盆栽植物",
+    "tags": []
+  },
+  {
+    "char": "🌲",
+    "category": "🌻动物与自然",
+    "name": "松树",
+    "tags": []
+  },
+  {
+    "char": "🌳",
+    "category": "🌻动物与自然",
+    "name": "落叶树",
+    "tags": []
+  },
+  {
+    "char": "🌴",
+    "category": "🌻动物与自然",
+    "name": "棕榈树",
+    "tags": []
+  },
+  {
+    "char": "🌵",
+    "category": "🌻动物与自然",
+    "name": "仙人掌",
+    "tags": []
+  },
+  {
+    "char": "🌾",
+    "category": "🌻动物与自然",
+    "name": "稻子",
+    "tags": []
+  },
+  {
+    "char": "🌿",
+    "category": "🌻动物与自然",
+    "name": "药草",
+    "tags": []
+  },
+  {
+    "char": "☘️",
+    "category": "🌻动物与自然",
+    "name": "三叶草",
+    "tags": []
+  },
+  {
+    "char": "🍀",
+    "category": "🌻动物与自然",
+    "name": "四叶草",
+    "tags": []
+  },
+  {
+    "char": "🍁",
+    "category": "🌻动物与自然",
+    "name": "枫叶",
+    "tags": []
+  },
+  {
+    "char": "🍂",
+    "category": "🌻动物与自然",
+    "name": "落叶",
+    "tags": []
+  },
+  {
+    "char": "🍃",
+    "category": "🌻动物与自然",
+    "name": "风吹叶落",
+    "tags": []
+  },
+  {
+    "char": "🪹",
+    "category": "🌻动物与自然",
+    "name": "空巢",
+    "tags": []
+  },
+  {
+    "char": "🪺",
+    "category": "🌻动物与自然",
+    "name": "有蛋的巢",
+    "tags": []
+  },
+  {
+    "char": "🍄",
+    "category": "🌻动物与自然",
+    "name": "蘑菇",
+    "tags": []
+  },
+  {
+    "char": "🪾",
+    "category": "🌻动物与自然",
+    "name": "无叶树",
+    "tags": []
+  },
+  {
+    "char": "🍇",
+    "category": "🍔食物与饮料",
+    "name": "葡萄",
+    "tags": []
+  },
+  {
+    "char": "🍈",
+    "category": "🍔食物与饮料",
+    "name": "甜瓜",
+    "tags": []
+  },
+  {
+    "char": "🍉",
+    "category": "🍔食物与饮料",
+    "name": "西瓜",
+    "tags": []
+  },
+  {
+    "char": "🍊",
+    "category": "🍔食物与饮料",
+    "name": "橘子",
+    "tags": []
+  },
+  {
+    "char": "🍋",
+    "category": "🍔食物与饮料",
+    "name": "柠檬",
+    "tags": []
+  },
+  {
+    "char": "🍋‍🟩",
+    "category": "🍔食物与饮料",
+    "name": "青柠",
+    "tags": []
+  },
+  {
+    "char": "🍌",
+    "category": "🍔食物与饮料",
+    "name": "香蕉",
+    "tags": []
+  },
+  {
+    "char": "🍍",
+    "category": "🍔食物与饮料",
+    "name": "菠萝",
+    "tags": []
+  },
+  {
+    "char": "🥭",
+    "category": "🍔食物与饮料",
+    "name": "芒果",
+    "tags": []
+  },
+  {
+    "char": "🍎",
+    "category": "🍔食物与饮料",
+    "name": "红苹果",
+    "tags": []
+  },
+  {
+    "char": "🍏",
+    "category": "🍔食物与饮料",
+    "name": "青苹果",
+    "tags": []
+  },
+  {
+    "char": "🍐",
+    "category": "🍔食物与饮料",
+    "name": "梨",
+    "tags": []
+  },
+  {
+    "char": "🍑",
+    "category": "🍔食物与饮料",
+    "name": "桃",
+    "tags": []
+  },
+  {
+    "char": "🍒",
+    "category": "🍔食物与饮料",
+    "name": "樱桃",
+    "tags": []
+  },
+  {
+    "char": "🍓",
+    "category": "🍔食物与饮料",
+    "name": "草莓",
+    "tags": []
+  },
+  {
+    "char": "🫐",
+    "category": "🍔食物与饮料",
+    "name": "蓝莓",
+    "tags": []
+  },
+  {
+    "char": "🥝",
+    "category": "🍔食物与饮料",
+    "name": "猕猴桃",
+    "tags": []
+  },
+  {
+    "char": "🍅",
+    "category": "🍔食物与饮料",
+    "name": "西红柿",
+    "tags": []
+  },
+  {
+    "char": "🫒",
+    "category": "🍔食物与饮料",
+    "name": "橄榄",
+    "tags": []
+  },
+  {
+    "char": "🥥",
+    "category": "🍔食物与饮料",
+    "name": "椰子",
+    "tags": []
+  },
+  {
+    "char": "🥑",
+    "category": "🍔食物与饮料",
+    "name": "鳄梨",
+    "tags": []
+  },
+  {
+    "char": "🍆",
+    "category": "🍔食物与饮料",
+    "name": "茄子",
+    "tags": []
+  },
+  {
+    "char": "🥔",
+    "category": "🍔食物与饮料",
+    "name": "土豆",
+    "tags": []
+  },
+  {
+    "char": "🥕",
+    "category": "🍔食物与饮料",
+    "name": "胡萝卜",
+    "tags": []
+  },
+  {
+    "char": "🌽",
+    "category": "🍔食物与饮料",
+    "name": "玉米",
+    "tags": []
+  },
+  {
+    "char": "🌶️",
+    "category": "🍔食物与饮料",
+    "name": "红辣椒",
+    "tags": []
+  },
+  {
+    "char": "🫑",
+    "category": "🍔食物与饮料",
+    "name": "灯笼椒",
+    "tags": []
+  },
+  {
+    "char": "🥒",
+    "category": "🍔食物与饮料",
+    "name": "黄瓜",
+    "tags": []
+  },
+  {
+    "char": "🥬",
+    "category": "🍔食物与饮料",
+    "name": "绿叶蔬菜",
+    "tags": []
+  },
+  {
+    "char": "🥦",
+    "category": "🍔食物与饮料",
+    "name": "西兰花",
+    "tags": []
+  },
+  {
+    "char": "🧄",
+    "category": "🍔食物与饮料",
+    "name": "蒜",
+    "tags": []
+  },
+  {
+    "char": "🧅",
+    "category": "🍔食物与饮料",
+    "name": "洋葱",
+    "tags": []
+  },
+  {
+    "char": "🥜",
+    "category": "🍔食物与饮料",
+    "name": "花生",
+    "tags": []
+  },
+  {
+    "char": "🫘",
+    "category": "🍔食物与饮料",
+    "name": "豆",
+    "tags": []
+  },
+  {
+    "char": "🌰",
+    "category": "🍔食物与饮料",
+    "name": "栗子",
+    "tags": []
+  },
+  {
+    "char": "🫚",
+    "category": "🍔食物与饮料",
+    "name": "姜",
+    "tags": []
+  },
+  {
+    "char": "🫛",
+    "category": "🍔食物与饮料",
+    "name": "豌豆荚",
+    "tags": []
+  },
+  {
+    "char": "🍄‍🟫",
+    "category": "🍔食物与饮料",
+    "name": "褐色蘑菇",
+    "tags": []
+  },
+  {
+    "char": "🫜",
+    "category": "🍔食物与饮料",
+    "name": "根菜",
+    "tags": []
+  },
+  {
+    "char": "🍞",
+    "category": "🍔食物与饮料",
+    "name": "面包",
+    "tags": []
+  },
+  {
+    "char": "🥐",
+    "category": "🍔食物与饮料",
+    "name": "羊角面包",
+    "tags": []
+  },
+  {
+    "char": "🥖",
+    "category": "🍔食物与饮料",
+    "name": "法式长棍面包",
+    "tags": []
+  },
+  {
+    "char": "🫓",
+    "category": "🍔食物与饮料",
+    "name": "扁面包",
+    "tags": []
+  },
+  {
+    "char": "🥨",
+    "category": "🍔食物与饮料",
+    "name": "椒盐卷饼",
+    "tags": []
+  },
+  {
+    "char": "🥯",
+    "category": "🍔食物与饮料",
+    "name": "面包圈",
+    "tags": []
+  },
+  {
+    "char": "🥞",
+    "category": "🍔食物与饮料",
+    "name": "烙饼",
+    "tags": []
+  },
+  {
+    "char": "🧇",
+    "category": "🍔食物与饮料",
+    "name": "华夫饼",
+    "tags": []
+  },
+  {
+    "char": "🧀",
+    "category": "🍔食物与饮料",
+    "name": "芝士",
+    "tags": []
+  },
+  {
+    "char": "🍖",
+    "category": "🍔食物与饮料",
+    "name": "排骨",
+    "tags": []
+  },
+  {
+    "char": "🍗",
+    "category": "🍔食物与饮料",
+    "name": "家禽的腿",
+    "tags": []
+  },
+  {
+    "char": "🥩",
+    "category": "🍔食物与饮料",
+    "name": "肉块",
+    "tags": []
+  },
+  {
+    "char": "🥓",
+    "category": "🍔食物与饮料",
+    "name": "培根",
+    "tags": []
+  },
+  {
+    "char": "🍔",
+    "category": "🍔食物与饮料",
+    "name": "汉堡",
+    "tags": []
+  },
+  {
+    "char": "🍟",
+    "category": "🍔食物与饮料",
+    "name": "薯条",
+    "tags": []
+  },
+  {
+    "char": "🍕",
+    "category": "🍔食物与饮料",
+    "name": "披萨",
+    "tags": []
+  },
+  {
+    "char": "🌭",
+    "category": "🍔食物与饮料",
+    "name": "热狗",
+    "tags": []
+  },
+  {
+    "char": "🥪",
+    "category": "🍔食物与饮料",
+    "name": "三明治",
+    "tags": []
+  },
+  {
+    "char": "🌮",
+    "category": "🍔食物与饮料",
+    "name": "墨西哥卷饼",
+    "tags": []
+  },
+  {
+    "char": "🌯",
+    "category": "🍔食物与饮料",
+    "name": "墨西哥玉米煎饼",
+    "tags": []
+  },
+  {
+    "char": "🫔",
+    "category": "🍔食物与饮料",
+    "name": "墨西哥粽子",
+    "tags": []
+  },
+  {
+    "char": "🥙",
+    "category": "🍔食物与饮料",
+    "name": "夹心饼",
+    "tags": []
+  },
+  {
+    "char": "🧆",
+    "category": "🍔食物与饮料",
+    "name": "炸豆丸子",
+    "tags": []
+  },
+  {
+    "char": "🥚",
+    "category": "🍔食物与饮料",
+    "name": "蛋",
+    "tags": []
+  },
+  {
+    "char": "🍳",
+    "category": "🍔食物与饮料",
+    "name": "煎蛋",
+    "tags": []
+  },
+  {
+    "char": "🥘",
+    "category": "🍔食物与饮料",
+    "name": "装有食物的浅底锅",
+    "tags": []
+  },
+  {
+    "char": "🍲",
+    "category": "🍔食物与饮料",
+    "name": "一锅食物",
+    "tags": []
+  },
+  {
+    "char": "🫕",
+    "category": "🍔食物与饮料",
+    "name": "奶酪火锅",
+    "tags": []
+  },
+  {
+    "char": "🥣",
+    "category": "🍔食物与饮料",
+    "name": "碗勺",
+    "tags": []
+  },
+  {
+    "char": "🥗",
+    "category": "🍔食物与饮料",
+    "name": "绿色沙拉",
+    "tags": []
+  },
+  {
+    "char": "🍿",
+    "category": "🍔食物与饮料",
+    "name": "爆米花",
+    "tags": []
+  },
+  {
+    "char": "🧈",
+    "category": "🍔食物与饮料",
+    "name": "黄油",
+    "tags": []
+  },
+  {
+    "char": "🧂",
+    "category": "🍔食物与饮料",
+    "name": "盐",
+    "tags": []
+  },
+  {
+    "char": "🥫",
+    "category": "🍔食物与饮料",
+    "name": "罐头食品",
+    "tags": []
+  },
+  {
+    "char": "🍱",
+    "category": "🍔食物与饮料",
+    "name": "盒饭",
+    "tags": []
+  },
+  {
+    "char": "🍘",
+    "category": "🍔食物与饮料",
+    "name": "米饼",
+    "tags": []
+  },
+  {
+    "char": "🍙",
+    "category": "🍔食物与饮料",
+    "name": "饭团",
+    "tags": []
+  },
+  {
+    "char": "🍚",
+    "category": "🍔食物与饮料",
+    "name": "米饭",
+    "tags": []
+  },
+  {
+    "char": "🍛",
+    "category": "🍔食物与饮料",
+    "name": "咖喱饭",
+    "tags": []
+  },
+  {
+    "char": "🍜",
+    "category": "🍔食物与饮料",
+    "name": "面条",
+    "tags": []
+  },
+  {
+    "char": "🍝",
+    "category": "🍔食物与饮料",
+    "name": "意粉",
+    "tags": []
+  },
+  {
+    "char": "🍠",
+    "category": "🍔食物与饮料",
+    "name": "烤红薯",
+    "tags": []
+  },
+  {
+    "char": "🍢",
+    "category": "🍔食物与饮料",
+    "name": "关东煮",
+    "tags": []
+  },
+  {
+    "char": "🍣",
+    "category": "🍔食物与饮料",
+    "name": "寿司",
+    "tags": []
+  },
+  {
+    "char": "🍤",
+    "category": "🍔食物与饮料",
+    "name": "天妇罗",
+    "tags": []
+  },
+  {
+    "char": "🍥",
+    "category": "🍔食物与饮料",
+    "name": "鱼板",
+    "tags": []
+  },
+  {
+    "char": "🥮",
+    "category": "🍔食物与饮料",
+    "name": "月饼",
+    "tags": []
+  },
+  {
+    "char": "🍡",
+    "category": "🍔食物与饮料",
+    "name": "团子",
+    "tags": []
+  },
+  {
+    "char": "🥟",
+    "category": "🍔食物与饮料",
+    "name": "饺子",
+    "tags": []
+  },
+  {
+    "char": "🥠",
+    "category": "🍔食物与饮料",
+    "name": "幸运饼干",
+    "tags": []
+  },
+  {
+    "char": "🥡",
+    "category": "🍔食物与饮料",
+    "name": "外卖盒",
+    "tags": []
+  },
+  {
+    "char": "🍦",
+    "category": "🍔食物与饮料",
+    "name": "圆筒冰激凌",
+    "tags": []
+  },
+  {
+    "char": "🍧",
+    "category": "🍔食物与饮料",
+    "name": "刨冰",
+    "tags": []
+  },
+  {
+    "char": "🍨",
+    "category": "🍔食物与饮料",
+    "name": "冰淇淋",
+    "tags": []
+  },
+  {
+    "char": "🍩",
+    "category": "🍔食物与饮料",
+    "name": "甜甜圈",
+    "tags": []
+  },
+  {
+    "char": "🍪",
+    "category": "🍔食物与饮料",
+    "name": "饼干",
+    "tags": []
+  },
+  {
+    "char": "🎂",
+    "category": "🍔食物与饮料",
+    "name": "生日蛋糕",
+    "tags": []
+  },
+  {
+    "char": "🍰",
+    "category": "🍔食物与饮料",
+    "name": "水果蛋糕",
+    "tags": []
+  },
+  {
+    "char": "🧁",
+    "category": "🍔食物与饮料",
+    "name": "纸杯蛋糕",
+    "tags": []
+  },
+  {
+    "char": "🥧",
+    "category": "🍔食物与饮料",
+    "name": "派",
+    "tags": []
+  },
+  {
+    "char": "🍫",
+    "category": "🍔食物与饮料",
+    "name": "巧克力",
+    "tags": []
+  },
+  {
+    "char": "🍬",
+    "category": "🍔食物与饮料",
+    "name": "糖",
+    "tags": []
+  },
+  {
+    "char": "🍭",
+    "category": "🍔食物与饮料",
+    "name": "棒棒糖",
+    "tags": []
+  },
+  {
+    "char": "🍮",
+    "category": "🍔食物与饮料",
+    "name": "奶黄",
+    "tags": []
+  },
+  {
+    "char": "🍯",
+    "category": "🍔食物与饮料",
+    "name": "蜂蜜",
+    "tags": []
+  },
+  {
+    "char": "🍼",
+    "category": "🍔食物与饮料",
+    "name": "奶瓶",
+    "tags": []
+  },
+  {
+    "char": "🥛",
+    "category": "🍔食物与饮料",
+    "name": "一杯奶",
+    "tags": []
+  },
+  {
+    "char": "☕️",
+    "category": "🍔食物与饮料",
+    "name": "热饮",
+    "tags": []
+  },
+  {
+    "char": "🫖",
+    "category": "🍔食物与饮料",
+    "name": "茶壶",
+    "tags": []
+  },
+  {
+    "char": "🍵",
+    "category": "🍔食物与饮料",
+    "name": "热茶",
+    "tags": []
+  },
+  {
+    "char": "🍶",
+    "category": "🍔食物与饮料",
+    "name": "清酒",
+    "tags": []
+  },
+  {
+    "char": "🍾",
+    "category": "🍔食物与饮料",
+    "name": "开香槟",
+    "tags": []
+  },
+  {
+    "char": "🍷",
+    "category": "🍔食物与饮料",
+    "name": "葡萄酒",
+    "tags": []
+  },
+  {
+    "char": "🍸️",
+    "category": "🍔食物与饮料",
+    "name": "鸡尾酒",
+    "tags": []
+  },
+  {
+    "char": "🍹",
+    "category": "🍔食物与饮料",
+    "name": "热带水果饮料",
+    "tags": []
+  },
+  {
+    "char": "🍺",
+    "category": "🍔食物与饮料",
+    "name": "啤酒",
+    "tags": []
+  },
+  {
+    "char": "🍻",
+    "category": "🍔食物与饮料",
+    "name": "干杯",
+    "tags": []
+  },
+  {
+    "char": "🥂",
+    "category": "🍔食物与饮料",
+    "name": "碰杯",
+    "tags": []
+  },
+  {
+    "char": "🥃",
+    "category": "🍔食物与饮料",
+    "name": "平底杯",
+    "tags": []
+  },
+  {
+    "char": "🫗",
+    "category": "🍔食物与饮料",
+    "name": "倾倒液体",
+    "tags": []
+  },
+  {
+    "char": "🥤",
+    "category": "🍔食物与饮料",
+    "name": "带吸管杯",
+    "tags": []
+  },
+  {
+    "char": "🧋",
+    "category": "🍔食物与饮料",
+    "name": "珍珠奶茶",
+    "tags": []
+  },
+  {
+    "char": "🧃",
+    "category": "🍔食物与饮料",
+    "name": "饮料盒",
+    "tags": []
+  },
+  {
+    "char": "🧉",
+    "category": "🍔食物与饮料",
+    "name": "马黛茶",
+    "tags": []
+  },
+  {
+    "char": "🧊",
+    "category": "🍔食物与饮料",
+    "name": "冰块",
+    "tags": []
+  },
+  {
+    "char": "🥢",
+    "category": "🍔食物与饮料",
+    "name": "筷子",
+    "tags": []
+  },
+  {
+    "char": "🍽️",
+    "category": "🍔食物与饮料",
+    "name": "餐具",
+    "tags": []
+  },
+  {
+    "char": "🍴",
+    "category": "🍔食物与饮料",
+    "name": "刀叉",
+    "tags": []
+  },
+  {
+    "char": "🥄",
+    "category": "🍔食物与饮料",
+    "name": "匙",
+    "tags": []
+  },
+  {
+    "char": "🔪",
+    "category": "🍔食物与饮料",
+    "name": "菜刀",
+    "tags": []
+  },
+  {
+    "char": "🫙",
+    "category": "🍔食物与饮料",
+    "name": "罐",
+    "tags": []
+  },
+  {
+    "char": "🏺",
+    "category": "🍔食物与饮料",
+    "name": "双耳瓶",
+    "tags": []
+  },
+  {
+    "char": "🌍️",
+    "category": "🌍地点",
+    "name": "地球上的欧洲非洲",
+    "tags": []
+  },
+  {
+    "char": "🌎️",
+    "category": "🌍地点",
+    "name": "地球上的美洲",
+    "tags": []
+  },
+  {
+    "char": "🌏️",
+    "category": "🌍地点",
+    "name": "地球上的亚洲澳洲",
+    "tags": []
+  },
+  {
+    "char": "🌐",
+    "category": "🌍地点",
+    "name": "带经纬线的地球",
+    "tags": []
+  },
+  {
+    "char": "🗺️",
+    "category": "🌍地点",
+    "name": "世界地图",
+    "tags": []
+  },
+  {
+    "char": "🗾",
+    "category": "🌍地点",
+    "name": "日本地图",
+    "tags": []
+  },
+  {
+    "char": "🧭",
+    "category": "🌍地点",
+    "name": "指南针",
+    "tags": []
+  },
+  {
+    "char": "🏔️",
+    "category": "🌍地点",
+    "name": "雪山",
+    "tags": []
+  },
+  {
+    "char": "⛰️",
+    "category": "🌍地点",
+    "name": "山",
+    "tags": []
+  },
+  {
+    "char": "🌋",
+    "category": "🌍地点",
+    "name": "火山",
+    "tags": []
+  },
+  {
+    "char": "🗻",
+    "category": "🌍地点",
+    "name": "富士山",
+    "tags": []
+  },
+  {
+    "char": "🏕️",
+    "category": "🌍地点",
+    "name": "露营",
+    "tags": []
+  },
+  {
+    "char": "🏖️",
+    "category": "🌍地点",
+    "name": "沙滩伞",
+    "tags": []
+  },
+  {
+    "char": "🏜️",
+    "category": "🌍地点",
+    "name": "沙漠",
+    "tags": []
+  },
+  {
+    "char": "🏝️",
+    "category": "🌍地点",
+    "name": "无人荒岛",
+    "tags": []
+  },
+  {
+    "char": "🏞️",
+    "category": "🌍地点",
+    "name": "国家公园",
+    "tags": []
+  },
+  {
+    "char": "🏟️",
+    "category": "🌍地点",
+    "name": "体育馆",
+    "tags": []
+  },
+  {
+    "char": "🏛️",
+    "category": "🌍地点",
+    "name": "古典建筑",
+    "tags": []
+  },
+  {
+    "char": "🏗️",
+    "category": "🌍地点",
+    "name": "施工",
+    "tags": []
+  },
+  {
+    "char": "🧱",
+    "category": "🌍地点",
+    "name": "砖",
+    "tags": []
+  },
+  {
+    "char": "🪨",
+    "category": "🌍地点",
+    "name": "岩石",
+    "tags": []
+  },
+  {
+    "char": "🪵",
+    "category": "🌍地点",
+    "name": "木头",
+    "tags": []
+  },
+  {
+    "char": "🛖",
+    "category": "🌍地点",
+    "name": "小屋",
+    "tags": []
+  },
+  {
+    "char": "🏘️",
+    "category": "🌍地点",
+    "name": "房屋建筑",
+    "tags": []
+  },
+  {
+    "char": "🏚️",
+    "category": "🌍地点",
+    "name": "废墟",
+    "tags": []
+  },
+  {
+    "char": "🏠️",
+    "category": "🌍地点",
+    "name": "房子",
+    "tags": []
+  },
+  {
+    "char": "🏡",
+    "category": "🌍地点",
+    "name": "别墅",
+    "tags": []
+  },
+  {
+    "char": "🏢",
+    "category": "🌍地点",
+    "name": "办公楼",
+    "tags": []
+  },
+  {
+    "char": "🏣",
+    "category": "🌍地点",
+    "name": "日本邮局",
+    "tags": []
+  },
+  {
+    "char": "🏤",
+    "category": "🌍地点",
+    "name": "邮局",
+    "tags": []
+  },
+  {
+    "char": "🏥",
+    "category": "🌍地点",
+    "name": "医院",
+    "tags": []
+  },
+  {
+    "char": "🏦",
+    "category": "🌍地点",
+    "name": "银行",
+    "tags": []
+  },
+  {
+    "char": "🏨",
+    "category": "🌍地点",
+    "name": "酒店",
+    "tags": []
+  },
+  {
+    "char": "🏩",
+    "category": "🌍地点",
+    "name": "情人酒店",
+    "tags": []
+  },
+  {
+    "char": "🏪",
+    "category": "🌍地点",
+    "name": "便利店",
+    "tags": []
+  },
+  {
+    "char": "🏫",
+    "category": "🌍地点",
+    "name": "学校",
+    "tags": []
+  },
+  {
+    "char": "🏬",
+    "category": "🌍地点",
+    "name": "商场",
+    "tags": []
+  },
+  {
+    "char": "🏭️",
+    "category": "🌍地点",
+    "name": "工厂",
+    "tags": []
+  },
+  {
+    "char": "🏯",
+    "category": "🌍地点",
+    "name": "日本城堡",
+    "tags": []
+  },
+  {
+    "char": "🏰",
+    "category": "🌍地点",
+    "name": "欧洲城堡",
+    "tags": []
+  },
+  {
+    "char": "💒",
+    "category": "🌍地点",
+    "name": "婚礼",
+    "tags": []
+  },
+  {
+    "char": "🗼",
+    "category": "🌍地点",
+    "name": "东京塔",
+    "tags": []
+  },
+  {
+    "char": "🗽",
+    "category": "🌍地点",
+    "name": "自由女神像",
+    "tags": []
+  },
+  {
+    "char": "⛪️",
+    "category": "🌍地点",
+    "name": "教堂",
+    "tags": []
+  },
+  {
+    "char": "🕌",
+    "category": "🌍地点",
+    "name": "清真寺",
+    "tags": []
+  },
+  {
+    "char": "🛕",
+    "category": "🌍地点",
+    "name": "印度寺庙",
+    "tags": []
+  },
+  {
+    "char": "🕍",
+    "category": "🌍地点",
+    "name": "犹太教堂",
+    "tags": []
+  },
+  {
+    "char": "⛩️",
+    "category": "🌍地点",
+    "name": "神社",
+    "tags": []
+  },
+  {
+    "char": "🕋",
+    "category": "🌍地点",
+    "name": "克尔白",
+    "tags": []
+  },
+  {
+    "char": "⛲️",
+    "category": "🌍地点",
+    "name": "喷泉",
+    "tags": []
+  },
+  {
+    "char": "⛺️",
+    "category": "🌍地点",
+    "name": "帐篷",
+    "tags": []
+  },
+  {
+    "char": "🌁",
+    "category": "🌍地点",
+    "name": "有雾",
+    "tags": []
+  },
+  {
+    "char": "🌃",
+    "category": "🌍地点",
+    "name": "夜晚",
+    "tags": []
+  },
+  {
+    "char": "🏙️",
+    "category": "🌍地点",
+    "name": "城市风光",
+    "tags": []
+  },
+  {
+    "char": "🌄",
+    "category": "🌍地点",
+    "name": "山顶日出",
+    "tags": []
+  },
+  {
+    "char": "🌅",
+    "category": "🌍地点",
+    "name": "日出",
+    "tags": []
+  },
+  {
+    "char": "🌆",
+    "category": "🌍地点",
+    "name": "城市黄昏",
+    "tags": []
+  },
+  {
+    "char": "🌇",
+    "category": "🌍地点",
+    "name": "日落",
+    "tags": []
+  },
+  {
+    "char": "🌉",
+    "category": "🌍地点",
+    "name": "夜幕下的桥",
+    "tags": []
+  },
+  {
+    "char": "♨️",
+    "category": "🌍地点",
+    "name": "温泉",
+    "tags": []
+  },
+  {
+    "char": "🎠",
+    "category": "🌍地点",
+    "name": "旋转木马",
+    "tags": []
+  },
+  {
+    "char": "🛝",
+    "category": "🌍地点",
+    "name": "游乐场滑梯",
+    "tags": []
+  },
+  {
+    "char": "🎡",
+    "category": "🌍地点",
+    "name": "摩天轮",
+    "tags": []
+  },
+  {
+    "char": "🎢",
+    "category": "🌍地点",
+    "name": "过山车",
+    "tags": []
+  },
+  {
+    "char": "💈",
+    "category": "🌍地点",
+    "name": "理发店",
+    "tags": []
+  },
+  {
+    "char": "🎪",
+    "category": "🌍地点",
+    "name": "马戏团帐篷",
+    "tags": []
+  },
+  {
+    "char": "🚂",
+    "category": "🌍地点",
+    "name": "蒸汽火车",
+    "tags": []
+  },
+  {
+    "char": "🚃",
+    "category": "🌍地点",
+    "name": "轨道车",
+    "tags": []
+  },
+  {
+    "char": "🚄",
+    "category": "🌍地点",
+    "name": "高速列车",
+    "tags": []
+  },
+  {
+    "char": "🚅",
+    "category": "🌍地点",
+    "name": "子弹头高速列车",
+    "tags": []
+  },
+  {
+    "char": "🚆",
+    "category": "🌍地点",
+    "name": "火车",
+    "tags": []
+  },
+  {
+    "char": "🚇️",
+    "category": "🌍地点",
+    "name": "地铁",
+    "tags": []
+  },
+  {
+    "char": "🚈",
+    "category": "🌍地点",
+    "name": "轻轨",
+    "tags": []
+  },
+  {
+    "char": "🚉",
+    "category": "🌍地点",
+    "name": "车站",
+    "tags": []
+  },
+  {
+    "char": "🚊",
+    "category": "🌍地点",
+    "name": "路面电车",
+    "tags": []
+  },
+  {
+    "char": "🚝",
+    "category": "🌍地点",
+    "name": "单轨",
+    "tags": []
+  },
+  {
+    "char": "🚞",
+    "category": "🌍地点",
+    "name": "山区铁路",
+    "tags": []
+  },
+  {
+    "char": "🚋",
+    "category": "🌍地点",
+    "name": "有轨电车",
+    "tags": []
+  },
+  {
+    "char": "🚌",
+    "category": "🌍地点",
+    "name": "公交车",
+    "tags": []
+  },
+  {
+    "char": "🚍️",
+    "category": "🌍地点",
+    "name": "迎面驶来的公交车",
+    "tags": []
+  },
+  {
+    "char": "🚎",
+    "category": "🌍地点",
+    "name": "无轨电车",
+    "tags": []
+  },
+  {
+    "char": "🚐",
+    "category": "🌍地点",
+    "name": "小巴",
+    "tags": []
+  },
+  {
+    "char": "🚑️",
+    "category": "🌍地点",
+    "name": "救护车",
+    "tags": []
+  },
+  {
+    "char": "🚒",
+    "category": "🌍地点",
+    "name": "消防车",
+    "tags": []
+  },
+  {
+    "char": "🚓",
+    "category": "🌍地点",
+    "name": "警车",
+    "tags": []
+  },
+  {
+    "char": "🚔️",
+    "category": "🌍地点",
+    "name": "迎面驶来的警车",
+    "tags": []
+  },
+  {
+    "char": "🚕",
+    "category": "🌍地点",
+    "name": "出租车",
+    "tags": []
+  },
+  {
+    "char": "🚖",
+    "category": "🌍地点",
+    "name": "迎面驶来的出租车",
+    "tags": []
+  },
+  {
+    "char": "🚗",
+    "category": "🌍地点",
+    "name": "汽车",
+    "tags": []
+  },
+  {
+    "char": "🚘️",
+    "category": "🌍地点",
+    "name": "迎面驶来的汽车",
+    "tags": []
+  },
+  {
+    "char": "🚙",
+    "category": "🌍地点",
+    "name": "运动型多用途车",
+    "tags": []
+  },
+  {
+    "char": "🛻",
+    "category": "🌍地点",
+    "name": "敞蓬小型载货卡车",
+    "tags": []
+  },
+  {
+    "char": "🚚",
+    "category": "🌍地点",
+    "name": "货车",
+    "tags": []
+  },
+  {
+    "char": "🚛",
+    "category": "🌍地点",
+    "name": "铰接式货车",
+    "tags": []
+  },
+  {
+    "char": "🚜",
+    "category": "🌍地点",
+    "name": "拖拉机",
+    "tags": []
+  },
+  {
+    "char": "🏎️",
+    "category": "🌍地点",
+    "name": "赛车",
+    "tags": []
+  },
+  {
+    "char": "🏍️",
+    "category": "🌍地点",
+    "name": "摩托车",
+    "tags": []
+  },
+  {
+    "char": "🛵",
+    "category": "🌍地点",
+    "name": "小型摩托车",
+    "tags": []
+  },
+  {
+    "char": "🦽",
+    "category": "🌍地点",
+    "name": "手动轮椅",
+    "tags": []
+  },
+  {
+    "char": "🦼",
+    "category": "🌍地点",
+    "name": "电动轮椅",
+    "tags": []
+  },
+  {
+    "char": "🛺",
+    "category": "🌍地点",
+    "name": "三轮摩托车",
+    "tags": []
+  },
+  {
+    "char": "🚲️",
+    "category": "🌍地点",
+    "name": "自行车",
+    "tags": []
+  },
+  {
+    "char": "🛴",
+    "category": "🌍地点",
+    "name": "滑板车",
+    "tags": []
+  },
+  {
+    "char": "🛹",
+    "category": "🌍地点",
+    "name": "滑板",
+    "tags": []
+  },
+  {
+    "char": "🛼",
+    "category": "🌍地点",
+    "name": "四轮滑冰鞋",
+    "tags": []
+  },
+  {
+    "char": "🚏",
+    "category": "🌍地点",
+    "name": "公交车站",
+    "tags": []
+  },
+  {
+    "char": "🛣️",
+    "category": "🌍地点",
+    "name": "高速公路",
+    "tags": []
+  },
+  {
+    "char": "🛤️",
+    "category": "🌍地点",
+    "name": "铁轨",
+    "tags": []
+  },
+  {
+    "char": "🛢️",
+    "category": "🌍地点",
+    "name": "石油桶",
+    "tags": []
+  },
+  {
+    "char": "⛽️",
+    "category": "🌍地点",
+    "name": "油泵",
+    "tags": []
+  },
+  {
+    "char": "🛞",
+    "category": "🌍地点",
+    "name": "车轮",
+    "tags": []
+  },
+  {
+    "char": "🚨",
+    "category": "🌍地点",
+    "name": "警车灯",
+    "tags": []
+  },
+  {
+    "char": "🚥",
+    "category": "🌍地点",
+    "name": "横向的红绿灯",
+    "tags": []
+  },
+  {
+    "char": "🚦",
+    "category": "🌍地点",
+    "name": "纵向的红绿灯",
+    "tags": []
+  },
+  {
+    "char": "🛑",
+    "category": "🌍地点",
+    "name": "停止标志",
+    "tags": []
+  },
+  {
+    "char": "🚧",
+    "category": "🌍地点",
+    "name": "路障",
+    "tags": []
+  },
+  {
+    "char": "⚓️",
+    "category": "🌍地点",
+    "name": "锚",
+    "tags": []
+  },
+  {
+    "char": "🛟",
+    "category": "🌍地点",
+    "name": "救生圈",
+    "tags": []
+  },
+  {
+    "char": "⛵️",
+    "category": "🌍地点",
+    "name": "帆船",
+    "tags": []
+  },
+  {
+    "char": "🛶",
+    "category": "🌍地点",
+    "name": "独木舟",
+    "tags": []
+  },
+  {
+    "char": "🚤",
+    "category": "🌍地点",
+    "name": "快艇",
+    "tags": []
+  },
+  {
+    "char": "🛳️",
+    "category": "🌍地点",
+    "name": "客轮",
+    "tags": []
+  },
+  {
+    "char": "⛴️",
+    "category": "🌍地点",
+    "name": "渡轮",
+    "tags": []
+  },
+  {
+    "char": "🛥️",
+    "category": "🌍地点",
+    "name": "摩托艇",
+    "tags": []
+  },
+  {
+    "char": "🚢",
+    "category": "🌍地点",
+    "name": "船",
+    "tags": []
+  },
+  {
+    "char": "✈️",
+    "category": "🌍地点",
+    "name": "飞机",
+    "tags": []
+  },
+  {
+    "char": "🛩️",
+    "category": "🌍地点",
+    "name": "小型飞机",
+    "tags": []
+  },
+  {
+    "char": "🛫",
+    "category": "🌍地点",
+    "name": "航班起飞",
+    "tags": []
+  },
+  {
+    "char": "🛬",
+    "category": "🌍地点",
+    "name": "航班降落",
+    "tags": []
+  },
+  {
+    "char": "🪂",
+    "category": "🌍地点",
+    "name": "降落伞",
+    "tags": []
+  },
+  {
+    "char": "💺",
+    "category": "🌍地点",
+    "name": "座位",
+    "tags": []
+  },
+  {
+    "char": "🚁",
+    "category": "🌍地点",
+    "name": "直升机",
+    "tags": []
+  },
+  {
+    "char": "🚟",
+    "category": "🌍地点",
+    "name": "空轨",
+    "tags": []
+  },
+  {
+    "char": "🚠",
+    "category": "🌍地点",
+    "name": "缆车",
+    "tags": []
+  },
+  {
+    "char": "🚡",
+    "category": "🌍地点",
+    "name": "索道",
+    "tags": []
+  },
+  {
+    "char": "🛰️",
+    "category": "🌍地点",
+    "name": "卫星",
+    "tags": []
+  },
+  {
+    "char": "🚀",
+    "category": "🌍地点",
+    "name": "火箭",
+    "tags": []
+  },
+  {
+    "char": "🛸",
+    "category": "🌍地点",
+    "name": "飞碟",
+    "tags": []
+  },
+  {
+    "char": "🛎️",
+    "category": "🌍地点",
+    "name": "服务铃",
+    "tags": []
+  },
+  {
+    "char": "🧳",
+    "category": "🌍地点",
+    "name": "行李箱",
+    "tags": []
+  },
+  {
+    "char": "⌛️",
+    "category": "🌍地点",
+    "name": "沙漏",
+    "tags": []
+  },
+  {
+    "char": "⏳️",
+    "category": "🌍地点",
+    "name": "沙正往下流的沙漏",
+    "tags": []
+  },
+  {
+    "char": "⌚️",
+    "category": "🌍地点",
+    "name": "手表",
+    "tags": []
+  },
+  {
+    "char": "⏰️",
+    "category": "🌍地点",
+    "name": "闹钟",
+    "tags": []
+  },
+  {
+    "char": "⏱️",
+    "category": "🌍地点",
+    "name": "秒表",
+    "tags": []
+  },
+  {
+    "char": "⏲️",
+    "category": "🌍地点",
+    "name": "定时器",
+    "tags": []
+  },
+  {
+    "char": "🕰️",
+    "category": "🌍地点",
+    "name": "座钟",
+    "tags": []
+  },
+  {
+    "char": "🕛️",
+    "category": "🌍地点",
+    "name": "十二点",
+    "tags": []
+  },
+  {
+    "char": "🕧️",
+    "category": "🌍地点",
+    "name": "十二点半",
+    "tags": []
+  },
+  {
+    "char": "🕐️",
+    "category": "🌍地点",
+    "name": "一点",
+    "tags": []
+  },
+  {
+    "char": "🕜️",
+    "category": "🌍地点",
+    "name": "一点半",
+    "tags": []
+  },
+  {
+    "char": "🕑️",
+    "category": "🌍地点",
+    "name": "两点",
+    "tags": []
+  },
+  {
+    "char": "🕝️",
+    "category": "🌍地点",
+    "name": "两点半",
+    "tags": []
+  },
+  {
+    "char": "🕒️",
+    "category": "🌍地点",
+    "name": "三点",
+    "tags": []
+  },
+  {
+    "char": "🕞️",
+    "category": "🌍地点",
+    "name": "三点半",
+    "tags": []
+  },
+  {
+    "char": "🕓️",
+    "category": "🌍地点",
+    "name": "四点",
+    "tags": []
+  },
+  {
+    "char": "🕟️",
+    "category": "🌍地点",
+    "name": "四点半",
+    "tags": []
+  },
+  {
+    "char": "🕔️",
+    "category": "🌍地点",
+    "name": "五点",
+    "tags": []
+  },
+  {
+    "char": "🕠️",
+    "category": "🌍地点",
+    "name": "五点半",
+    "tags": []
+  },
+  {
+    "char": "🕕️",
+    "category": "🌍地点",
+    "name": "六点",
+    "tags": []
+  },
+  {
+    "char": "🕡️",
+    "category": "🌍地点",
+    "name": "六点半",
+    "tags": []
+  },
+  {
+    "char": "🕖️",
+    "category": "🌍地点",
+    "name": "七点",
+    "tags": []
+  },
+  {
+    "char": "🕢️",
+    "category": "🌍地点",
+    "name": "七点半",
+    "tags": []
+  },
+  {
+    "char": "🕗️",
+    "category": "🌍地点",
+    "name": "八点",
+    "tags": []
+  },
+  {
+    "char": "🕣️",
+    "category": "🌍地点",
+    "name": "八点半",
+    "tags": []
+  },
+  {
+    "char": "🕘️",
+    "category": "🌍地点",
+    "name": "九点",
+    "tags": []
+  },
+  {
+    "char": "🕤️",
+    "category": "🌍地点",
+    "name": "九点半",
+    "tags": []
+  },
+  {
+    "char": "🕙️",
+    "category": "🌍地点",
+    "name": "十点",
+    "tags": []
+  },
+  {
+    "char": "🕥️",
+    "category": "🌍地点",
+    "name": "十点半",
+    "tags": []
+  },
+  {
+    "char": "🕚️",
+    "category": "🌍地点",
+    "name": "十一点",
+    "tags": []
+  },
+  {
+    "char": "🕦️",
+    "category": "🌍地点",
+    "name": "十一点半",
+    "tags": []
+  },
+  {
+    "char": "🌑",
+    "category": "🌍地点",
+    "name": "朔月",
+    "tags": []
+  },
+  {
+    "char": "🌒",
+    "category": "🌍地点",
+    "name": "蛾眉月",
+    "tags": []
+  },
+  {
+    "char": "🌓",
+    "category": "🌍地点",
+    "name": "上弦月",
+    "tags": []
+  },
+  {
+    "char": "🌔",
+    "category": "🌍地点",
+    "name": "盈凸月",
+    "tags": []
+  },
+  {
+    "char": "🌕️",
+    "category": "🌍地点",
+    "name": "满月",
+    "tags": []
+  },
+  {
+    "char": "🌖",
+    "category": "🌍地点",
+    "name": "亏凸月",
+    "tags": []
+  },
+  {
+    "char": "🌗",
+    "category": "🌍地点",
+    "name": "下弦月",
+    "tags": []
+  },
+  {
+    "char": "🌘",
+    "category": "🌍地点",
+    "name": "残月",
+    "tags": []
+  },
+  {
+    "char": "🌙",
+    "category": "🌍地点",
+    "name": "弯月",
+    "tags": []
+  },
+  {
+    "char": "🌚",
+    "category": "🌍地点",
+    "name": "微笑的朔月",
+    "tags": []
+  },
+  {
+    "char": "🌛",
+    "category": "🌍地点",
+    "name": "微笑的上弦月",
+    "tags": []
+  },
+  {
+    "char": "🌜️",
+    "category": "🌍地点",
+    "name": "微笑的下弦月",
+    "tags": []
+  },
+  {
+    "char": "🌡️",
+    "category": "🌍地点",
+    "name": "温度计",
+    "tags": []
+  },
+  {
+    "char": "☀️",
+    "category": "🌍地点",
+    "name": "太阳",
+    "tags": []
+  },
+  {
+    "char": "🌝",
+    "category": "🌍地点",
+    "name": "微笑的月亮",
+    "tags": []
+  },
+  {
+    "char": "🌞",
+    "category": "🌍地点",
+    "name": "微笑的太阳",
+    "tags": []
+  },
+  {
+    "char": "🪐",
+    "category": "🌍地点",
+    "name": "有环行星",
+    "tags": []
+  },
+  {
+    "char": "⭐️",
+    "category": "🌍地点",
+    "name": "星星",
+    "tags": []
+  },
+  {
+    "char": "🌟",
+    "category": "🌍地点",
+    "name": "闪亮的星星",
+    "tags": []
+  },
+  {
+    "char": "🌠",
+    "category": "🌍地点",
+    "name": "流星",
+    "tags": []
+  },
+  {
+    "char": "🌌",
+    "category": "🌍地点",
+    "name": "银河",
+    "tags": []
+  },
+  {
+    "char": "☁️",
+    "category": "🌍地点",
+    "name": "云",
+    "tags": []
+  },
+  {
+    "char": "⛅️",
+    "category": "🌍地点",
+    "name": "阴",
+    "tags": []
+  },
+  {
+    "char": "⛈️",
+    "category": "🌍地点",
+    "name": "雷阵雨",
+    "tags": []
+  },
+  {
+    "char": "🌤️",
+    "category": "🌍地点",
+    "name": "晴偶有云",
+    "tags": []
+  },
+  {
+    "char": "🌥️",
+    "category": "🌍地点",
+    "name": "多云",
+    "tags": []
+  },
+  {
+    "char": "🌦️",
+    "category": "🌍地点",
+    "name": "晴转雨",
+    "tags": []
+  },
+  {
+    "char": "🌧️",
+    "category": "🌍地点",
+    "name": "下雨",
+    "tags": []
+  },
+  {
+    "char": "🌨️",
+    "category": "🌍地点",
+    "name": "下雪",
+    "tags": []
+  },
+  {
+    "char": "🌩️",
+    "category": "🌍地点",
+    "name": "打雷",
+    "tags": []
+  },
+  {
+    "char": "🌪️",
+    "category": "🌍地点",
+    "name": "龙卷风",
+    "tags": []
+  },
+  {
+    "char": "🌫️",
+    "category": "🌍地点",
+    "name": "雾",
+    "tags": []
+  },
+  {
+    "char": "🌬️",
+    "category": "🌍地点",
+    "name": "大风",
+    "tags": []
+  },
+  {
+    "char": "🌀",
+    "category": "🌍地点",
+    "name": "台风",
+    "tags": []
+  },
+  {
+    "char": "🌈",
+    "category": "🌍地点",
+    "name": "彩虹",
+    "tags": []
+  },
+  {
+    "char": "🌂",
+    "category": "🌍地点",
+    "name": "收起的伞",
+    "tags": []
+  },
+  {
+    "char": "☂️",
+    "category": "🌍地点",
+    "name": "伞",
+    "tags": []
+  },
+  {
+    "char": "☔️",
+    "category": "🌍地点",
+    "name": "雨伞",
+    "tags": []
+  },
+  {
+    "char": "⛱️",
+    "category": "🌍地点",
+    "name": "阳伞",
+    "tags": []
+  },
+  {
+    "char": "⚡️",
+    "category": "🌍地点",
+    "name": "高压",
+    "tags": []
+  },
+  {
+    "char": "❄️",
+    "category": "🌍地点",
+    "name": "雪花",
+    "tags": []
+  },
+  {
+    "char": "☃️",
+    "category": "🌍地点",
+    "name": "雪与雪人",
+    "tags": []
+  },
+  {
+    "char": "⛄️",
+    "category": "🌍地点",
+    "name": "雪人",
+    "tags": []
+  },
+  {
+    "char": "☄️",
+    "category": "🌍地点",
+    "name": "彗星",
+    "tags": []
+  },
+  {
+    "char": "🔥",
+    "category": "🌍地点",
+    "name": "火焰",
+    "tags": []
+  },
+  {
+    "char": "💧",
+    "category": "🌍地点",
+    "name": "水滴",
+    "tags": []
+  },
+  {
+    "char": "🌊",
+    "category": "🌍地点",
+    "name": "浪花",
+    "tags": []
+  },
+  {
+    "char": "🎃",
+    "category": "⚽活动",
+    "name": "南瓜灯",
+    "tags": []
+  },
+  {
+    "char": "🎄",
+    "category": "⚽活动",
+    "name": "圣诞树",
+    "tags": []
+  },
+  {
+    "char": "🎆",
+    "category": "⚽活动",
+    "name": "焰火",
+    "tags": []
+  },
+  {
+    "char": "🎇",
+    "category": "⚽活动",
+    "name": "烟花",
+    "tags": []
+  },
+  {
+    "char": "🧨",
+    "category": "⚽活动",
+    "name": "爆竹",
+    "tags": []
+  },
+  {
+    "char": "✨️",
+    "category": "⚽活动",
+    "name": "闪亮",
+    "tags": []
+  },
+  {
+    "char": "🎈",
+    "category": "⚽活动",
+    "name": "气球",
+    "tags": []
+  },
+  {
+    "char": "🎉",
+    "category": "⚽活动",
+    "name": "拉炮彩带",
+    "tags": []
+  },
+  {
+    "char": "🎊",
+    "category": "⚽活动",
+    "name": "五彩纸屑球",
+    "tags": []
+  },
+  {
+    "char": "🎋",
+    "category": "⚽活动",
+    "name": "七夕树",
+    "tags": []
+  },
+  {
+    "char": "🎍",
+    "category": "⚽活动",
+    "name": "门松",
+    "tags": []
+  },
+  {
+    "char": "🎎",
+    "category": "⚽活动",
+    "name": "日本人形",
+    "tags": []
+  },
+  {
+    "char": "🎏",
+    "category": "⚽活动",
+    "name": "鲤鱼旗",
+    "tags": []
+  },
+  {
+    "char": "🎐",
+    "category": "⚽活动",
+    "name": "风铃",
+    "tags": []
+  },
+  {
+    "char": "🎑",
+    "category": "⚽活动",
+    "name": "赏月",
+    "tags": []
+  },
+  {
+    "char": "🧧",
+    "category": "⚽活动",
+    "name": "红包",
+    "tags": []
+  },
+  {
+    "char": "🎀",
+    "category": "⚽活动",
+    "name": "蝴蝶结",
+    "tags": []
+  },
+  {
+    "char": "🎁",
+    "category": "⚽活动",
+    "name": "礼物",
+    "tags": []
+  },
+  {
+    "char": "🎗️",
+    "category": "⚽活动",
+    "name": "提示丝带",
+    "tags": []
+  },
+  {
+    "char": "🎟️",
+    "category": "⚽活动",
+    "name": "入场券",
+    "tags": []
+  },
+  {
+    "char": "🎫",
+    "category": "⚽活动",
+    "name": "票",
+    "tags": []
+  },
+  {
+    "char": "🎖️",
+    "category": "⚽活动",
+    "name": "军功章",
+    "tags": []
+  },
+  {
+    "char": "🏆️",
+    "category": "⚽活动",
+    "name": "奖杯",
+    "tags": []
+  },
+  {
+    "char": "🏅",
+    "category": "⚽活动",
+    "name": "奖牌",
+    "tags": []
+  },
+  {
+    "char": "🥇",
+    "category": "⚽活动",
+    "name": "金牌",
+    "tags": []
+  },
+  {
+    "char": "🥈",
+    "category": "⚽活动",
+    "name": "银牌",
+    "tags": []
+  },
+  {
+    "char": "🥉",
+    "category": "⚽活动",
+    "name": "铜牌",
+    "tags": []
+  },
+  {
+    "char": "⚽️",
+    "category": "⚽活动",
+    "name": "足球",
+    "tags": []
+  },
+  {
+    "char": "⚾️",
+    "category": "⚽活动",
+    "name": "棒球",
+    "tags": []
+  },
+  {
+    "char": "🥎",
+    "category": "⚽活动",
+    "name": "垒球",
+    "tags": []
+  },
+  {
+    "char": "🏀",
+    "category": "⚽活动",
+    "name": "篮球",
+    "tags": []
+  },
+  {
+    "char": "🏐",
+    "category": "⚽活动",
+    "name": "排球",
+    "tags": []
+  },
+  {
+    "char": "🏈",
+    "category": "⚽活动",
+    "name": "美式橄榄球",
+    "tags": []
+  },
+  {
+    "char": "🏉",
+    "category": "⚽活动",
+    "name": "英式橄榄球",
+    "tags": []
+  },
+  {
+    "char": "🎾",
+    "category": "⚽活动",
+    "name": "网球",
+    "tags": []
+  },
+  {
+    "char": "🥏",
+    "category": "⚽活动",
+    "name": "飞盘",
+    "tags": []
+  },
+  {
+    "char": "🎳",
+    "category": "⚽活动",
+    "name": "保龄球",
+    "tags": []
+  },
+  {
+    "char": "🏏",
+    "category": "⚽活动",
+    "name": "板球",
+    "tags": []
+  },
+  {
+    "char": "🏑",
+    "category": "⚽活动",
+    "name": "曲棍球",
+    "tags": []
+  },
+  {
+    "char": "🏒",
+    "category": "⚽活动",
+    "name": "冰球",
+    "tags": []
+  },
+  {
+    "char": "🥍",
+    "category": "⚽活动",
+    "name": "袋棍球",
+    "tags": []
+  },
+  {
+    "char": "🏓",
+    "category": "⚽活动",
+    "name": "乒乓球",
+    "tags": []
+  },
+  {
+    "char": "🏸",
+    "category": "⚽活动",
+    "name": "羽毛球",
+    "tags": []
+  },
+  {
+    "char": "🥊",
+    "category": "⚽活动",
+    "name": "拳击手套",
+    "tags": []
+  },
+  {
+    "char": "🥋",
+    "category": "⚽活动",
+    "name": "练武服",
+    "tags": []
+  },
+  {
+    "char": "🥅",
+    "category": "⚽活动",
+    "name": "球门",
+    "tags": []
+  },
+  {
+    "char": "⛳️",
+    "category": "⚽活动",
+    "name": "高尔夫球洞",
+    "tags": []
+  },
+  {
+    "char": "⛸️",
+    "category": "⚽活动",
+    "name": "滑冰",
+    "tags": []
+  },
+  {
+    "char": "🎣",
+    "category": "⚽活动",
+    "name": "钓鱼竿",
+    "tags": []
+  },
+  {
+    "char": "🤿",
+    "category": "⚽活动",
+    "name": "潜水面罩",
+    "tags": []
+  },
+  {
+    "char": "🎽",
+    "category": "⚽活动",
+    "name": "运动背心",
+    "tags": []
+  },
+  {
+    "char": "🎿",
+    "category": "⚽活动",
+    "name": "滑雪",
+    "tags": []
+  },
+  {
+    "char": "🛷",
+    "category": "⚽活动",
+    "name": "雪橇",
+    "tags": []
+  },
+  {
+    "char": "🥌",
+    "category": "⚽活动",
+    "name": "冰壶",
+    "tags": []
+  },
+  {
+    "char": "🎯",
+    "category": "⚽活动",
+    "name": "正中靶心的飞镖",
+    "tags": []
+  },
+  {
+    "char": "🪀",
+    "category": "⚽活动",
+    "name": "悠悠球",
+    "tags": []
+  },
+  {
+    "char": "🪁",
+    "category": "⚽活动",
+    "name": "风筝",
+    "tags": []
+  },
+  {
+    "char": "🔫",
+    "category": "⚽活动",
+    "name": "水枪",
+    "tags": []
+  },
+  {
+    "char": "🎱",
+    "category": "⚽活动",
+    "name": "台球",
+    "tags": []
+  },
+  {
+    "char": "🔮",
+    "category": "⚽活动",
+    "name": "水晶球",
+    "tags": []
+  },
+  {
+    "char": "🪄",
+    "category": "⚽活动",
+    "name": "魔棒",
+    "tags": []
+  },
+  {
+    "char": "🎮️",
+    "category": "⚽活动",
+    "name": "游戏手柄",
+    "tags": []
+  },
+  {
+    "char": "🕹️",
+    "category": "⚽活动",
+    "name": "游戏操控杆",
+    "tags": []
+  },
+  {
+    "char": "🎰",
+    "category": "⚽活动",
+    "name": "老虎机",
+    "tags": []
+  },
+  {
+    "char": "🎲",
+    "category": "⚽活动",
+    "name": "骰子",
+    "tags": []
+  },
+  {
+    "char": "🧩",
+    "category": "⚽活动",
+    "name": "拼图",
+    "tags": []
+  },
+  {
+    "char": "🧸",
+    "category": "⚽活动",
+    "name": "泰迪熊",
+    "tags": []
+  },
+  {
+    "char": "🪅",
+    "category": "⚽活动",
+    "name": "彩罐",
+    "tags": []
+  },
+  {
+    "char": "🪩",
+    "category": "⚽活动",
+    "name": "镜球",
+    "tags": []
+  },
+  {
+    "char": "🪆",
+    "category": "⚽活动",
+    "name": "套娃",
+    "tags": []
+  },
+  {
+    "char": "♠️",
+    "category": "⚽活动",
+    "name": "黑桃",
+    "tags": []
+  },
+  {
+    "char": "♥️",
+    "category": "⚽活动",
+    "name": "红桃",
+    "tags": []
+  },
+  {
+    "char": "♦️",
+    "category": "⚽活动",
+    "name": "方片",
+    "tags": []
+  },
+  {
+    "char": "♣️",
+    "category": "⚽活动",
+    "name": "梅花",
+    "tags": []
+  },
+  {
+    "char": "♟️",
+    "category": "⚽活动",
+    "name": "兵",
+    "tags": []
+  },
+  {
+    "char": "🃏",
+    "category": "⚽活动",
+    "name": "大小王",
+    "tags": []
+  },
+  {
+    "char": "🀄️",
+    "category": "⚽活动",
+    "name": "红中",
+    "tags": []
+  },
+  {
+    "char": "🎴",
+    "category": "⚽活动",
+    "name": "花札",
+    "tags": []
+  },
+  {
+    "char": "🎭️",
+    "category": "⚽活动",
+    "name": "表演艺术",
+    "tags": []
+  },
+  {
+    "char": "🖼️",
+    "category": "⚽活动",
+    "name": "带框的画",
+    "tags": []
+  },
+  {
+    "char": "🎨",
+    "category": "⚽活动",
+    "name": "调色盘",
+    "tags": []
+  },
+  {
+    "char": "🧵",
+    "category": "⚽活动",
+    "name": "线",
+    "tags": []
+  },
+  {
+    "char": "🪡",
+    "category": "⚽活动",
+    "name": "缝合针",
+    "tags": []
+  },
+  {
+    "char": "🧶",
+    "category": "⚽活动",
+    "name": "毛线",
+    "tags": []
+  },
+  {
+    "char": "🪢",
+    "category": "⚽活动",
+    "name": "结",
+    "tags": []
+  },
+  {
+    "char": "👓️",
+    "category": "👔物件",
+    "name": "眼镜",
+    "tags": []
+  },
+  {
+    "char": "🕶️",
+    "category": "👔物件",
+    "name": "墨镜",
+    "tags": []
+  },
+  {
+    "char": "🥽",
+    "category": "👔物件",
+    "name": "护目镜",
+    "tags": []
+  },
+  {
+    "char": "🥼",
+    "category": "👔物件",
+    "name": "白大褂",
+    "tags": []
+  },
+  {
+    "char": "🦺",
+    "category": "👔物件",
+    "name": "救生衣",
+    "tags": []
+  },
+  {
+    "char": "👔",
+    "category": "👔物件",
+    "name": "领带",
+    "tags": []
+  },
+  {
+    "char": "👕",
+    "category": "👔物件",
+    "name": "T恤",
+    "tags": []
+  },
+  {
+    "char": "👖",
+    "category": "👔物件",
+    "name": "牛仔裤",
+    "tags": []
+  },
+  {
+    "char": "🧣",
+    "category": "👔物件",
+    "name": "围巾",
+    "tags": []
+  },
+  {
+    "char": "🧤",
+    "category": "👔物件",
+    "name": "手套",
+    "tags": []
+  },
+  {
+    "char": "🧥",
+    "category": "👔物件",
+    "name": "外套",
+    "tags": []
+  },
+  {
+    "char": "🧦",
+    "category": "👔物件",
+    "name": "袜子",
+    "tags": []
+  },
+  {
+    "char": "👗",
+    "category": "👔物件",
+    "name": "连衣裙",
+    "tags": []
+  },
+  {
+    "char": "👘",
+    "category": "👔物件",
+    "name": "和服",
+    "tags": []
+  },
+  {
+    "char": "🥻",
+    "category": "👔物件",
+    "name": "纱丽",
+    "tags": []
+  },
+  {
+    "char": "🩱",
+    "category": "👔物件",
+    "name": "连体泳衣",
+    "tags": []
+  },
+  {
+    "char": "🩲",
+    "category": "👔物件",
+    "name": "三角裤",
+    "tags": []
+  },
+  {
+    "char": "🩳",
+    "category": "👔物件",
+    "name": "短裤",
+    "tags": []
+  },
+  {
+    "char": "👙",
+    "category": "👔物件",
+    "name": "比基尼",
+    "tags": []
+  },
+  {
+    "char": "👚",
+    "category": "👔物件",
+    "name": "女装",
+    "tags": []
+  },
+  {
+    "char": "🪭",
+    "category": "👔物件",
+    "name": "折扇",
+    "tags": []
+  },
+  {
+    "char": "👛",
+    "category": "👔物件",
+    "name": "钱包",
+    "tags": []
+  },
+  {
+    "char": "👜",
+    "category": "👔物件",
+    "name": "手提包",
+    "tags": []
+  },
+  {
+    "char": "👝",
+    "category": "👔物件",
+    "name": "手袋",
+    "tags": []
+  },
+  {
+    "char": "🛍️",
+    "category": "👔物件",
+    "name": "购物袋",
+    "tags": []
+  },
+  {
+    "char": "🎒",
+    "category": "👔物件",
+    "name": "书包",
+    "tags": []
+  },
+  {
+    "char": "🩴",
+    "category": "👔物件",
+    "name": "夹趾凉鞋",
+    "tags": []
+  },
+  {
+    "char": "👞",
+    "category": "👔物件",
+    "name": "男鞋",
+    "tags": []
+  },
+  {
+    "char": "👟",
+    "category": "👔物件",
+    "name": "跑鞋",
+    "tags": []
+  },
+  {
+    "char": "🥾",
+    "category": "👔物件",
+    "name": "登山鞋",
+    "tags": []
+  },
+  {
+    "char": "🥿",
+    "category": "👔物件",
+    "name": "平底鞋",
+    "tags": []
+  },
+  {
+    "char": "👠",
+    "category": "👔物件",
+    "name": "高跟鞋",
+    "tags": []
+  },
+  {
+    "char": "👡",
+    "category": "👔物件",
+    "name": "女式凉鞋",
+    "tags": []
+  },
+  {
+    "char": "🩰",
+    "category": "👔物件",
+    "name": "芭蕾舞鞋",
+    "tags": []
+  },
+  {
+    "char": "👢",
+    "category": "👔物件",
+    "name": "女靴",
+    "tags": []
+  },
+  {
+    "char": "🪮",
+    "category": "👔物件",
+    "name": "发夹",
+    "tags": []
+  },
+  {
+    "char": "👑",
+    "category": "👔物件",
+    "name": "皇冠",
+    "tags": []
+  },
+  {
+    "char": "👒",
+    "category": "👔物件",
+    "name": "女帽",
+    "tags": []
+  },
+  {
+    "char": "🎩",
+    "category": "👔物件",
+    "name": "礼帽",
+    "tags": []
+  },
+  {
+    "char": "🎓️",
+    "category": "👔物件",
+    "name": "毕业帽",
+    "tags": []
+  },
+  {
+    "char": "🧢",
+    "category": "👔物件",
+    "name": "鸭舌帽",
+    "tags": []
+  },
+  {
+    "char": "🪖",
+    "category": "👔物件",
+    "name": "军用头盔",
+    "tags": []
+  },
+  {
+    "char": "⛑️",
+    "category": "👔物件",
+    "name": "白十字头盔",
+    "tags": []
+  },
+  {
+    "char": "📿",
+    "category": "👔物件",
+    "name": "念珠",
+    "tags": []
+  },
+  {
+    "char": "💄",
+    "category": "👔物件",
+    "name": "唇膏",
+    "tags": []
+  },
+  {
+    "char": "💍",
+    "category": "👔物件",
+    "name": "戒指",
+    "tags": []
+  },
+  {
+    "char": "💎",
+    "category": "👔物件",
+    "name": "宝石",
+    "tags": []
+  },
+  {
+    "char": "🔇",
+    "category": "👔物件",
+    "name": "已静音的扬声器",
+    "tags": []
+  },
+  {
+    "char": "🔈️",
+    "category": "👔物件",
+    "name": "低音量的扬声器",
+    "tags": []
+  },
+  {
+    "char": "🔉",
+    "category": "👔物件",
+    "name": "中等音量的扬声器",
+    "tags": []
+  },
+  {
+    "char": "🔊",
+    "category": "👔物件",
+    "name": "高音量的扬声器",
+    "tags": []
+  },
+  {
+    "char": "📢",
+    "category": "👔物件",
+    "name": "喇叭",
+    "tags": []
+  },
+  {
+    "char": "📣",
+    "category": "👔物件",
+    "name": "扩音器",
+    "tags": []
+  },
+  {
+    "char": "📯",
+    "category": "👔物件",
+    "name": "邮号",
+    "tags": []
+  },
+  {
+    "char": "🔔",
+    "category": "👔物件",
+    "name": "铃铛",
+    "tags": []
+  },
+  {
+    "char": "🔕",
+    "category": "👔物件",
+    "name": "禁止响铃",
+    "tags": []
+  },
+  {
+    "char": "🎼",
+    "category": "👔物件",
+    "name": "乐谱",
+    "tags": []
+  },
+  {
+    "char": "🎵",
+    "category": "👔物件",
+    "name": "音符",
+    "tags": []
+  },
+  {
+    "char": "🎶",
+    "category": "👔物件",
+    "name": "多个音符",
+    "tags": []
+  },
+  {
+    "char": "🎙️",
+    "category": "👔物件",
+    "name": "录音室麦克风",
+    "tags": []
+  },
+  {
+    "char": "🎚️",
+    "category": "👔物件",
+    "name": "电平滑块",
+    "tags": []
+  },
+  {
+    "char": "🎛️",
+    "category": "👔物件",
+    "name": "控制旋钮",
+    "tags": []
+  },
+  {
+    "char": "🎤",
+    "category": "👔物件",
+    "name": "麦克风",
+    "tags": []
+  },
+  {
+    "char": "🎧️",
+    "category": "👔物件",
+    "name": "耳机",
+    "tags": []
+  },
+  {
+    "char": "📻️",
+    "category": "👔物件",
+    "name": "收音机",
+    "tags": []
+  },
+  {
+    "char": "🎷",
+    "category": "👔物件",
+    "name": "萨克斯管",
+    "tags": []
+  },
+  {
+    "char": "🪗",
+    "category": "👔物件",
+    "name": "手风琴",
+    "tags": []
+  },
+  {
+    "char": "🎸",
+    "category": "👔物件",
+    "name": "吉他",
+    "tags": []
+  },
+  {
+    "char": "🎹",
+    "category": "👔物件",
+    "name": "音乐键盘",
+    "tags": []
+  },
+  {
+    "char": "🎺",
+    "category": "👔物件",
+    "name": "小号",
+    "tags": []
+  },
+  {
+    "char": "🎻",
+    "category": "👔物件",
+    "name": "小提琴",
+    "tags": []
+  },
+  {
+    "char": "🪕",
+    "category": "👔物件",
+    "name": "班卓琴",
+    "tags": []
+  },
+  {
+    "char": "🥁",
+    "category": "👔物件",
+    "name": "鼓",
+    "tags": []
+  },
+  {
+    "char": "🪘",
+    "category": "👔物件",
+    "name": "长鼓",
+    "tags": []
+  },
+  {
+    "char": "🪇",
+    "category": "👔物件",
+    "name": "沙球",
+    "tags": []
+  },
+  {
+    "char": "🪈",
+    "category": "👔物件",
+    "name": "长笛",
+    "tags": []
+  },
+  {
+    "char": "🪉",
+    "category": "👔物件",
+    "name": "竖琴",
+    "tags": []
+  },
+  {
+    "char": "📱",
+    "category": "👔物件",
+    "name": "手机",
+    "tags": []
+  },
+  {
+    "char": "📲",
+    "category": "👔物件",
+    "name": "带有箭头的手机",
+    "tags": []
+  },
+  {
+    "char": "☎️",
+    "category": "👔物件",
+    "name": "电话",
+    "tags": []
+  },
+  {
+    "char": "📞",
+    "category": "👔物件",
+    "name": "电话听筒",
+    "tags": []
+  },
+  {
+    "char": "📟️",
+    "category": "👔物件",
+    "name": "寻呼机",
+    "tags": []
+  },
+  {
+    "char": "📠",
+    "category": "👔物件",
+    "name": "传真机",
+    "tags": []
+  },
+  {
+    "char": "🔋",
+    "category": "👔物件",
+    "name": "电池",
+    "tags": []
+  },
+  {
+    "char": "🪫",
+    "category": "👔物件",
+    "name": "电池电量不足",
+    "tags": []
+  },
+  {
+    "char": "🔌",
+    "category": "👔物件",
+    "name": "电源插头",
+    "tags": []
+  },
+  {
+    "char": "💻️",
+    "category": "👔物件",
+    "name": "笔记本电脑",
+    "tags": []
+  },
+  {
+    "char": "🖥️",
+    "category": "👔物件",
+    "name": "台式电脑",
+    "tags": []
+  },
+  {
+    "char": "🖨️",
+    "category": "👔物件",
+    "name": "打印机",
+    "tags": []
+  },
+  {
+    "char": "⌨️",
+    "category": "👔物件",
+    "name": "键盘",
+    "tags": []
+  },
+  {
+    "char": "🖱️",
+    "category": "👔物件",
+    "name": "电脑鼠标",
+    "tags": []
+  },
+  {
+    "char": "🖲️",
+    "category": "👔物件",
+    "name": "轨迹球",
+    "tags": []
+  },
+  {
+    "char": "💽",
+    "category": "👔物件",
+    "name": "电脑光盘",
+    "tags": []
+  },
+  {
+    "char": "💾",
+    "category": "👔物件",
+    "name": "软盘",
+    "tags": []
+  },
+  {
+    "char": "💿️",
+    "category": "👔物件",
+    "name": "光盘",
+    "tags": []
+  },
+  {
+    "char": "📀",
+    "category": "👔物件",
+    "name": "DVD",
+    "tags": []
+  },
+  {
+    "char": "🧮",
+    "category": "👔物件",
+    "name": "算盘",
+    "tags": []
+  },
+  {
+    "char": "🎥",
+    "category": "👔物件",
+    "name": "电影摄影机",
+    "tags": []
+  },
+  {
+    "char": "🎞️",
+    "category": "👔物件",
+    "name": "影片帧",
+    "tags": []
+  },
+  {
+    "char": "📽️",
+    "category": "👔物件",
+    "name": "电影放映机",
+    "tags": []
+  },
+  {
+    "char": "🎬️",
+    "category": "👔物件",
+    "name": "场记板",
+    "tags": []
+  },
+  {
+    "char": "📺️",
+    "category": "👔物件",
+    "name": "电视机",
+    "tags": []
+  },
+  {
+    "char": "📷️",
+    "category": "👔物件",
+    "name": "相机",
+    "tags": []
+  },
+  {
+    "char": "📸",
+    "category": "👔物件",
+    "name": "开闪光灯的相机",
+    "tags": []
+  },
+  {
+    "char": "📹️",
+    "category": "👔物件",
+    "name": "摄像机",
+    "tags": []
+  },
+  {
+    "char": "📼",
+    "category": "👔物件",
+    "name": "录像带",
+    "tags": []
+  },
+  {
+    "char": "🔍️",
+    "category": "👔物件",
+    "name": "左斜的放大镜",
+    "tags": []
+  },
+  {
+    "char": "🔎",
+    "category": "👔物件",
+    "name": "右斜的放大镜",
+    "tags": []
+  },
+  {
+    "char": "🕯️",
+    "category": "👔物件",
+    "name": "蜡烛",
+    "tags": []
+  },
+  {
+    "char": "💡",
+    "category": "👔物件",
+    "name": "灯泡",
+    "tags": []
+  },
+  {
+    "char": "🔦",
+    "category": "👔物件",
+    "name": "手电筒",
+    "tags": []
+  },
+  {
+    "char": "🏮",
+    "category": "👔物件",
+    "name": "红灯笼",
+    "tags": []
+  },
+  {
+    "char": "🪔",
+    "category": "👔物件",
+    "name": "印度油灯",
+    "tags": []
+  },
+  {
+    "char": "📔",
+    "category": "👔物件",
+    "name": "精装笔记本",
+    "tags": []
+  },
+  {
+    "char": "📕",
+    "category": "👔物件",
+    "name": "合上的书本",
+    "tags": []
+  },
+  {
+    "char": "📖",
+    "category": "👔物件",
+    "name": "打开的书本",
+    "tags": []
+  },
+  {
+    "char": "📗",
+    "category": "👔物件",
+    "name": "绿色书本",
+    "tags": []
+  },
+  {
+    "char": "📘",
+    "category": "👔物件",
+    "name": "蓝色书本",
+    "tags": []
+  },
+  {
+    "char": "📙",
+    "category": "👔物件",
+    "name": "橙色书本",
+    "tags": []
+  },
+  {
+    "char": "📚️",
+    "category": "👔物件",
+    "name": "书",
+    "tags": []
+  },
+  {
+    "char": "📓",
+    "category": "👔物件",
+    "name": "笔记本",
+    "tags": []
+  },
+  {
+    "char": "📒",
+    "category": "👔物件",
+    "name": "账本",
+    "tags": []
+  },
+  {
+    "char": "📃",
+    "category": "👔物件",
+    "name": "带卷边的页面",
+    "tags": []
+  },
+  {
+    "char": "📜",
+    "category": "👔物件",
+    "name": "卷轴",
+    "tags": []
+  },
+  {
+    "char": "📄",
+    "category": "👔物件",
+    "name": "文件",
+    "tags": []
+  },
+  {
+    "char": "📰",
+    "category": "👔物件",
+    "name": "报纸",
+    "tags": []
+  },
+  {
+    "char": "🗞️",
+    "category": "👔物件",
+    "name": "报纸卷",
+    "tags": []
+  },
+  {
+    "char": "📑",
+    "category": "👔物件",
+    "name": "标签页",
+    "tags": []
+  },
+  {
+    "char": "🔖",
+    "category": "👔物件",
+    "name": "书签",
+    "tags": []
+  },
+  {
+    "char": "🏷️",
+    "category": "👔物件",
+    "name": "标签",
+    "tags": []
+  },
+  {
+    "char": "💰️",
+    "category": "👔物件",
+    "name": "钱袋",
+    "tags": []
+  },
+  {
+    "char": "🪙",
+    "category": "👔物件",
+    "name": "硬币",
+    "tags": []
+  },
+  {
+    "char": "💴",
+    "category": "👔物件",
+    "name": "日元",
+    "tags": []
+  },
+  {
+    "char": "💵",
+    "category": "👔物件",
+    "name": "美元",
+    "tags": []
+  },
+  {
+    "char": "💶",
+    "category": "👔物件",
+    "name": "欧元",
+    "tags": []
+  },
+  {
+    "char": "💷",
+    "category": "👔物件",
+    "name": "英镑",
+    "tags": []
+  },
+  {
+    "char": "💸",
+    "category": "👔物件",
+    "name": "长翅膀的钱",
+    "tags": []
+  },
+  {
+    "char": "💳️",
+    "category": "👔物件",
+    "name": "信用卡",
+    "tags": []
+  },
+  {
+    "char": "🧾",
+    "category": "👔物件",
+    "name": "收据",
+    "tags": []
+  },
+  {
+    "char": "💹",
+    "category": "👔物件",
+    "name": "趋势向上且带有日元符号的图表",
+    "tags": []
+  },
+  {
+    "char": "✉️",
+    "category": "👔物件",
+    "name": "信封",
+    "tags": []
+  },
+  {
+    "char": "📧",
+    "category": "👔物件",
+    "name": "电子邮件",
+    "tags": []
+  },
+  {
+    "char": "📨",
+    "category": "👔物件",
+    "name": "来信",
+    "tags": []
+  },
+  {
+    "char": "📩",
+    "category": "👔物件",
+    "name": "收邮件",
+    "tags": []
+  },
+  {
+    "char": "📤️",
+    "category": "👔物件",
+    "name": "发件箱",
+    "tags": []
+  },
+  {
+    "char": "📥️",
+    "category": "👔物件",
+    "name": "收件箱",
+    "tags": []
+  },
+  {
+    "char": "📦️",
+    "category": "👔物件",
+    "name": "包裹",
+    "tags": []
+  },
+  {
+    "char": "📫️",
+    "category": "👔物件",
+    "name": "有待收信件",
+    "tags": []
+  },
+  {
+    "char": "📪️",
+    "category": "👔物件",
+    "name": "无待收信件",
+    "tags": []
+  },
+  {
+    "char": "📬️",
+    "category": "👔物件",
+    "name": "有新信件",
+    "tags": []
+  },
+  {
+    "char": "📭️",
+    "category": "👔物件",
+    "name": "无新信件",
+    "tags": []
+  },
+  {
+    "char": "📮",
+    "category": "👔物件",
+    "name": "邮筒",
+    "tags": []
+  },
+  {
+    "char": "🗳️",
+    "category": "👔物件",
+    "name": "投票箱",
+    "tags": []
+  },
+  {
+    "char": "✏️",
+    "category": "👔物件",
+    "name": "铅笔",
+    "tags": []
+  },
+  {
+    "char": "✒️",
+    "category": "👔物件",
+    "name": "钢笔尖",
+    "tags": []
+  },
+  {
+    "char": "🖋️",
+    "category": "👔物件",
+    "name": "钢笔",
+    "tags": []
+  },
+  {
+    "char": "🖊️",
+    "category": "👔物件",
+    "name": "笔",
+    "tags": []
+  },
+  {
+    "char": "🖌️",
+    "category": "👔物件",
+    "name": "画笔",
+    "tags": []
+  },
+  {
+    "char": "🖍️",
+    "category": "👔物件",
+    "name": "蜡笔",
+    "tags": []
+  },
+  {
+    "char": "📝",
+    "category": "👔物件",
+    "name": "备忘录",
+    "tags": []
+  },
+  {
+    "char": "💼",
+    "category": "👔物件",
+    "name": "公文包",
+    "tags": []
+  },
+  {
+    "char": "📁",
+    "category": "👔物件",
+    "name": "文件夹",
+    "tags": []
+  },
+  {
+    "char": "📂",
+    "category": "👔物件",
+    "name": "打开的文件夹",
+    "tags": []
+  },
+  {
+    "char": "🗂️",
+    "category": "👔物件",
+    "name": "索引分隔文件夹",
+    "tags": []
+  },
+  {
+    "char": "📅",
+    "category": "👔物件",
+    "name": "日历",
+    "tags": []
+  },
+  {
+    "char": "📆",
+    "category": "👔物件",
+    "name": "手撕日历",
+    "tags": []
+  },
+  {
+    "char": "🗒️",
+    "category": "👔物件",
+    "name": "线圈本",
+    "tags": []
+  },
+  {
+    "char": "🗓️",
+    "category": "👔物件",
+    "name": "线圈日历",
+    "tags": []
+  },
+  {
+    "char": "📇",
+    "category": "👔物件",
+    "name": "卡片索引",
+    "tags": []
+  },
+  {
+    "char": "📈",
+    "category": "👔物件",
+    "name": "趋势向上的图表",
+    "tags": []
+  },
+  {
+    "char": "📉",
+    "category": "👔物件",
+    "name": "趋势向下的图表",
+    "tags": []
+  },
+  {
+    "char": "📊",
+    "category": "👔物件",
+    "name": "条形图",
+    "tags": []
+  },
+  {
+    "char": "📋️",
+    "category": "👔物件",
+    "name": "剪贴板",
+    "tags": []
+  },
+  {
+    "char": "📌",
+    "category": "👔物件",
+    "name": "图钉",
+    "tags": []
+  },
+  {
+    "char": "📍",
+    "category": "👔物件",
+    "name": "圆图钉",
+    "tags": []
+  },
+  {
+    "char": "📎",
+    "category": "👔物件",
+    "name": "回形针",
+    "tags": []
+  },
+  {
+    "char": "🖇️",
+    "category": "👔物件",
+    "name": "连起来的两个回形针",
+    "tags": []
+  },
+  {
+    "char": "📏",
+    "category": "👔物件",
+    "name": "直尺",
+    "tags": []
+  },
+  {
+    "char": "📐",
+    "category": "👔物件",
+    "name": "三角尺",
+    "tags": []
+  },
+  {
+    "char": "✂️",
+    "category": "👔物件",
+    "name": "剪刀",
+    "tags": []
+  },
+  {
+    "char": "🗃️",
+    "category": "👔物件",
+    "name": "卡片盒",
+    "tags": []
+  },
+  {
+    "char": "🗄️",
+    "category": "👔物件",
+    "name": "文件柜",
+    "tags": []
+  },
+  {
+    "char": "🗑️",
+    "category": "👔物件",
+    "name": "垃圾桶",
+    "tags": []
+  },
+  {
+    "char": "🔒️",
+    "category": "👔物件",
+    "name": "合上的锁",
+    "tags": []
+  },
+  {
+    "char": "🔓️",
+    "category": "👔物件",
+    "name": "打开的锁",
+    "tags": []
+  },
+  {
+    "char": "🔏",
+    "category": "👔物件",
+    "name": "墨水笔和锁",
+    "tags": []
+  },
+  {
+    "char": "🔐",
+    "category": "👔物件",
+    "name": "钥匙和锁",
+    "tags": []
+  },
+  {
+    "char": "🔑",
+    "category": "👔物件",
+    "name": "钥匙",
+    "tags": []
+  },
+  {
+    "char": "🗝️",
+    "category": "👔物件",
+    "name": "老式钥匙",
+    "tags": []
+  },
+  {
+    "char": "🔨",
+    "category": "👔物件",
+    "name": "锤子",
+    "tags": []
+  },
+  {
+    "char": "🪓",
+    "category": "👔物件",
+    "name": "斧头",
+    "tags": []
+  },
+  {
+    "char": "⛏️",
+    "category": "👔物件",
+    "name": "铁镐",
+    "tags": []
+  },
+  {
+    "char": "⚒️",
+    "category": "👔物件",
+    "name": "锤子与镐",
+    "tags": []
+  },
+  {
+    "char": "🛠️",
+    "category": "👔物件",
+    "name": "锤子与扳手",
+    "tags": []
+  },
+  {
+    "char": "🗡️",
+    "category": "👔物件",
+    "name": "匕首",
+    "tags": []
+  },
+  {
+    "char": "⚔️",
+    "category": "👔物件",
+    "name": "交叉放置的剑",
+    "tags": []
+  },
+  {
+    "char": "💣️",
+    "category": "👔物件",
+    "name": "炸弹",
+    "tags": []
+  },
+  {
+    "char": "🪃",
+    "category": "👔物件",
+    "name": "回旋镖",
+    "tags": []
+  },
+  {
+    "char": "🏹",
+    "category": "👔物件",
+    "name": "弓和箭",
+    "tags": []
+  },
+  {
+    "char": "🛡️",
+    "category": "👔物件",
+    "name": "盾牌",
+    "tags": []
+  },
+  {
+    "char": "🪚",
+    "category": "👔物件",
+    "name": "木工锯",
+    "tags": []
+  },
+  {
+    "char": "🔧",
+    "category": "👔物件",
+    "name": "扳手",
+    "tags": []
+  },
+  {
+    "char": "🪛",
+    "category": "👔物件",
+    "name": "螺丝刀",
+    "tags": []
+  },
+  {
+    "char": "🔩",
+    "category": "👔物件",
+    "name": "螺母与螺栓",
+    "tags": []
+  },
+  {
+    "char": "⚙️",
+    "category": "👔物件",
+    "name": "齿轮",
+    "tags": []
+  },
+  {
+    "char": "🗜️",
+    "category": "👔物件",
+    "name": "夹钳",
+    "tags": []
+  },
+  {
+    "char": "⚖️",
+    "category": "👔物件",
+    "name": "天平",
+    "tags": []
+  },
+  {
+    "char": "🦯",
+    "category": "👔物件",
+    "name": "盲杖",
+    "tags": []
+  },
+  {
+    "char": "🔗",
+    "category": "👔物件",
+    "name": "链接",
+    "tags": []
+  },
+  {
+    "char": "⛓️‍💥",
+    "category": "👔物件",
+    "name": "断链",
+    "tags": []
+  },
+  {
+    "char": "⛓️",
+    "category": "👔物件",
+    "name": "链条",
+    "tags": []
+  },
+  {
+    "char": "🪝",
+    "category": "👔物件",
+    "name": "挂钩",
+    "tags": []
+  },
+  {
+    "char": "🧰",
+    "category": "👔物件",
+    "name": "工具箱",
+    "tags": []
+  },
+  {
+    "char": "🧲",
+    "category": "👔物件",
+    "name": "磁铁",
+    "tags": []
+  },
+  {
+    "char": "🪜",
+    "category": "👔物件",
+    "name": "梯子",
+    "tags": []
+  },
+  {
+    "char": "🪏",
+    "category": "👔物件",
+    "name": "铲",
+    "tags": []
+  },
+  {
+    "char": "⚗️",
+    "category": "👔物件",
+    "name": "蒸馏器",
+    "tags": []
+  },
+  {
+    "char": "🧪",
+    "category": "👔物件",
+    "name": "试管",
+    "tags": []
+  },
+  {
+    "char": "🧫",
+    "category": "👔物件",
+    "name": "培养皿",
+    "tags": []
+  },
+  {
+    "char": "🧬",
+    "category": "👔物件",
+    "name": "DNA",
+    "tags": []
+  },
+  {
+    "char": "🔬",
+    "category": "👔物件",
+    "name": "显微镜",
+    "tags": []
+  },
+  {
+    "char": "🔭",
+    "category": "👔物件",
+    "name": "望远镜",
+    "tags": []
+  },
+  {
+    "char": "📡",
+    "category": "👔物件",
+    "name": "卫星天线",
+    "tags": []
+  },
+  {
+    "char": "💉",
+    "category": "👔物件",
+    "name": "注射器",
+    "tags": []
+  },
+  {
+    "char": "🩸",
+    "category": "👔物件",
+    "name": "血滴",
+    "tags": []
+  },
+  {
+    "char": "💊",
+    "category": "👔物件",
+    "name": "药丸",
+    "tags": []
+  },
+  {
+    "char": "🩹",
+    "category": "👔物件",
+    "name": "创可贴",
+    "tags": []
+  },
+  {
+    "char": "🩼",
+    "category": "👔物件",
+    "name": "拐杖",
+    "tags": []
+  },
+  {
+    "char": "🩺",
+    "category": "👔物件",
+    "name": "听诊器",
+    "tags": []
+  },
+  {
+    "char": "🩻",
+    "category": "👔物件",
+    "name": "X射线",
+    "tags": []
+  },
+  {
+    "char": "🚪",
+    "category": "👔物件",
+    "name": "门",
+    "tags": []
+  },
+  {
+    "char": "🛗",
+    "category": "👔物件",
+    "name": "电梯",
+    "tags": []
+  },
+  {
+    "char": "🪞",
+    "category": "👔物件",
+    "name": "镜子",
+    "tags": []
+  },
+  {
+    "char": "🪟",
+    "category": "👔物件",
+    "name": "窗户",
+    "tags": []
+  },
+  {
+    "char": "🛏️",
+    "category": "👔物件",
+    "name": "床",
+    "tags": []
+  },
+  {
+    "char": "🛋️",
+    "category": "👔物件",
+    "name": "沙发和灯",
+    "tags": []
+  },
+  {
+    "char": "🪑",
+    "category": "👔物件",
+    "name": "椅子",
+    "tags": []
+  },
+  {
+    "char": "🚽",
+    "category": "👔物件",
+    "name": "马桶",
+    "tags": []
+  },
+  {
+    "char": "🪠",
+    "category": "👔物件",
+    "name": "活塞",
+    "tags": []
+  },
+  {
+    "char": "🚿",
+    "category": "👔物件",
+    "name": "淋浴",
+    "tags": []
+  },
+  {
+    "char": "🛁",
+    "category": "👔物件",
+    "name": "浴缸",
+    "tags": []
+  },
+  {
+    "char": "🪤",
+    "category": "👔物件",
+    "name": "捕鼠器",
+    "tags": []
+  },
+  {
+    "char": "🪒",
+    "category": "👔物件",
+    "name": "剃须刀",
+    "tags": []
+  },
+  {
+    "char": "🧴",
+    "category": "👔物件",
+    "name": "乳液瓶",
+    "tags": []
+  },
+  {
+    "char": "🧷",
+    "category": "👔物件",
+    "name": "安全别针",
+    "tags": []
+  },
+  {
+    "char": "🧹",
+    "category": "👔物件",
+    "name": "扫帚",
+    "tags": []
+  },
+  {
+    "char": "🧺",
+    "category": "👔物件",
+    "name": "筐",
+    "tags": []
+  },
+  {
+    "char": "🧻",
+    "category": "👔物件",
+    "name": "卷纸",
+    "tags": []
+  },
+  {
+    "char": "🪣",
+    "category": "👔物件",
+    "name": "桶",
+    "tags": []
+  },
+  {
+    "char": "🧼",
+    "category": "👔物件",
+    "name": "皂",
+    "tags": []
+  },
+  {
+    "char": "🫧",
+    "category": "👔物件",
+    "name": "气泡",
+    "tags": []
+  },
+  {
+    "char": "🪥",
+    "category": "👔物件",
+    "name": "牙刷",
+    "tags": []
+  },
+  {
+    "char": "🧽",
+    "category": "👔物件",
+    "name": "海绵",
+    "tags": []
+  },
+  {
+    "char": "🧯",
+    "category": "👔物件",
+    "name": "灭火器",
+    "tags": []
+  },
+  {
+    "char": "🛒",
+    "category": "👔物件",
+    "name": "购物车",
+    "tags": []
+  },
+  {
+    "char": "🚬",
+    "category": "👔物件",
+    "name": "香烟",
+    "tags": []
+  },
+  {
+    "char": "⚰️",
+    "category": "👔物件",
+    "name": "棺材",
+    "tags": []
+  },
+  {
+    "char": "🪦",
+    "category": "👔物件",
+    "name": "墓碑",
+    "tags": []
+  },
+  {
+    "char": "⚱️",
+    "category": "👔物件",
+    "name": "骨灰缸",
+    "tags": []
+  },
+  {
+    "char": "🧿",
+    "category": "👔物件",
+    "name": "纳扎尔护身符",
+    "tags": []
+  },
+  {
+    "char": "🪬",
+    "category": "👔物件",
+    "name": "法蒂玛之手",
+    "tags": []
+  },
+  {
+    "char": "🗿",
+    "category": "👔物件",
+    "name": "摩埃",
+    "tags": []
+  },
+  {
+    "char": "🪧",
+    "category": "👔物件",
+    "name": "标语牌",
+    "tags": []
+  },
+  {
+    "char": "🪪",
+    "category": "👔物件",
+    "name": "身份证",
+    "tags": []
+  },
+  {
+    "char": "🏧",
+    "category": "🔣符号",
+    "name": "取款机",
+    "tags": []
+  },
+  {
+    "char": "🚮",
+    "category": "🔣符号",
+    "name": "倒垃圾",
+    "tags": []
+  },
+  {
+    "char": "🚰",
+    "category": "🔣符号",
+    "name": "饮用水",
+    "tags": []
+  },
+  {
+    "char": "♿️",
+    "category": "🔣符号",
+    "name": "轮椅标识",
+    "tags": []
+  },
+  {
+    "char": "🚹️",
+    "category": "🔣符号",
+    "name": "男厕",
+    "tags": []
+  },
+  {
+    "char": "🚺️",
+    "category": "🔣符号",
+    "name": "女厕",
+    "tags": []
+  },
+  {
+    "char": "🚻",
+    "category": "🔣符号",
+    "name": "卫生间",
+    "tags": []
+  },
+  {
+    "char": "🚼️",
+    "category": "🔣符号",
+    "name": "宝宝",
+    "tags": []
+  },
+  {
+    "char": "🚾",
+    "category": "🔣符号",
+    "name": "厕所",
+    "tags": []
+  },
+  {
+    "char": "🛂",
+    "category": "🔣符号",
+    "name": "护照检查",
+    "tags": []
+  },
+  {
+    "char": "🛃",
+    "category": "🔣符号",
+    "name": "海关",
+    "tags": []
+  },
+  {
+    "char": "🛄",
+    "category": "🔣符号",
+    "name": "提取行李",
+    "tags": []
+  },
+  {
+    "char": "🛅",
+    "category": "🔣符号",
+    "name": "寄存行李",
+    "tags": []
+  },
+  {
+    "char": "⚠️",
+    "category": "🔣符号",
+    "name": "警告",
+    "tags": []
+  },
+  {
+    "char": "🚸",
+    "category": "🔣符号",
+    "name": "儿童过街",
+    "tags": []
+  },
+  {
+    "char": "⛔️",
+    "category": "🔣符号",
+    "name": "禁止通行",
+    "tags": []
+  },
+  {
+    "char": "🚫",
+    "category": "🔣符号",
+    "name": "禁止",
+    "tags": []
+  },
+  {
+    "char": "🚳",
+    "category": "🔣符号",
+    "name": "禁止自行车",
+    "tags": []
+  },
+  {
+    "char": "🚭️",
+    "category": "🔣符号",
+    "name": "禁止吸烟",
+    "tags": []
+  },
+  {
+    "char": "🚯",
+    "category": "🔣符号",
+    "name": "禁止乱扔垃圾",
+    "tags": []
+  },
+  {
+    "char": "🚱",
+    "category": "🔣符号",
+    "name": "非饮用水",
+    "tags": []
+  },
+  {
+    "char": "🚷",
+    "category": "🔣符号",
+    "name": "禁止行人通行",
+    "tags": []
+  },
+  {
+    "char": "📵",
+    "category": "🔣符号",
+    "name": "禁止使用手机",
+    "tags": []
+  },
+  {
+    "char": "🔞",
+    "category": "🔣符号",
+    "name": "18禁",
+    "tags": []
+  },
+  {
+    "char": "☢️",
+    "category": "🔣符号",
+    "name": "辐射",
+    "tags": []
+  },
+  {
+    "char": "☣️",
+    "category": "🔣符号",
+    "name": "生物危害",
+    "tags": []
+  },
+  {
+    "char": "⬆️",
+    "category": "🔣符号",
+    "name": "向上箭头",
+    "tags": []
+  },
+  {
+    "char": "↗️",
+    "category": "🔣符号",
+    "name": "右上箭头",
+    "tags": []
+  },
+  {
+    "char": "➡️",
+    "category": "🔣符号",
+    "name": "向右箭头",
+    "tags": []
+  },
+  {
+    "char": "↘️",
+    "category": "🔣符号",
+    "name": "右下箭头",
+    "tags": []
+  },
+  {
+    "char": "⬇️",
+    "category": "🔣符号",
+    "name": "向下箭头",
+    "tags": []
+  },
+  {
+    "char": "↙️",
+    "category": "🔣符号",
+    "name": "左下箭头",
+    "tags": []
+  },
+  {
+    "char": "⬅️",
+    "category": "🔣符号",
+    "name": "向左箭头",
+    "tags": []
+  },
+  {
+    "char": "↖️",
+    "category": "🔣符号",
+    "name": "左上箭头",
+    "tags": []
+  },
+  {
+    "char": "↕️",
+    "category": "🔣符号",
+    "name": "上下箭头",
+    "tags": []
+  },
+  {
+    "char": "↔️",
+    "category": "🔣符号",
+    "name": "左右箭头",
+    "tags": []
+  },
+  {
+    "char": "↩️",
+    "category": "🔣符号",
+    "name": "右转弯箭头",
+    "tags": []
+  },
+  {
+    "char": "↪️",
+    "category": "🔣符号",
+    "name": "左转弯箭头",
+    "tags": []
+  },
+  {
+    "char": "⤴️",
+    "category": "🔣符号",
+    "name": "右上弯箭头",
+    "tags": []
+  },
+  {
+    "char": "⤵️",
+    "category": "🔣符号",
+    "name": "右下弯箭头",
+    "tags": []
+  },
+  {
+    "char": "🔃",
+    "category": "🔣符号",
+    "name": "顺时针垂直箭头",
+    "tags": []
+  },
+  {
+    "char": "🔄",
+    "category": "🔣符号",
+    "name": "逆时针箭头按钮",
+    "tags": []
+  },
+  {
+    "char": "🔙",
+    "category": "🔣符号",
+    "name": "返回箭头",
+    "tags": []
+  },
+  {
+    "char": "🔚",
+    "category": "🔣符号",
+    "name": "结束箭头",
+    "tags": []
+  },
+  {
+    "char": "🔛",
+    "category": "🔣符号",
+    "name": "ON! 箭头",
+    "tags": []
+  },
+  {
+    "char": "🔜",
+    "category": "🔣符号",
+    "name": "SOON 箭头",
+    "tags": []
+  },
+  {
+    "char": "🔝",
+    "category": "🔣符号",
+    "name": "置顶",
+    "tags": []
+  },
+  {
+    "char": "🛐",
+    "category": "🔣符号",
+    "name": "宗教场所",
+    "tags": []
+  },
+  {
+    "char": "⚛️",
+    "category": "🔣符号",
+    "name": "原子符号",
+    "tags": []
+  },
+  {
+    "char": "🕉️",
+    "category": "🔣符号",
+    "name": "奥姆",
+    "tags": []
+  },
+  {
+    "char": "✡️",
+    "category": "🔣符号",
+    "name": "六芒星",
+    "tags": []
+  },
+  {
+    "char": "☸️",
+    "category": "🔣符号",
+    "name": "法轮",
+    "tags": []
+  },
+  {
+    "char": "☯️",
+    "category": "🔣符号",
+    "name": "阴阳",
+    "tags": []
+  },
+  {
+    "char": "✝️",
+    "category": "🔣符号",
+    "name": "十字架",
+    "tags": []
+  },
+  {
+    "char": "☦️",
+    "category": "🔣符号",
+    "name": "东正教十字架",
+    "tags": []
+  },
+  {
+    "char": "☪️",
+    "category": "🔣符号",
+    "name": "星月",
+    "tags": []
+  },
+  {
+    "char": "☮️",
+    "category": "🔣符号",
+    "name": "和平符号",
+    "tags": []
+  },
+  {
+    "char": "🕎",
+    "category": "🔣符号",
+    "name": "烛台",
+    "tags": []
+  },
+  {
+    "char": "🔯",
+    "category": "🔣符号",
+    "name": "带中间点的六芒星",
+    "tags": []
+  },
+  {
+    "char": "🪯",
+    "category": "🔣符号",
+    "name": "坎达",
+    "tags": []
+  },
+  {
+    "char": "♈️",
+    "category": "🔣符号",
+    "name": "白羊座",
+    "tags": []
+  },
+  {
+    "char": "♉️",
+    "category": "🔣符号",
+    "name": "金牛座",
+    "tags": []
+  },
+  {
+    "char": "♊️",
+    "category": "🔣符号",
+    "name": "双子座",
+    "tags": []
+  },
+  {
+    "char": "♋️",
+    "category": "🔣符号",
+    "name": "巨蟹座",
+    "tags": []
+  },
+  {
+    "char": "♌️",
+    "category": "🔣符号",
+    "name": "狮子座",
+    "tags": []
+  },
+  {
+    "char": "♍️",
+    "category": "🔣符号",
+    "name": "处女座",
+    "tags": []
+  },
+  {
+    "char": "♎️",
+    "category": "🔣符号",
+    "name": "天秤座",
+    "tags": []
+  },
+  {
+    "char": "♏️",
+    "category": "🔣符号",
+    "name": "天蝎座",
+    "tags": []
+  },
+  {
+    "char": "♐️",
+    "category": "🔣符号",
+    "name": "射手座",
+    "tags": []
+  },
+  {
+    "char": "♑️",
+    "category": "🔣符号",
+    "name": "摩羯座",
+    "tags": []
+  },
+  {
+    "char": "♒️",
+    "category": "🔣符号",
+    "name": "水瓶座",
+    "tags": []
+  },
+  {
+    "char": "♓️",
+    "category": "🔣符号",
+    "name": "双鱼座",
+    "tags": []
+  },
+  {
+    "char": "⛎️",
+    "category": "🔣符号",
+    "name": "蛇夫座",
+    "tags": []
+  },
+  {
+    "char": "🔀",
+    "category": "🔣符号",
+    "name": "随机播放音轨按钮",
+    "tags": []
+  },
+  {
+    "char": "🔁",
+    "category": "🔣符号",
+    "name": "重复按钮",
+    "tags": []
+  },
+  {
+    "char": "🔂",
+    "category": "🔣符号",
+    "name": "重复一次按钮",
+    "tags": []
+  },
+  {
+    "char": "▶️",
+    "category": "🔣符号",
+    "name": "播放按钮",
+    "tags": []
+  },
+  {
+    "char": "⏩️",
+    "category": "🔣符号",
+    "name": "快进按钮",
+    "tags": []
+  },
+  {
+    "char": "⏭️",
+    "category": "🔣符号",
+    "name": "下一个音轨按钮",
+    "tags": []
+  },
+  {
+    "char": "⏯️",
+    "category": "🔣符号",
+    "name": "播放或暂停按钮",
+    "tags": []
+  },
+  {
+    "char": "◀️",
+    "category": "🔣符号",
+    "name": "倒退按钮",
+    "tags": []
+  },
+  {
+    "char": "⏪️",
+    "category": "🔣符号",
+    "name": "快退按钮",
+    "tags": []
+  },
+  {
+    "char": "⏮️",
+    "category": "🔣符号",
+    "name": "上一个音轨按钮",
+    "tags": []
+  },
+  {
+    "char": "🔼",
+    "category": "🔣符号",
+    "name": "向上三角形按钮",
+    "tags": []
+  },
+  {
+    "char": "⏫️",
+    "category": "🔣符号",
+    "name": "快速上升按钮",
+    "tags": []
+  },
+  {
+    "char": "🔽",
+    "category": "🔣符号",
+    "name": "向下三角形按钮",
+    "tags": []
+  },
+  {
+    "char": "⏬️",
+    "category": "🔣符号",
+    "name": "快速下降按钮",
+    "tags": []
+  },
+  {
+    "char": "⏸️",
+    "category": "🔣符号",
+    "name": "暂停按钮",
+    "tags": []
+  },
+  {
+    "char": "⏹️",
+    "category": "🔣符号",
+    "name": "停止按钮",
+    "tags": []
+  },
+  {
+    "char": "⏺️",
+    "category": "🔣符号",
+    "name": "录制按钮",
+    "tags": []
+  },
+  {
+    "char": "⏏️",
+    "category": "🔣符号",
+    "name": "推出按钮",
+    "tags": []
+  },
+  {
+    "char": "🎦",
+    "category": "🔣符号",
+    "name": "电影院",
+    "tags": []
+  },
+  {
+    "char": "🔅",
+    "category": "🔣符号",
+    "name": "低亮度按钮",
+    "tags": []
+  },
+  {
+    "char": "🔆",
+    "category": "🔣符号",
+    "name": "高亮度按钮",
+    "tags": []
+  },
+  {
+    "char": "📶",
+    "category": "🔣符号",
+    "name": "信号强度条",
+    "tags": []
+  },
+  {
+    "char": "🛜",
+    "category": "🔣符号",
+    "name": "无线",
+    "tags": []
+  },
+  {
+    "char": "📳",
+    "category": "🔣符号",
+    "name": "振动模式",
+    "tags": []
+  },
+  {
+    "char": "📴",
+    "category": "🔣符号",
+    "name": "手机关机",
+    "tags": []
+  },
+  {
+    "char": "♀️",
+    "category": "🔣符号",
+    "name": "女性符号",
+    "tags": []
+  },
+  {
+    "char": "♂️",
+    "category": "🔣符号",
+    "name": "男性符号",
+    "tags": []
+  },
+  {
+    "char": "⚧️",
+    "category": "🔣符号",
+    "name": "跨性别符号",
+    "tags": []
+  },
+  {
+    "char": "✖️",
+    "category": "🔣符号",
+    "name": "乘",
+    "tags": []
+  },
+  {
+    "char": "➕️",
+    "category": "🔣符号",
+    "name": "加",
+    "tags": []
+  },
+  {
+    "char": "➖️",
+    "category": "🔣符号",
+    "name": "减",
+    "tags": []
+  },
+  {
+    "char": "➗️",
+    "category": "🔣符号",
+    "name": "除",
+    "tags": []
+  },
+  {
+    "char": "🟰",
+    "category": "🔣符号",
+    "name": "粗等号",
+    "tags": []
+  },
+  {
+    "char": "♾️",
+    "category": "🔣符号",
+    "name": "无穷大",
+    "tags": []
+  },
+  {
+    "char": "‼️",
+    "category": "🔣符号",
+    "name": "双感叹号",
+    "tags": []
+  },
+  {
+    "char": "⁉️",
+    "category": "🔣符号",
+    "name": "感叹疑问号",
+    "tags": []
+  },
+  {
+    "char": "❓️",
+    "category": "🔣符号",
+    "name": "红色问号",
+    "tags": []
+  },
+  {
+    "char": "❔️",
+    "category": "🔣符号",
+    "name": "白色问号",
+    "tags": []
+  },
+  {
+    "char": "❕️",
+    "category": "🔣符号",
+    "name": "白色感叹号",
+    "tags": []
+  },
+  {
+    "char": "❗️",
+    "category": "🔣符号",
+    "name": "红色感叹号",
+    "tags": []
+  },
+  {
+    "char": "〰️",
+    "category": "🔣符号",
+    "name": "波浪型破折号",
+    "tags": []
+  },
+  {
+    "char": "💱",
+    "category": "🔣符号",
+    "name": "货币兑换",
+    "tags": []
+  },
+  {
+    "char": "💲",
+    "category": "🔣符号",
+    "name": "粗美元符号",
+    "tags": []
+  },
+  {
+    "char": "⚕️",
+    "category": "🔣符号",
+    "name": "医疗标志",
+    "tags": []
+  },
+  {
+    "char": "♻️",
+    "category": "🔣符号",
+    "name": "回收标志",
+    "tags": []
+  },
+  {
+    "char": "⚜️",
+    "category": "🔣符号",
+    "name": "百合花饰",
+    "tags": []
+  },
+  {
+    "char": "🔱",
+    "category": "🔣符号",
+    "name": "三叉戟徽章",
+    "tags": []
+  },
+  {
+    "char": "📛",
+    "category": "🔣符号",
+    "name": "姓名牌",
+    "tags": []
+  },
+  {
+    "char": "🔰",
+    "category": "🔣符号",
+    "name": "日本新手驾驶标志",
+    "tags": []
+  },
+  {
+    "char": "⭕️",
+    "category": "🔣符号",
+    "name": "红色空心圆圈",
+    "tags": []
+  },
+  {
+    "char": "✅️",
+    "category": "🔣符号",
+    "name": "勾号按钮",
+    "tags": []
+  },
+  {
+    "char": "☑️",
+    "category": "🔣符号",
+    "name": "勾选框",
+    "tags": []
+  },
+  {
+    "char": "✔️",
+    "category": "🔣符号",
+    "name": "勾号",
+    "tags": []
+  },
+  {
+    "char": "❌️",
+    "category": "🔣符号",
+    "name": "叉号",
+    "tags": []
+  },
+  {
+    "char": "❎️",
+    "category": "🔣符号",
+    "name": "叉号按钮",
+    "tags": []
+  },
+  {
+    "char": "➰️",
+    "category": "🔣符号",
+    "name": "卷曲环",
+    "tags": []
+  },
+  {
+    "char": "➿️",
+    "category": "🔣符号",
+    "name": "双卷曲环",
+    "tags": []
+  },
+  {
+    "char": "〽️",
+    "category": "🔣符号",
+    "name": "庵点",
+    "tags": []
+  },
+  {
+    "char": "✳️",
+    "category": "🔣符号",
+    "name": "八轮辐星号",
+    "tags": []
+  },
+  {
+    "char": "✴️",
+    "category": "🔣符号",
+    "name": "八角星",
+    "tags": []
+  },
+  {
+    "char": "❇️",
+    "category": "🔣符号",
+    "name": "火花",
+    "tags": []
+  },
+  {
+    "char": "©️",
+    "category": "🔣符号",
+    "name": "版权",
+    "tags": []
+  },
+  {
+    "char": "®️",
+    "category": "🔣符号",
+    "name": "注册",
+    "tags": []
+  },
+  {
+    "char": "™️",
+    "category": "🔣符号",
+    "name": "商标",
+    "tags": []
+  },
+  {
+    "char": "🫟",
+    "category": "🔣符号",
+    "name": "泼溅",
+    "tags": []
+  },
+  {
+    "char": "#️⃣",
+    "category": "🔣符号",
+    "name": "按键: #",
+    "tags": []
+  },
+  {
+    "char": "*️⃣",
+    "category": "🔣符号",
+    "name": "按键: *",
+    "tags": []
+  },
+  {
+    "char": "0️⃣",
+    "category": "🔣符号",
+    "name": "按键: 0",
+    "tags": []
+  },
+  {
+    "char": "1️⃣",
+    "category": "🔣符号",
+    "name": "按键: 1",
+    "tags": []
+  },
+  {
+    "char": "2️⃣",
+    "category": "🔣符号",
+    "name": "按键: 2",
+    "tags": []
+  },
+  {
+    "char": "3️⃣",
+    "category": "🔣符号",
+    "name": "按键: 3",
+    "tags": []
+  },
+  {
+    "char": "4️⃣",
+    "category": "🔣符号",
+    "name": "按键: 4",
+    "tags": []
+  },
+  {
+    "char": "5️⃣",
+    "category": "🔣符号",
+    "name": "按键: 5",
+    "tags": []
+  },
+  {
+    "char": "6️⃣",
+    "category": "🔣符号",
+    "name": "按键: 6",
+    "tags": []
+  },
+  {
+    "char": "7️⃣",
+    "category": "🔣符号",
+    "name": "按键: 7",
+    "tags": []
+  },
+  {
+    "char": "8️⃣",
+    "category": "🔣符号",
+    "name": "按键: 8",
+    "tags": []
+  },
+  {
+    "char": "9️⃣",
+    "category": "🔣符号",
+    "name": "按键: 9",
+    "tags": []
+  },
+  {
+    "char": "🔟",
+    "category": "🔣符号",
+    "name": "按键: 10",
+    "tags": []
+  },
+  {
+    "char": "🔠",
+    "category": "🔣符号",
+    "name": "输入大写拉丁字母",
+    "tags": []
+  },
+  {
+    "char": "🔡",
+    "category": "🔣符号",
+    "name": "输入小写拉丁字母",
+    "tags": []
+  },
+  {
+    "char": "🔢",
+    "category": "🔣符号",
+    "name": "输入数字",
+    "tags": []
+  },
+  {
+    "char": "🔣",
+    "category": "🔣符号",
+    "name": "输入符号",
+    "tags": []
+  },
+  {
+    "char": "🔤",
+    "category": "🔣符号",
+    "name": "输入拉丁字母",
+    "tags": []
+  },
+  {
+    "char": "🅰️",
+    "category": "🔣符号",
+    "name": "A型血",
+    "tags": []
+  },
+  {
+    "char": "🆎",
+    "category": "🔣符号",
+    "name": "AB型血",
+    "tags": []
+  },
+  {
+    "char": "🅱️",
+    "category": "🔣符号",
+    "name": "B型血",
+    "tags": []
+  },
+  {
+    "char": "🆑",
+    "category": "🔣符号",
+    "name": "CL按钮",
+    "tags": []
+  },
+  {
+    "char": "🆒",
+    "category": "🔣符号",
+    "name": "cool按钮",
+    "tags": []
+  },
+  {
+    "char": "🆓",
+    "category": "🔣符号",
+    "name": "免费按钮",
+    "tags": []
+  },
+  {
+    "char": "ℹ️",
+    "category": "🔣符号",
+    "name": "信息",
+    "tags": []
+  },
+  {
+    "char": "🆔",
+    "category": "🔣符号",
+    "name": "ID按钮",
+    "tags": []
+  },
+  {
+    "char": "Ⓜ️",
+    "category": "🔣符号",
+    "name": "圆圈包围的M",
+    "tags": []
+  },
+  {
+    "char": "🆕",
+    "category": "🔣符号",
+    "name": "new按钮",
+    "tags": []
+  },
+  {
+    "char": "🆖",
+    "category": "🔣符号",
+    "name": "NG按钮",
+    "tags": []
+  },
+  {
+    "char": "🅾️",
+    "category": "🔣符号",
+    "name": "O 型血",
+    "tags": []
+  },
+  {
+    "char": "🆗",
+    "category": "🔣符号",
+    "name": "OK按钮",
+    "tags": []
+  },
+  {
+    "char": "🅿️",
+    "category": "🔣符号",
+    "name": "停车按钮",
+    "tags": []
+  },
+  {
+    "char": "🆘",
+    "category": "🔣符号",
+    "name": "SOS按钮",
+    "tags": []
+  },
+  {
+    "char": "🆙",
+    "category": "🔣符号",
+    "name": "up按钮",
+    "tags": []
+  },
+  {
+    "char": "🆚",
+    "category": "🔣符号",
+    "name": "VS按钮",
+    "tags": []
+  },
+  {
+    "char": "🈁",
+    "category": "🔣符号",
+    "name": "日文的“这里”按钮",
+    "tags": []
+  },
+  {
+    "char": "🈂️",
+    "category": "🔣符号",
+    "name": "日文的“服务费”按钮",
+    "tags": []
+  },
+  {
+    "char": "🈷️",
+    "category": "🔣符号",
+    "name": "日文的“月总量”按钮",
+    "tags": []
+  },
+  {
+    "char": "🈶",
+    "category": "🔣符号",
+    "name": "日文的“收费”按钮",
+    "tags": []
+  },
+  {
+    "char": "🈯️",
+    "category": "🔣符号",
+    "name": "日文的“预留”按钮",
+    "tags": []
+  },
+  {
+    "char": "🉐",
+    "category": "🔣符号",
+    "name": "日文的“议价”按钮",
+    "tags": []
+  },
+  {
+    "char": "🈹",
+    "category": "🔣符号",
+    "name": "日文的“打折”按钮",
+    "tags": []
+  },
+  {
+    "char": "🈚️",
+    "category": "🔣符号",
+    "name": "日文的“免费”按钮",
+    "tags": []
+  },
+  {
+    "char": "🈲",
+    "category": "🔣符号",
+    "name": "日文的“禁止”按钮",
+    "tags": []
+  },
+  {
+    "char": "🉑",
+    "category": "🔣符号",
+    "name": "日文的“可接受”按钮",
+    "tags": []
+  },
+  {
+    "char": "🈸",
+    "category": "🔣符号",
+    "name": "日文的“申请”按钮",
+    "tags": []
+  },
+  {
+    "char": "🈴",
+    "category": "🔣符号",
+    "name": "日文的“合格”按钮",
+    "tags": []
+  },
+  {
+    "char": "🈳",
+    "category": "🔣符号",
+    "name": "日文的“有空位”按钮",
+    "tags": []
+  },
+  {
+    "char": "㊗️",
+    "category": "🔣符号",
+    "name": "日文的“祝贺”按钮",
+    "tags": []
+  },
+  {
+    "char": "㊙️",
+    "category": "🔣符号",
+    "name": "日文的“秘密”按钮",
+    "tags": []
+  },
+  {
+    "char": "🈺",
+    "category": "🔣符号",
+    "name": "日文的“开始营业”按钮",
+    "tags": []
+  },
+  {
+    "char": "🈵",
+    "category": "🔣符号",
+    "name": "日文的“没有空位”按钮",
+    "tags": []
+  },
+  {
+    "char": "🔴",
+    "category": "🔣符号",
+    "name": "红色圆",
+    "tags": []
+  },
+  {
+    "char": "🟠",
+    "category": "🔣符号",
+    "name": "橙色圆",
+    "tags": []
+  },
+  {
+    "char": "🟡",
+    "category": "🔣符号",
+    "name": "黄色圆",
+    "tags": []
+  },
+  {
+    "char": "🟢",
+    "category": "🔣符号",
+    "name": "绿色圆",
+    "tags": []
+  },
+  {
+    "char": "🔵",
+    "category": "🔣符号",
+    "name": "蓝色圆",
+    "tags": []
+  },
+  {
+    "char": "🟣",
+    "category": "🔣符号",
+    "name": "紫色圆",
+    "tags": []
+  },
+  {
+    "char": "🟤",
+    "category": "🔣符号",
+    "name": "棕色圆",
+    "tags": []
+  },
+  {
+    "char": "⚫️",
+    "category": "🔣符号",
+    "name": "黑色圆",
+    "tags": []
+  },
+  {
+    "char": "⚪️",
+    "category": "🔣符号",
+    "name": "白色圆",
+    "tags": []
+  },
+  {
+    "char": "🟥",
+    "category": "🔣符号",
+    "name": "红色方块",
+    "tags": []
+  },
+  {
+    "char": "🟧",
+    "category": "🔣符号",
+    "name": "橙色方块",
+    "tags": []
+  },
+  {
+    "char": "🟨",
+    "category": "🔣符号",
+    "name": "黄色方块",
+    "tags": []
+  },
+  {
+    "char": "🟩",
+    "category": "🔣符号",
+    "name": "绿色方块",
+    "tags": []
+  },
+  {
+    "char": "🟦",
+    "category": "🔣符号",
+    "name": "蓝色方块",
+    "tags": []
+  },
+  {
+    "char": "🟪",
+    "category": "🔣符号",
+    "name": "紫色方块",
+    "tags": []
+  },
+  {
+    "char": "🟫",
+    "category": "🔣符号",
+    "name": "棕色方块",
+    "tags": []
+  },
+  {
+    "char": "⬛️",
+    "category": "🔣符号",
+    "name": "黑线大方框",
+    "tags": []
+  },
+  {
+    "char": "⬜️",
+    "category": "🔣符号",
+    "name": "白线大方框",
+    "tags": []
+  },
+  {
+    "char": "◼️",
+    "category": "🔣符号",
+    "name": "黑色中方块",
+    "tags": []
+  },
+  {
+    "char": "◻️",
+    "category": "🔣符号",
+    "name": "白色中方块",
+    "tags": []
+  },
+  {
+    "char": "◾️",
+    "category": "🔣符号",
+    "name": "黑色中小方块",
+    "tags": []
+  },
+  {
+    "char": "◽️",
+    "category": "🔣符号",
+    "name": "白色中小方块",
+    "tags": []
+  },
+  {
+    "char": "▪️",
+    "category": "🔣符号",
+    "name": "黑色小方块",
+    "tags": []
+  },
+  {
+    "char": "▫️",
+    "category": "🔣符号",
+    "name": "白色小方块",
+    "tags": []
+  },
+  {
+    "char": "🔶",
+    "category": "🔣符号",
+    "name": "橙色大菱形",
+    "tags": []
+  },
+  {
+    "char": "🔷",
+    "category": "🔣符号",
+    "name": "蓝色大菱形",
+    "tags": []
+  },
+  {
+    "char": "🔸",
+    "category": "🔣符号",
+    "name": "橙色小菱形",
+    "tags": []
+  },
+  {
+    "char": "🔹",
+    "category": "🔣符号",
+    "name": "蓝色小菱形",
+    "tags": []
+  },
+  {
+    "char": "🔺",
+    "category": "🔣符号",
+    "name": "红色正三角",
+    "tags": []
+  },
+  {
+    "char": "🔻",
+    "category": "🔣符号",
+    "name": "红色倒三角",
+    "tags": []
+  },
+  {
+    "char": "💠",
+    "category": "🔣符号",
+    "name": "带圆点的菱形",
+    "tags": []
+  },
+  {
+    "char": "🔘",
+    "category": "🔣符号",
+    "name": "单选按钮",
+    "tags": []
+  },
+  {
+    "char": "🔳",
+    "category": "🔣符号",
+    "name": "白色方形按钮",
+    "tags": []
+  },
+  {
+    "char": "🔲",
+    "category": "🔣符号",
+    "name": "黑色方形按钮",
+    "tags": []
+  },
+  {
+    "char": "🏁",
+    "category": "🏳️‍🌈旗帜",
+    "name": "黑白方格旗",
+    "tags": []
+  },
+  {
+    "char": "🚩",
+    "category": "🏳️‍🌈旗帜",
+    "name": "三角旗",
+    "tags": []
+  },
+  {
+    "char": "🎌",
+    "category": "🏳️‍🌈旗帜",
+    "name": "交叉旗",
+    "tags": []
+  },
+  {
+    "char": "🏴",
+    "category": "🏳️‍🌈旗帜",
+    "name": "黑旗",
+    "tags": []
+  },
+  {
+    "char": "🏳️",
+    "category": "🏳️‍🌈旗帜",
+    "name": "白旗",
+    "tags": []
+  },
+  {
+    "char": "🏳️‍🌈",
+    "category": "🏳️‍🌈旗帜",
+    "name": "彩虹旗",
+    "tags": []
+  },
+  {
+    "char": "🏳️‍⚧️",
+    "category": "🏳️‍🌈旗帜",
+    "name": "跨性别旗",
+    "tags": []
+  },
+  {
+    "char": "🏴‍☠️",
+    "category": "🏳️‍🌈旗帜",
+    "name": "海盗旗",
+    "tags": []
+  },
+  {
+    "char": "🇦🇨",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 阿森松岛",
+    "tags": []
+  },
+  {
+    "char": "🇦🇩",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 安道尔",
+    "tags": []
+  },
+  {
+    "char": "🇦🇪",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 阿拉伯联合酋长国",
+    "tags": []
+  },
+  {
+    "char": "🇦🇫",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 阿富汗",
+    "tags": []
+  },
+  {
+    "char": "🇦🇬",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 安提瓜和巴布达",
+    "tags": []
+  },
+  {
+    "char": "🇦🇮",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 安圭拉",
+    "tags": []
+  },
+  {
+    "char": "🇦🇱",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 阿尔巴尼亚",
+    "tags": []
+  },
+  {
+    "char": "🇦🇲",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 亚美尼亚",
+    "tags": []
+  },
+  {
+    "char": "🇦🇴",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 安哥拉",
+    "tags": []
+  },
+  {
+    "char": "🇦🇶",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 南极洲",
+    "tags": []
+  },
+  {
+    "char": "🇦🇷",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 阿根廷",
+    "tags": []
+  },
+  {
+    "char": "🇦🇸",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 美属萨摩亚",
+    "tags": []
+  },
+  {
+    "char": "🇦🇹",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 奥地利",
+    "tags": []
+  },
+  {
+    "char": "🇦🇺",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 澳大利亚",
+    "tags": []
+  },
+  {
+    "char": "🇦🇼",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 阿鲁巴",
+    "tags": []
+  },
+  {
+    "char": "🇦🇽",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 奥兰群岛",
+    "tags": []
+  },
+  {
+    "char": "🇦🇿",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 阿塞拜疆",
+    "tags": []
+  },
+  {
+    "char": "🇧🇦",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 波斯尼亚和黑塞哥维那",
+    "tags": []
+  },
+  {
+    "char": "🇧🇧",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 巴巴多斯",
+    "tags": []
+  },
+  {
+    "char": "🇧🇩",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 孟加拉国",
+    "tags": []
+  },
+  {
+    "char": "🇧🇪",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 比利时",
+    "tags": []
+  },
+  {
+    "char": "🇧🇫",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 布基纳法索",
+    "tags": []
+  },
+  {
+    "char": "🇧🇬",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 保加利亚",
+    "tags": []
+  },
+  {
+    "char": "🇧🇭",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 巴林",
+    "tags": []
+  },
+  {
+    "char": "🇧🇮",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 布隆迪",
+    "tags": []
+  },
+  {
+    "char": "🇧🇯",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 贝宁",
+    "tags": []
+  },
+  {
+    "char": "🇧🇱",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 圣巴泰勒米",
+    "tags": []
+  },
+  {
+    "char": "🇧🇲",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 百慕大",
+    "tags": []
+  },
+  {
+    "char": "🇧🇳",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 文莱",
+    "tags": []
+  },
+  {
+    "char": "🇧🇴",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 玻利维亚",
+    "tags": []
+  },
+  {
+    "char": "🇧🇶",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 荷属加勒比区",
+    "tags": []
+  },
+  {
+    "char": "🇧🇷",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 巴西",
+    "tags": []
+  },
+  {
+    "char": "🇧🇸",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 巴哈马",
+    "tags": []
+  },
+  {
+    "char": "🇧🇹",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 不丹",
+    "tags": []
+  },
+  {
+    "char": "🇧🇻",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 布韦岛",
+    "tags": []
+  },
+  {
+    "char": "🇧🇼",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 博茨瓦纳",
+    "tags": []
+  },
+  {
+    "char": "🇧🇾",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 白俄罗斯",
+    "tags": []
+  },
+  {
+    "char": "🇧🇿",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 伯利兹",
+    "tags": []
+  },
+  {
+    "char": "🇨🇦",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 加拿大",
+    "tags": []
+  },
+  {
+    "char": "🇨🇨",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 科科斯（基林）群岛",
+    "tags": []
+  },
+  {
+    "char": "🇨🇩",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 刚果（金）",
+    "tags": []
+  },
+  {
+    "char": "🇨🇫",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 中非共和国",
+    "tags": []
+  },
+  {
+    "char": "🇨🇬",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 刚果（布）",
+    "tags": []
+  },
+  {
+    "char": "🇨🇭",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 瑞士",
+    "tags": []
+  },
+  {
+    "char": "🇨🇮",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 科特迪瓦",
+    "tags": []
+  },
+  {
+    "char": "🇨🇰",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 库克群岛",
+    "tags": []
+  },
+  {
+    "char": "🇨🇱",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 智利",
+    "tags": []
+  },
+  {
+    "char": "🇨🇲",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 喀麦隆",
+    "tags": []
+  },
+  {
+    "char": "🇨🇳",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 中国",
+    "tags": []
+  },
+  {
+    "char": "🇨🇴",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 哥伦比亚",
+    "tags": []
+  },
+  {
+    "char": "🇨🇵",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 克利珀顿岛",
+    "tags": []
+  },
+  {
+    "char": "🇨🇶",
+    "category": "🏳️‍🌈旗帜",
+    "name": "flag: Sark",
+    "tags": []
+  },
+  {
+    "char": "🇨🇷",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 哥斯达黎加",
+    "tags": []
+  },
+  {
+    "char": "🇨🇺",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 古巴",
+    "tags": []
+  },
+  {
+    "char": "🇨🇻",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 佛得角",
+    "tags": []
+  },
+  {
+    "char": "🇨🇼",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 库拉索",
+    "tags": []
+  },
+  {
+    "char": "🇨🇽",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 圣诞岛",
+    "tags": []
+  },
+  {
+    "char": "🇨🇾",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 塞浦路斯",
+    "tags": []
+  },
+  {
+    "char": "🇨🇿",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 捷克",
+    "tags": []
+  },
+  {
+    "char": "🇩🇪",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 德国",
+    "tags": []
+  },
+  {
+    "char": "🇩🇬",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 迪戈加西亚岛",
+    "tags": []
+  },
+  {
+    "char": "🇩🇯",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 吉布提",
+    "tags": []
+  },
+  {
+    "char": "🇩🇰",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 丹麦",
+    "tags": []
+  },
+  {
+    "char": "🇩🇲",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 多米尼克",
+    "tags": []
+  },
+  {
+    "char": "🇩🇴",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 多米尼加共和国",
+    "tags": []
+  },
+  {
+    "char": "🇩🇿",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 阿尔及利亚",
+    "tags": []
+  },
+  {
+    "char": "🇪🇦",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 休达及梅利利亚",
+    "tags": []
+  },
+  {
+    "char": "🇪🇨",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 厄瓜多尔",
+    "tags": []
+  },
+  {
+    "char": "🇪🇪",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 爱沙尼亚",
+    "tags": []
+  },
+  {
+    "char": "🇪🇬",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 埃及",
+    "tags": []
+  },
+  {
+    "char": "🇪🇭",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 西撒哈拉",
+    "tags": []
+  },
+  {
+    "char": "🇪🇷",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 厄立特里亚",
+    "tags": []
+  },
+  {
+    "char": "🇪🇸",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 西班牙",
+    "tags": []
+  },
+  {
+    "char": "🇪🇹",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 埃塞俄比亚",
+    "tags": []
+  },
+  {
+    "char": "🇪🇺",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 欧盟",
+    "tags": []
+  },
+  {
+    "char": "🇫🇮",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 芬兰",
+    "tags": []
+  },
+  {
+    "char": "🇫🇯",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 斐济",
+    "tags": []
+  },
+  {
+    "char": "🇫🇰",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 福克兰群岛",
+    "tags": []
+  },
+  {
+    "char": "🇫🇲",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 密克罗尼西亚",
+    "tags": []
+  },
+  {
+    "char": "🇫🇴",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 法罗群岛",
+    "tags": []
+  },
+  {
+    "char": "🇫🇷",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 法国",
+    "tags": []
+  },
+  {
+    "char": "🇬🇦",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 加蓬",
+    "tags": []
+  },
+  {
+    "char": "🇬🇧",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 英国",
+    "tags": []
+  },
+  {
+    "char": "🇬🇩",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 格林纳达",
+    "tags": []
+  },
+  {
+    "char": "🇬🇪",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 格鲁吉亚",
+    "tags": []
+  },
+  {
+    "char": "🇬🇫",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 法属圭亚那",
+    "tags": []
+  },
+  {
+    "char": "🇬🇬",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 根西岛",
+    "tags": []
+  },
+  {
+    "char": "🇬🇭",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 加纳",
+    "tags": []
+  },
+  {
+    "char": "🇬🇮",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 直布罗陀",
+    "tags": []
+  },
+  {
+    "char": "🇬🇱",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 格陵兰",
+    "tags": []
+  },
+  {
+    "char": "🇬🇲",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 冈比亚",
+    "tags": []
+  },
+  {
+    "char": "🇬🇳",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 几内亚",
+    "tags": []
+  },
+  {
+    "char": "🇬🇵",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 瓜德罗普",
+    "tags": []
+  },
+  {
+    "char": "🇬🇶",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 赤道几内亚",
+    "tags": []
+  },
+  {
+    "char": "🇬🇷",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 希腊",
+    "tags": []
+  },
+  {
+    "char": "🇬🇸",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 南乔治亚和南桑威奇群岛",
+    "tags": []
+  },
+  {
+    "char": "🇬🇹",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 危地马拉",
+    "tags": []
+  },
+  {
+    "char": "🇬🇺",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 关岛",
+    "tags": []
+  },
+  {
+    "char": "🇬🇼",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 几内亚比绍",
+    "tags": []
+  },
+  {
+    "char": "🇬🇾",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 圭亚那",
+    "tags": []
+  },
+  {
+    "char": "🇭🇰",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 中国香港特别行政区",
+    "tags": []
+  },
+  {
+    "char": "🇭🇲",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 赫德岛和麦克唐纳群岛",
+    "tags": []
+  },
+  {
+    "char": "🇭🇳",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 洪都拉斯",
+    "tags": []
+  },
+  {
+    "char": "🇭🇷",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 克罗地亚",
+    "tags": []
+  },
+  {
+    "char": "🇭🇹",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 海地",
+    "tags": []
+  },
+  {
+    "char": "🇭🇺",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 匈牙利",
+    "tags": []
+  },
+  {
+    "char": "🇮🇨",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 加纳利群岛",
+    "tags": []
+  },
+  {
+    "char": "🇮🇩",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 印度尼西亚",
+    "tags": []
+  },
+  {
+    "char": "🇮🇪",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 爱尔兰",
+    "tags": []
+  },
+  {
+    "char": "🇮🇱",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 以色列",
+    "tags": []
+  },
+  {
+    "char": "🇮🇲",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 马恩岛",
+    "tags": []
+  },
+  {
+    "char": "🇮🇳",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 印度",
+    "tags": []
+  },
+  {
+    "char": "🇮🇴",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 英属印度洋领地",
+    "tags": []
+  },
+  {
+    "char": "🇮🇶",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 伊拉克",
+    "tags": []
+  },
+  {
+    "char": "🇮🇷",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 伊朗",
+    "tags": []
+  },
+  {
+    "char": "🇮🇸",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 冰岛",
+    "tags": []
+  },
+  {
+    "char": "🇮🇹",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 意大利",
+    "tags": []
+  },
+  {
+    "char": "🇯🇪",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 泽西岛",
+    "tags": []
+  },
+  {
+    "char": "🇯🇲",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 牙买加",
+    "tags": []
+  },
+  {
+    "char": "🇯🇴",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 约旦",
+    "tags": []
+  },
+  {
+    "char": "🇯🇵",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 日本",
+    "tags": []
+  },
+  {
+    "char": "🇰🇪",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 肯尼亚",
+    "tags": []
+  },
+  {
+    "char": "🇰🇬",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 吉尔吉斯斯坦",
+    "tags": []
+  },
+  {
+    "char": "🇰🇭",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 柬埔寨",
+    "tags": []
+  },
+  {
+    "char": "🇰🇮",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 基里巴斯",
+    "tags": []
+  },
+  {
+    "char": "🇰🇲",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 科摩罗",
+    "tags": []
+  },
+  {
+    "char": "🇰🇳",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 圣基茨和尼维斯",
+    "tags": []
+  },
+  {
+    "char": "🇰🇵",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 朝鲜",
+    "tags": []
+  },
+  {
+    "char": "🇰🇷",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 韩国",
+    "tags": []
+  },
+  {
+    "char": "🇰🇼",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 科威特",
+    "tags": []
+  },
+  {
+    "char": "🇰🇾",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 开曼群岛",
+    "tags": []
+  },
+  {
+    "char": "🇰🇿",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 哈萨克斯坦",
+    "tags": []
+  },
+  {
+    "char": "🇱🇦",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 老挝",
+    "tags": []
+  },
+  {
+    "char": "🇱🇧",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 黎巴嫩",
+    "tags": []
+  },
+  {
+    "char": "🇱🇨",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 圣卢西亚",
+    "tags": []
+  },
+  {
+    "char": "🇱🇮",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 列支敦士登",
+    "tags": []
+  },
+  {
+    "char": "🇱🇰",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 斯里兰卡",
+    "tags": []
+  },
+  {
+    "char": "🇱🇷",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 利比里亚",
+    "tags": []
+  },
+  {
+    "char": "🇱🇸",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 莱索托",
+    "tags": []
+  },
+  {
+    "char": "🇱🇹",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 立陶宛",
+    "tags": []
+  },
+  {
+    "char": "🇱🇺",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 卢森堡",
+    "tags": []
+  },
+  {
+    "char": "🇱🇻",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 拉脱维亚",
+    "tags": []
+  },
+  {
+    "char": "🇱🇾",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 利比亚",
+    "tags": []
+  },
+  {
+    "char": "🇲🇦",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 摩洛哥",
+    "tags": []
+  },
+  {
+    "char": "🇲🇨",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 摩纳哥",
+    "tags": []
+  },
+  {
+    "char": "🇲🇩",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 摩尔多瓦",
+    "tags": []
+  },
+  {
+    "char": "🇲🇪",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 黑山",
+    "tags": []
+  },
+  {
+    "char": "🇲🇫",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 法属圣马丁",
+    "tags": []
+  },
+  {
+    "char": "🇲🇬",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 马达加斯加",
+    "tags": []
+  },
+  {
+    "char": "🇲🇭",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 马绍尔群岛",
+    "tags": []
+  },
+  {
+    "char": "🇲🇰",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 北马其顿",
+    "tags": []
+  },
+  {
+    "char": "🇲🇱",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 马里",
+    "tags": []
+  },
+  {
+    "char": "🇲🇲",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 缅甸",
+    "tags": []
+  },
+  {
+    "char": "🇲🇳",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 蒙古",
+    "tags": []
+  },
+  {
+    "char": "🇲🇴",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 中国澳门特别行政区",
+    "tags": []
+  },
+  {
+    "char": "🇲🇵",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 北马里亚纳群岛",
+    "tags": []
+  },
+  {
+    "char": "🇲🇶",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 马提尼克",
+    "tags": []
+  },
+  {
+    "char": "🇲🇷",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 毛里塔尼亚",
+    "tags": []
+  },
+  {
+    "char": "🇲🇸",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 蒙特塞拉特",
+    "tags": []
+  },
+  {
+    "char": "🇲🇹",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 马耳他",
+    "tags": []
+  },
+  {
+    "char": "🇲🇺",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 毛里求斯",
+    "tags": []
+  },
+  {
+    "char": "🇲🇻",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 马尔代夫",
+    "tags": []
+  },
+  {
+    "char": "🇲🇼",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 马拉维",
+    "tags": []
+  },
+  {
+    "char": "🇲🇽",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 墨西哥",
+    "tags": []
+  },
+  {
+    "char": "🇲🇾",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 马来西亚",
+    "tags": []
+  },
+  {
+    "char": "🇲🇿",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 莫桑比克",
+    "tags": []
+  },
+  {
+    "char": "🇳🇦",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 纳米比亚",
+    "tags": []
+  },
+  {
+    "char": "🇳🇨",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 新喀里多尼亚",
+    "tags": []
+  },
+  {
+    "char": "🇳🇪",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 尼日尔",
+    "tags": []
+  },
+  {
+    "char": "🇳🇫",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 诺福克岛",
+    "tags": []
+  },
+  {
+    "char": "🇳🇬",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 尼日利亚",
+    "tags": []
+  },
+  {
+    "char": "🇳🇮",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 尼加拉瓜",
+    "tags": []
+  },
+  {
+    "char": "🇳🇱",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 荷兰",
+    "tags": []
+  },
+  {
+    "char": "🇳🇴",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 挪威",
+    "tags": []
+  },
+  {
+    "char": "🇳🇵",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 尼泊尔",
+    "tags": []
+  },
+  {
+    "char": "🇳🇷",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 瑙鲁",
+    "tags": []
+  },
+  {
+    "char": "🇳🇺",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 纽埃",
+    "tags": []
+  },
+  {
+    "char": "🇳🇿",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 新西兰",
+    "tags": []
+  },
+  {
+    "char": "🇴🇲",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 阿曼",
+    "tags": []
+  },
+  {
+    "char": "🇵🇦",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 巴拿马",
+    "tags": []
+  },
+  {
+    "char": "🇵🇪",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 秘鲁",
+    "tags": []
+  },
+  {
+    "char": "🇵🇫",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 法属波利尼西亚",
+    "tags": []
+  },
+  {
+    "char": "🇵🇬",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 巴布亚新几内亚",
+    "tags": []
+  },
+  {
+    "char": "🇵🇭",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 菲律宾",
+    "tags": []
+  },
+  {
+    "char": "🇵🇰",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 巴基斯坦",
+    "tags": []
+  },
+  {
+    "char": "🇵🇱",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 波兰",
+    "tags": []
+  },
+  {
+    "char": "🇵🇲",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 圣皮埃尔和密克隆群岛",
+    "tags": []
+  },
+  {
+    "char": "🇵🇳",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 皮特凯恩群岛",
+    "tags": []
+  },
+  {
+    "char": "🇵🇷",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 波多黎各",
+    "tags": []
+  },
+  {
+    "char": "🇵🇸",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 巴勒斯坦领土",
+    "tags": []
+  },
+  {
+    "char": "🇵🇹",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 葡萄牙",
+    "tags": []
+  },
+  {
+    "char": "🇵🇼",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 帕劳",
+    "tags": []
+  },
+  {
+    "char": "🇵🇾",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 巴拉圭",
+    "tags": []
+  },
+  {
+    "char": "🇶🇦",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 卡塔尔",
+    "tags": []
+  },
+  {
+    "char": "🇷🇪",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 留尼汪",
+    "tags": []
+  },
+  {
+    "char": "🇷🇴",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 罗马尼亚",
+    "tags": []
+  },
+  {
+    "char": "🇷🇸",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 塞尔维亚",
+    "tags": []
+  },
+  {
+    "char": "🇷🇺",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 俄罗斯",
+    "tags": []
+  },
+  {
+    "char": "🇷🇼",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 卢旺达",
+    "tags": []
+  },
+  {
+    "char": "🇸🇦",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 沙特阿拉伯",
+    "tags": []
+  },
+  {
+    "char": "🇸🇧",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 所罗门群岛",
+    "tags": []
+  },
+  {
+    "char": "🇸🇨",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 塞舌尔",
+    "tags": []
+  },
+  {
+    "char": "🇸🇩",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 苏丹",
+    "tags": []
+  },
+  {
+    "char": "🇸🇪",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 瑞典",
+    "tags": []
+  },
+  {
+    "char": "🇸🇬",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 新加坡",
+    "tags": []
+  },
+  {
+    "char": "🇸🇭",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 圣赫勒拿",
+    "tags": []
+  },
+  {
+    "char": "🇸🇮",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 斯洛文尼亚",
+    "tags": []
+  },
+  {
+    "char": "🇸🇯",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 斯瓦尔巴和扬马延",
+    "tags": []
+  },
+  {
+    "char": "🇸🇰",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 斯洛伐克",
+    "tags": []
+  },
+  {
+    "char": "🇸🇱",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 塞拉利昂",
+    "tags": []
+  },
+  {
+    "char": "🇸🇲",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 圣马力诺",
+    "tags": []
+  },
+  {
+    "char": "🇸🇳",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 塞内加尔",
+    "tags": []
+  },
+  {
+    "char": "🇸🇴",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 索马里",
+    "tags": []
+  },
+  {
+    "char": "🇸🇷",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 苏里南",
+    "tags": []
+  },
+  {
+    "char": "🇸🇸",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 南苏丹",
+    "tags": []
+  },
+  {
+    "char": "🇸🇹",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 圣多美和普林西比",
+    "tags": []
+  },
+  {
+    "char": "🇸🇻",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 萨尔瓦多",
+    "tags": []
+  },
+  {
+    "char": "🇸🇽",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 荷属圣马丁",
+    "tags": []
+  },
+  {
+    "char": "🇸🇾",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 叙利亚",
+    "tags": []
+  },
+  {
+    "char": "🇸🇿",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 斯威士兰",
+    "tags": []
+  },
+  {
+    "char": "🇹🇦",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 特里斯坦-达库尼亚群岛",
+    "tags": []
+  },
+  {
+    "char": "🇹🇨",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 特克斯和凯科斯群岛",
+    "tags": []
+  },
+  {
+    "char": "🇹🇩",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 乍得",
+    "tags": []
+  },
+  {
+    "char": "🇹🇫",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 法属南部领地",
+    "tags": []
+  },
+  {
+    "char": "🇹🇬",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 多哥",
+    "tags": []
+  },
+  {
+    "char": "🇹🇭",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 泰国",
+    "tags": []
+  },
+  {
+    "char": "🇹🇯",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 塔吉克斯坦",
+    "tags": []
+  },
+  {
+    "char": "🇹🇰",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 托克劳",
+    "tags": []
+  },
+  {
+    "char": "🇹🇱",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 东帝汶",
+    "tags": []
+  },
+  {
+    "char": "🇹🇲",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 土库曼斯坦",
+    "tags": []
+  },
+  {
+    "char": "🇹🇳",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 突尼斯",
+    "tags": []
+  },
+  {
+    "char": "🇹🇴",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 汤加",
+    "tags": []
+  },
+  {
+    "char": "🇹🇷",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 土耳其",
+    "tags": []
+  },
+  {
+    "char": "🇹🇹",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 特立尼达和多巴哥",
+    "tags": []
+  },
+  {
+    "char": "🇹🇻",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 图瓦卢",
+    "tags": []
+  },
+  {
+    "char": "🇹🇼",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 台湾",
+    "tags": []
+  },
+  {
+    "char": "🇹🇿",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 坦桑尼亚",
+    "tags": []
+  },
+  {
+    "char": "🇺🇦",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 乌克兰",
+    "tags": []
+  },
+  {
+    "char": "🇺🇬",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 乌干达",
+    "tags": []
+  },
+  {
+    "char": "🇺🇲",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 美国本土外小岛屿",
+    "tags": []
+  },
+  {
+    "char": "🇺🇳",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 联合国",
+    "tags": []
+  },
+  {
+    "char": "🇺🇸",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 美国",
+    "tags": []
+  },
+  {
+    "char": "🇺🇾",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 乌拉圭",
+    "tags": []
+  },
+  {
+    "char": "🇺🇿",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 乌兹别克斯坦",
+    "tags": []
+  },
+  {
+    "char": "🇻🇦",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 梵蒂冈",
+    "tags": []
+  },
+  {
+    "char": "🇻🇨",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 圣文森特和格林纳丁斯",
+    "tags": []
+  },
+  {
+    "char": "🇻🇪",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 委内瑞拉",
+    "tags": []
+  },
+  {
+    "char": "🇻🇬",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 英属维尔京群岛",
+    "tags": []
+  },
+  {
+    "char": "🇻🇮",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 美属维尔京群岛",
+    "tags": []
+  },
+  {
+    "char": "🇻🇳",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 越南",
+    "tags": []
+  },
+  {
+    "char": "🇻🇺",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 瓦努阿图",
+    "tags": []
+  },
+  {
+    "char": "🇼🇫",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 瓦利斯和富图纳",
+    "tags": []
+  },
+  {
+    "char": "🇼🇸",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 萨摩亚",
+    "tags": []
+  },
+  {
+    "char": "🇽🇰",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 科索沃",
+    "tags": []
+  },
+  {
+    "char": "🇾🇪",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 也门",
+    "tags": []
+  },
+  {
+    "char": "🇾🇹",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 马约特",
+    "tags": []
+  },
+  {
+    "char": "🇿🇦",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 南非",
+    "tags": []
+  },
+  {
+    "char": "🇿🇲",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 赞比亚",
+    "tags": []
+  },
+  {
+    "char": "🇿🇼",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 津巴布韦",
+    "tags": []
+  },
+  {
+    "char": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 英格兰",
+    "tags": []
+  },
+  {
+    "char": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 苏格兰",
+    "tags": []
+  },
+  {
+    "char": "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
+    "category": "🏳️‍🌈旗帜",
+    "name": "旗: 威尔士",
+    "tags": []
+  }
+]
